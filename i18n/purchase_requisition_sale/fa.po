@@ -1,0 +1,14 @@
+#. module: purchase_requisition_sale
+#: model:ir.model.fields,field_description:purchase_requisition_sale.field_purchase_requisition_create_alternative__display_name
+msgid "Display Name"
+msgstr "نام نمایشی"
+
+#. module: purchase_requisition_sale
+#: model:ir.model.fields,field_description:purchase_requisition_sale.field_purchase_requisition_create_alternative__id
+msgid "ID"
+msgstr "شناسه"
+
+#. module: purchase_requisition_sale
+#: model:ir.model,name:purchase_requisition_sale.model_purchase_requisition_create_alternative
+msgid "Wizard to preset values for alternative PO"
+msgstr "ویزارد برای پیش‌تنظیم مقادیر برای سفارش خرید جایگزین"
