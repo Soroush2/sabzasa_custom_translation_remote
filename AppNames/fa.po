@@ -1,0 +1,63 @@
+#. module: mail
+#: model:ir.ui.menu,name:mail.menu_root_discuss
+msgid "Discuss"
+msgstr "گفتگوها"
+
+#. module: room
+#: model:ir.ui.menu,name:room.room_menu_root
+msgid "Meeting Rooms"
+msgstr "اتاق‌های جلسات"
+
+#. module: mrp_plm
+#: model:ir.ui.menu,name:mrp_plm.menu_mrp_plm_root
+msgid "PLM"
+msgstr "مدیریت چرخه حیات محصول (PLM)"
+
+#. module: marketing_card
+#: model:ir.ui.menu,name:marketing_card.marketing_card_menu_root
+msgid "Marketing Card"
+msgstr "کارت بازاریابی"
+
+#. module: hr_referral
+#: model:ir.ui.menu,name:hr_referral.menu_hr_referral_root
+msgid "Referrals"
+msgstr "معرفی‌نامه‌ها"
+
+#. module: mrp_workorder
+#: model:ir.ui.menu,name:mrp_workorder.menu_mrp_workorder_root
+msgid "Shop Floor"
+msgstr "سالن تولید"
+
+#. module: pos_restaurant
+#: model:ir.ui.menu,name:pos_restaurant.menu_pos_restaurant_kds
+msgid "Kitchen Display"
+msgstr "نمایشگر آشپزخانه"
+
+#. module: base
+#: model:ir.ui.menu,name:databases.menu_main_databases
+msgid "Databases"
+msgstr "پایگاه‌های داده"
+
+# Calendar
+#. module: calendar
+#: model:ir.ui.menu,name:calendar.mail_menu_calendar
+msgid "Calendar"
+msgstr "تقویم"
+
+# To-Do
+#. module: project_todo
+#: model:ir.ui.menu,name:project_todo.menu_todo_todos
+msgid "To-Do"
+msgstr "وظایف"
+
+# Marketing Card
+#. module: marketing_card
+#: model:ir.ui.menu,name:marketing_card.card_menu 
+msgid "Marketing Card"
+msgstr "کارت بازاریابی"
+
+# Kitchen Display
+#. module: pos_preparation_display
+#: model:ir.ui.menu,name:pos_enterprise.menu_point_kitchen_display_root
+msgid "Kitchen Display"
+msgstr "نمایشگر آشپزخانه"
