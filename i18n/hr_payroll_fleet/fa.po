@@ -1,0 +1,18 @@
+#. module: hr_payroll_fleet
+#. odoo-python
+#: code:addons/hr_payroll_fleet/models/hr_payslip.py:0
+#, python-format
+msgid "Employees With Multiple Company Cars"
+msgstr "کارمندان با چندین ماشین شرکتی"
+
+#. module: hr_payroll_fleet
+#: model:ir.model,name:hr_payroll_fleet.model_hr_payslip
+msgid "Pay Slip"
+msgstr "فیش حقوقی"
+
+#. module: hr_payroll_fleet
+#. odoo-python
+#: code:addons/hr_payroll_fleet/models/hr_payslip.py:0
+#, python-format
+msgid "Vehicles With Drivers And Without Running Contract"
+msgstr "وسایل نقلیه با راننده و بدون قرارداد فعال"

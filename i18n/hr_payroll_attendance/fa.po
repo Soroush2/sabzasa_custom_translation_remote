@@ -1,0 +1,32 @@
+#. module: hr_payroll_attendance
+#: model:ir.model.fields,field_description:hr_payroll_attendance.field_hr_payslip__attendance_count
+msgid "Attendance Count"
+msgstr "تعداد حضور و غیاب"
+
+#. module: hr_payroll_attendance
+#. odoo-python
+#: code:addons/hr_payroll_attendance/models/hr_payslip.py:0
+#: model_terms:ir.ui.view,arch_db:hr_payroll_attendance.view_hr_payslip_form_inherit_payroll_attendance
+#, python-format
+msgid "Attendances"
+msgstr "حضور و غیاب‌ها"
+
+#. module: hr_payroll_attendance
+#: model_terms:ir.ui.view,arch_db:hr_payroll_attendance.hr_attendance_view_inherit_filter
+msgid "Employee Code"
+msgstr "کد کارمند"
+
+#. module: hr_payroll_attendance
+#: model:ir.model,name:hr_payroll_attendance.model_hr_contract
+msgid "Employee Contract"
+msgstr "قرارداد کارمند"
+
+#. module: hr_payroll_attendance
+#: model:ir.model,name:hr_payroll_attendance.model_hr_payslip
+msgid "Pay Slip"
+msgstr "فیش حقوقی"
+
+#. module: hr_payroll_attendance
+#: model:ir.model,name:hr_payroll_attendance.model_hr_payslip_worked_days
+msgid "Payslip Worked Days"
+msgstr "روزهای کارکرد فیش حقوقی"

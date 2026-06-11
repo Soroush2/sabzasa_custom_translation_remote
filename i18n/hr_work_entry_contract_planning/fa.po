@@ -1,0 +1,44 @@
+#. module: hr_work_entry_contract_planning
+#: model:ir.model,name:hr_work_entry_contract_planning.model_hr_contract
+msgid "Employee Contract"
+msgstr "قرارداد کارمند"
+
+#. module: hr_work_entry_contract_planning
+#: model:ir.model,name:hr_work_entry_contract_planning.model_hr_work_entry
+msgid "HR Work Entry"
+msgstr "ورودی کاری منابع انسانی"
+
+#. module: hr_work_entry_contract_planning
+#: model:ir.model.fields.selection,name:hr_work_entry_contract_planning.selection__hr_contract__work_entry_source__planning
+msgid "Planning"
+msgstr "برنامه‌ریزی"
+
+#. module: hr_work_entry_contract_planning
+#: model:ir.model,name:hr_work_entry_contract_planning.model_planning_slot
+msgid "Planning Shift"
+msgstr "شیفت برنامه‌ریزی"
+
+#. module: hr_work_entry_contract_planning
+#: model:ir.model.fields,field_description:hr_work_entry_contract_planning.field_hr_work_entry__planning_slot_id
+msgid "Planning Slot"
+msgstr "بازه برنامه‌ریزی"
+
+#. module: hr_work_entry_contract_planning
+#: model:ir.model,name:hr_work_entry_contract_planning.model_hr_work_entry_regeneration_wizard
+msgid "Regenerate Employee Work Entries"
+msgstr "بازتولید ورودی‌های کاری کارمند"
+
+#. module: hr_work_entry_contract_planning
+#: model:ir.model,name:hr_work_entry_contract_planning.model_resource_resource
+msgid "Resources"
+msgstr "منابع"
+
+#. module: hr_work_entry_contract_planning
+#: model:ir.model.fields,field_description:hr_work_entry_contract_planning.field_hr_contract__work_entry_source
+msgid "Work Entry Source"
+msgstr "منبع ورودی کاری"
+
+#. module: hr_work_entry_contract_planning
+#: model:ir.model.fields,field_description:hr_work_entry_contract_planning.field_resource_resource__calendar_id
+msgid "Working Time"
+msgstr "زمان کاری"

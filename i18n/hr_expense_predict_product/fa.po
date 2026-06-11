@@ -1,0 +1,45 @@
+
+#. module: hr_expense_predict_product
+#: model:ir.model.fields.selection,name:hr_expense_predict_product.selection__hr_expense__predicted_category__accommodation
+msgid "Accommodation"
+msgstr "اقامت"
+
+#. module: hr_expense_predict_product
+#: model:ir.model,name:hr_expense_predict_product.model_hr_expense
+msgid "Expense"
+msgstr "هزینه"
+
+#. module: hr_expense_predict_product
+#: model:ir.model.fields.selection,name:hr_expense_predict_product.selection__hr_expense__predicted_category__food
+msgid "Food"
+msgstr "غذا"
+
+#. module: hr_expense_predict_product
+#: model:ir.model.fields.selection,name:hr_expense_predict_product.selection__hr_expense__predicted_category__gasoline
+msgid "Gasoline"
+msgstr "گازوئیل"
+
+#. module: hr_expense_predict_product
+#: model:ir.model.fields.selection,name:hr_expense_predict_product.selection__hr_expense__predicted_category__miscellaneous
+msgid "Miscellaneous"
+msgstr "متفرقه"
+
+#. module: hr_expense_predict_product
+#: model:ir.model.fields.selection,name:hr_expense_predict_product.selection__hr_expense__predicted_category__parking
+msgid "Parking"
+msgstr "پارکینگ"
+
+#. module: hr_expense_predict_product
+#: model:ir.model.fields,field_description:hr_expense_predict_product.field_hr_expense__predicted_category
+msgid "Predicted Category"
+msgstr "دسته‌بندی پیش‌بینی شده"
+
+#. module: hr_expense_predict_product
+#: model:ir.model.fields.selection,name:hr_expense_predict_product.selection__hr_expense__predicted_category__toll
+msgid "Toll"
+msgstr "عوارض"
+
+#. module: hr_expense_predict_product
+#: model:ir.model.fields.selection,name:hr_expense_predict_product.selection__hr_expense__predicted_category__transport
+msgid "Transport"
+msgstr "حمل و نقل"

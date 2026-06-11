@@ -1,0 +1,49 @@
+#. module: hr_skills_event
+#: model:ir.model.fields,field_description:hr_skills_event.field_hr_resume_line__course_type
+msgid "Course Type"
+msgstr "نوع دوره"
+
+#. module: hr_skills_event
+#: model_terms:ir.actions.act_window,help:hr_skills_event.event_training_onsite_action
+msgid "Create an Event"
+msgstr "ایجاد یک رویداد"
+
+#. module: hr_skills_event
+#: model:ir.model.fields,field_description:hr_skills_event.field_hr_resume_line__display_name
+msgid "Display Name"
+msgstr "نام نمایشی"
+
+#. module: hr_skills_event
+#: model:ir.model.fields,field_description:hr_skills_event.field_hr_resume_line__id
+msgid "ID"
+msgstr "شناسه"
+
+#. module: hr_skills_event
+#: model:ir.model.fields.selection,name:hr_skills_event.selection__hr_resume_line__course_type__onsite
+#: model:ir.ui.menu,name:hr_skills_event.menu_learnings_training_attendances_onsite
+msgid "Onsite"
+msgstr "حضوری"
+
+#. module: hr_skills_event
+#: model:ir.model.fields,field_description:hr_skills_event.field_hr_resume_line__event_id
+msgid "Onsite Course"
+msgstr "دوره حضوری"
+
+#. module: hr_skills_event
+#: model:ir.actions.act_window,name:hr_skills_event.event_training_onsite_action
+msgid "Onsite Courses"
+msgstr "دوره‌های حضوری"
+
+#. module: hr_skills_event
+#: model:ir.model,name:hr_skills_event.model_hr_resume_line
+msgid "Resume line of an employee"
+msgstr "سطر رزومه یک کارمند"
+
+#. module: hr_skills_event
+#: model_terms:ir.actions.act_window,help:hr_skills_event.event_training_onsite_action
+msgid ""
+"Schedule and organize your events: handle registrations, send automated "
+"confirmation emails, sell tickets, etc."
+msgstr ""
+"رویدادهای خود را برنامه‌ریزی و سازماندهی کنید: ثبت‌نام‌ها را مدیریت کنید، "
+"ایمیل‌های تأیید خودکار ارسال کنید، بلیط بفروشید و غیره."

@@ -1,0 +1,98 @@
+#. module: hr_skills_survey
+#. odoo-python
+#: code:addons/hr_skills_survey/models/hr_resume_line.py:0
+msgid "%s (copy)"
+msgstr "%s (کپی)"
+
+#. module: hr_skills_survey
+#: model:hr.resume.line,name:hr_skills_survey.resume_line_valid
+msgid "AWS Cloud"
+msgstr "AWS Cloud"
+
+#. module: hr_skills_survey
+#: model:ir.model.fields,field_description:hr_skills_survey.field_hr_resume_line__survey_id
+msgid "Certification"
+msgstr "گواهینامه"
+
+#. module: hr_skills_survey
+#: model:ir.model.fields,field_description:hr_skills_survey.field_hr_resume_line__department_id
+msgid "Department"
+msgstr "دپارتمان"
+
+#. module: hr_skills_survey
+#: model:ir.model.fields,field_description:hr_skills_survey.field_hr_resume_line__display_name
+#: model:ir.model.fields,field_description:hr_skills_survey.field_survey_survey__display_name
+#: model:ir.model.fields,field_description:hr_skills_survey.field_survey_user_input__display_name
+msgid "Display Name"
+msgstr "نام نمایشی"
+
+#. module: hr_skills_survey
+#: model:ir.model.fields,field_description:hr_skills_survey.field_hr_resume_line__expiration_status
+msgid "Expiration Status"
+msgstr "وضعیت انقضا"
+
+#. module: hr_skills_survey
+#: model:ir.model.fields.selection,name:hr_skills_survey.selection__hr_resume_line__expiration_status__expired
+msgid "Expired"
+msgstr "منقضی شده"
+
+#. module: hr_skills_survey
+#: model:ir.model.fields.selection,name:hr_skills_survey.selection__hr_resume_line__expiration_status__expiring
+msgid "Expiring"
+msgstr "در حال انقضا"
+
+#. module: hr_skills_survey
+#: model:ir.model.fields,field_description:hr_skills_survey.field_hr_resume_line__id
+#: model:ir.model.fields,field_description:hr_skills_survey.field_survey_survey__id
+#: model:ir.model.fields,field_description:hr_skills_survey.field_survey_user_input__id
+msgid "ID"
+msgstr "شناسه"
+
+#. module: hr_skills_survey
+#: model:hr.resume.line.type,name:hr_skills_survey.resume_type_certification
+msgid "Internal Certification"
+msgstr "گواهینامه داخلی"
+
+#. module: hr_skills_survey
+#: model:hr.resume.line,name:hr_skills_survey.resume_line_expiring
+msgid "MongoDB Developer"
+msgstr "توسعه‌دهنده MongoDB"
+
+#. module: hr_skills_survey
+#: model:hr.resume.line,name:hr_skills_survey.resume_line_aws
+msgid "Oracle DB"
+msgstr "Oracle DB"
+
+#. module: hr_skills_survey
+#: model:ir.model,name:hr_skills_survey.model_hr_resume_line
+msgid "Resume line of an employee"
+msgstr "سطر رزومه یک کارمند"
+
+#. module: hr_skills_survey
+#: model:ir.model.fields,help:hr_skills_survey.field_survey_survey__certification_validity_months
+msgid ""
+"Specify the number of months the certification is valid after being awarded. "
+"Enter 0 for certifications that never expire."
+msgstr ""
+"تعداد ماه‌هایی که گواهینامه پس از اعطا معتبر است را مشخص کنید. برای "
+"گواهینامه‌هایی که هرگز منقضی نمی‌شوند، ۰ وارد کنید."
+
+#. module: hr_skills_survey
+#: model:ir.model,name:hr_skills_survey.model_survey_survey
+msgid "Survey"
+msgstr "نظرسنجی"
+
+#. module: hr_skills_survey
+#: model:ir.model,name:hr_skills_survey.model_survey_user_input
+msgid "Survey User Input"
+msgstr "ورودی کاربر نظرسنجی"
+
+#. module: hr_skills_survey
+#: model:ir.model.fields.selection,name:hr_skills_survey.selection__hr_resume_line__expiration_status__valid
+msgid "Valid"
+msgstr "معتبر"
+
+#. module: hr_skills_survey
+#: model:ir.model.fields,field_description:hr_skills_survey.field_survey_survey__certification_validity_months
+msgid "Validity"
+msgstr "اعتبار"

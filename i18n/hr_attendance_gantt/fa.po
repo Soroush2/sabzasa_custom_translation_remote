@@ -1,0 +1,19 @@
+#. module: hr_attendance_gantt
+#: model:ir.model,name:hr_attendance_gantt.model_hr_attendance
+msgid "Attendance"
+msgstr "حضور و غیاب"
+
+#. module: hr_attendance_gantt
+#: model:ir.model.fields,field_description:hr_attendance_gantt.field_hr_attendance__color
+msgid "Color"
+msgstr "رنگ"
+
+#. module: hr_attendance_gantt
+#: model_terms:ir.ui.view,arch_db:hr_attendance_gantt.hr_attendance_gantt_view
+msgid "Days"
+msgstr "روزها"
+
+#. module: hr_attendance_gantt
+#: model:ir.model.fields,field_description:hr_attendance_gantt.field_hr_attendance__overtime_progress
+msgid "Overtime Progress"
+msgstr "پیشرفت اضافه‌کاری"
