@@ -1,0 +1,82 @@
+#. module: stock_accountant
+#: model:ir.model,name:stock_accountant.model_res_config_settings
+msgid "Config Settings"
+msgstr "تنظیمات پیکربندی"
+
+#. module: stock_accountant
+#: model_terms:ir.ui.view,arch_db:stock_accountant.res_config_settings_view_form
+msgid ""
+"Default accounts, valuation and cost method for the company. These option "
+"can be overridden on each product category"
+msgstr ""
+"حساب‌های پیش‌فرض، روش ارزش‌گذاری و بهای تمام‌شده برای شرکت. این گزینه‌ها می‌توانند برای هر دسته‌بندی محصول بازنویسی شوند"
+
+#. module: stock_accountant
+#: model:ir.model.fields,field_description:stock_accountant.field_res_config_settings__display_name
+msgid "Display Name"
+msgstr "نام نمایشی"
+
+#. module: stock_accountant
+#: model:ir.model.fields,field_description:stock_accountant.field_res_config_settings__id
+msgid "ID"
+msgstr "شناسه"
+
+#. module: stock_accountant
+#: model_terms:ir.ui.view,arch_db:stock_accountant.res_config_settings_view_form
+msgid "Inventory Accounting"
+msgstr "حسابداری موجودی"
+
+#. module: stock_accountant
+#: model:ir.model.fields,field_description:stock_accountant.field_res_config_settings__cost_method
+msgid "Inventory Cost Method"
+msgstr "روش بهای تمام‌شده موجودی"
+
+#. module: stock_accountant
+#: model:ir.model.fields,field_description:stock_accountant.field_res_config_settings__inventory_period
+msgid "Inventory Period"
+msgstr "دوره موجودی"
+
+#. module: stock_accountant
+#: model:ir.model.fields,field_description:stock_accountant.field_res_config_settings__valuation_method
+#: model:ir.ui.menu,name:stock_accountant.menu_action_stock_account_report_stock_valuation
+#: model_terms:ir.ui.view,arch_db:stock_accountant.res_config_settings_view_form
+msgid "Inventory Valuation"
+msgstr "ارزش‌گذاری موجودی"
+
+#. module: stock_accountant
+#: model_terms:ir.ui.view,arch_db:stock_accountant.res_config_settings_view_form
+msgid "Journal"
+msgstr "دفتر روزنامه"
+
+#. module: stock_accountant
+#: model_terms:ir.ui.view,arch_db:stock_accountant.res_config_settings_view_form
+msgid ""
+"Other accounts can be defined on \"Inventory Loss\" and \"Production\" on "
+"dedicated"
+msgstr ""
+"سایر حساب‌ها می‌توانند در بخش‌های اختصاصی \"کاهش موجودی\" و \"تولید\" تعریف شوند"
+
+#. module: stock_accountant
+#: model_terms:ir.ui.view,arch_db:stock_accountant.res_config_settings_view_form
+msgid "Periodic Valuation"
+msgstr "ارزش‌گذاری دوره‌ای"
+
+#. module: stock_accountant
+#: model:ir.model.fields,field_description:stock_accountant.field_res_config_settings__stock_journal
+msgid "Stock Journal"
+msgstr "دفتر روزنامه موجودی"
+
+#. module: stock_accountant
+#: model:ir.model.fields,field_description:stock_accountant.field_res_config_settings__stock_valuation_account_id
+msgid "Stock Valuation Account"
+msgstr "حساب ارزش‌گذاری موجودی"
+
+#. module: stock_accountant
+#: model_terms:ir.ui.view,arch_db:stock_accountant.res_config_settings_view_form
+msgid "Valuation Account"
+msgstr "حساب ارزش‌گذاری"
+
+#. module: stock_accountant
+#: model_terms:ir.ui.view,arch_db:stock_accountant.res_config_settings_view_form
+msgid "locations"
+msgstr "مکان‌ها"

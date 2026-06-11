@@ -1,0 +1,39 @@
+#. module: stock_barcode_quality_control
+#. odoo-javascript
+#: code:addons/stock_barcode_quality_control/static/src/models/barcode_picking_model.js:0
+msgid "All the quality checks have been done"
+msgstr "تمام بررسی‌های کنترل کیفیت انجام شده‌اند"
+
+#. module: stock_barcode_quality_control
+#: model:ir.model.fields,field_description:stock_barcode_quality_control.field_stock_move_line__display_name
+#: model:ir.model.fields,field_description:stock_barcode_quality_control.field_stock_picking__display_name
+msgid "Display Name"
+msgstr "عنوان نمایشی"
+
+#. module: stock_barcode_quality_control
+#: model:ir.model.fields,field_description:stock_barcode_quality_control.field_stock_move_line__id
+#: model:ir.model.fields,field_description:stock_barcode_quality_control.field_stock_picking__id
+msgid "ID"
+msgstr "شناسه"
+
+#. module: stock_barcode_quality_control
+#: model:ir.model,name:stock_barcode_quality_control.model_stock_move_line
+msgid "Product Moves (Stock Move Line)"
+msgstr "جابجایی‌های محصول (سطر انتقال موجودی)"
+
+#. module: stock_barcode_quality_control
+#. odoo-javascript
+#: code:addons/stock_barcode_quality_control/static/src/components/main.xml:0
+msgid "Quality Check"
+msgstr "بررسی کنترل کیفیت"
+
+#. module: stock_barcode_quality_control
+#. odoo-javascript
+#: code:addons/stock_barcode_quality_control/static/src/components/main.xml:0
+msgid "Quality Checks"
+msgstr "بررسی‌های کنترل کیفیت"
+
+#. module: stock_barcode_quality_control
+#: model:ir.model,name:stock_barcode_quality_control.model_stock_picking
+msgid "Transfer"
+msgstr "انتقال"

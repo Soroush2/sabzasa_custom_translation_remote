@@ -1,0 +1,354 @@
+#. module: stock_barcode_mrp
+#. odoo-javascript
+#: code:addons/stock_barcode_mrp/static/src/components/header.js:0
+msgid "%(firstSN)s, %(secondSN)s, %(thirdSN)s, …, %(lastSN)s"
+msgstr "%(firstSN)s, %(secondSN)s, %(thirdSN)s, …, %(lastSN)s"
+
+#. module: stock_barcode_mrp
+#: model_terms:ir.ui.view,arch_db:stock_barcode_mrp.res_config_settings_view_form
+msgid "<i class=\"fa fa-print\"/> Print barcode commands and operation types"
+msgstr "<i class=\"fa fa-print\"/> چاپ دستورات بارکد و انواع عملیات"
+
+#. module: stock_barcode_mrp
+#: model_terms:ir.ui.view,arch_db:stock_barcode_mrp.res_config_settings_view_form
+msgid "<i class=\"fa fa-print\"/> Print barcode demo sheet"
+msgstr "<i class=\"fa fa-print\"/> چاپ برگه نمونه بارکد"
+
+#. module: stock_barcode_mrp
+#. odoo-javascript
+#: code:addons/stock_barcode_mrp/static/src/components/main.js:0
+msgid "Add Component"
+msgstr "افزودن قطعه"
+
+#. module: stock_barcode_mrp
+#: model_terms:ir.ui.view,arch_db:stock_barcode_mrp.view_picking_type_form
+msgid "Allow full order validation"
+msgstr "مجاز بودن تأیید کامل سفارش"
+
+#. module: stock_barcode_mrp
+#: model:ir.model.fields,help:stock_barcode_mrp.field_stock_move_line__pick_type_create_components_lots
+msgid "Allow to create new lot/serial numbers for the components"
+msgstr "امکان ایجاد شماره لات/سریال جدید برای قطعات"
+
+#. module: stock_barcode_mrp
+#: model_terms:ir.ui.view,arch_db:stock_barcode_mrp.view_picking_type_form
+msgid "Allow user to produce all even if no components were scanned"
+msgstr "امکان تولید همه حتی اگر هیچ قطعه‌ای اسکن نشده باشد"
+
+#. module: stock_barcode_mrp
+#. odoo-javascript
+#: code:addons/stock_barcode_mrp/static/src/components/main.js:0
+msgid "Are you sure you want to cancel this manufacturing order?"
+msgstr "آیا از لغو این دستور تولید اطمینان دارید؟"
+
+#. module: stock_barcode_mrp
+#: model:ir.actions.client,name:stock_barcode_mrp.stock_barcode_mo_client_action
+msgid "Barcode MO Client Action"
+msgstr "اکشن کلاینت بارکد دستور تولید"
+
+#. module: stock_barcode_mrp
+#: model_terms:ir.ui.view,arch_db:stock_barcode_mrp.res_config_settings_view_form
+msgid "Barcode Nomenclature"
+msgstr "نامگذاری بارکد"
+
+#. module: stock_barcode_mrp
+#. odoo-javascript
+#: code:addons/stock_barcode_mrp/static/src/models/barcode_mrp_model.js:0
+msgid "Cancel Manufacturing Order"
+msgstr "لغو دستور تولید"
+
+#. module: stock_barcode_mrp
+#. odoo-javascript
+#: code:addons/stock_barcode_mrp/static/src/components/main.js:0
+msgid "Cancel manufacturing order?"
+msgstr "دستور تولید لغو شود؟"
+
+#. module: stock_barcode_mrp
+#: model_terms:ir.ui.view,arch_db:stock_barcode_mrp.res_config_settings_view_form
+msgid "Configure Product Barcodes"
+msgstr "پیکربندی بارکدهای محصول"
+
+#. module: stock_barcode_mrp
+#: model_terms:ir.ui.view,arch_db:stock_barcode_mrp.mrp_barcode_form
+#: model_terms:ir.ui.view,arch_db:stock_barcode_mrp.mrp_product_selector
+msgid "Confirm"
+msgstr "تأیید"
+
+#. module: stock_barcode_mrp
+#: model:ir.model.fields,field_description:stock_barcode_mrp.field_stock_picking_type__count_mo_confirmed
+msgid "Count Mo Confirmed"
+msgstr "تعداد دستورهای تولید تأییدشده"
+
+#. module: stock_barcode_mrp
+#: model:ir.model.fields,field_description:stock_barcode_mrp.field_stock_move_line__pick_type_create_components_lots
+msgid "Create New Lots/Serial Numbers for Components"
+msgstr "ایجاد شماره لات/سریال جدید برای قطعات"
+
+#. module: stock_barcode_mrp
+#: model_terms:ir.actions.act_window,help:stock_barcode_mrp.mrp_action_kanban
+msgid "Create a new Manufacturing Order"
+msgstr "ایجاد یک دستور تولید جدید"
+
+#. module: stock_barcode_mrp
+#: model_terms:ir.ui.view,arch_db:stock_barcode_mrp.mrp_product_selector
+msgid "Destination Location"
+msgstr "مکان مقصد"
+
+#. module: stock_barcode_mrp
+#: model_terms:ir.ui.view,arch_db:stock_barcode_mrp.mrp_barcode_form
+#: model_terms:ir.ui.view,arch_db:stock_barcode_mrp.mrp_product_selector
+msgid "Discard"
+msgstr "نادیده گرفتن"
+
+#. module: stock_barcode_mrp
+#: model:ir.model.fields,field_description:stock_barcode_mrp.field_mrp_production__display_name
+#: model:ir.model.fields,field_description:stock_barcode_mrp.field_mrp_production_backorder__display_name
+#: model:ir.model.fields,field_description:stock_barcode_mrp.field_product_product__display_name
+#: model:ir.model.fields,field_description:stock_barcode_mrp.field_stock_move__display_name
+#: model:ir.model.fields,field_description:stock_barcode_mrp.field_stock_move_line__display_name
+#: model:ir.model.fields,field_description:stock_barcode_mrp.field_stock_picking__display_name
+#: model:ir.model.fields,field_description:stock_barcode_mrp.field_stock_picking_type__display_name
+msgid "Display Name"
+msgstr "عنوان نمایشی"
+
+#. module: stock_barcode_mrp
+#: model:ir.model.fields,field_description:stock_barcode_mrp.field_mrp_production__id
+#: model:ir.model.fields,field_description:stock_barcode_mrp.field_mrp_production_backorder__id
+#: model:ir.model.fields,field_description:stock_barcode_mrp.field_product_product__id
+#: model:ir.model.fields,field_description:stock_barcode_mrp.field_stock_move__id
+#: model:ir.model.fields,field_description:stock_barcode_mrp.field_stock_move_line__id
+#: model:ir.model.fields,field_description:stock_barcode_mrp.field_stock_picking__id
+#: model:ir.model.fields,field_description:stock_barcode_mrp.field_stock_picking_type__id
+msgid "ID"
+msgstr "شناسه"
+
+#. module: stock_barcode_mrp
+#: model:ir.model.fields,field_description:stock_barcode_mrp.field_mrp_production__is_completed
+msgid "Is Completed"
+msgstr "تکمیل شده است"
+
+#. module: stock_barcode_mrp
+#: model:ir.model.fields,field_description:stock_barcode_mrp.field_stock_move_line__manual_consumption
+msgid "Manual Consumption"
+msgstr "مصرف دستی"
+
+#. module: stock_barcode_mrp
+#: model:ir.model,name:stock_barcode_mrp.model_mrp_production
+msgid "Manufacturing Order"
+msgstr "دستور تولید"
+
+#. module: stock_barcode_mrp
+#: model:ir.model.fields,field_description:stock_barcode_mrp.field_mrp_production__move_byproduct_line_ids
+msgid "Move Byproduct Line"
+msgstr "سطر جابجایی محصول جانبی"
+
+#. module: stock_barcode_mrp
+#: model:ir.model.fields,field_description:stock_barcode_mrp.field_mrp_production__move_raw_line_ids
+msgid "Move Raw Line"
+msgstr "سطر جابجایی مواد اولیه"
+
+#. module: stock_barcode_mrp
+#. odoo-javascript
+#: code:addons/stock_barcode_mrp/static/src/models/barcode_mrp_model.js:0
+msgid "New"
+msgstr "جدید"
+
+#. module: stock_barcode_mrp
+#. odoo-python
+#: code:addons/stock_barcode_mrp/models/mrp_production.py:0
+msgid "No Manufacturing Order ready for this %(barcode_type)s"
+msgstr "هیچ دستور تولیدی برای این %(barcode_type)s آماده نیست"
+
+#. module: stock_barcode_mrp
+#. odoo-python
+#: code:addons/stock_barcode_mrp/models/mrp_production.py:0
+msgid "No product or order found for barcode %s"
+msgstr "هیچ محصول یا سفارشی برای بارکد %s یافت نشد"
+
+#. module: stock_barcode_mrp
+#: model:ir.actions.act_window,name:stock_barcode_mrp.mrp_action_kanban
+msgid "Operations"
+msgstr "عملیات"
+
+#. module: stock_barcode_mrp
+#: model:ir.model,name:stock_barcode_mrp.model_stock_picking_type
+msgid "Picking Type"
+msgstr "نوع حواله"
+
+#. module: stock_barcode_mrp
+#. odoo-javascript
+#: code:addons/stock_barcode_mrp/static/src/models/barcode_mrp_model.js:0
+msgid "Print Finished Product Label (PDF)"
+msgstr "چاپ برچسب محصول نهایی (PDF)"
+
+#. module: stock_barcode_mrp
+#. odoo-javascript
+#: code:addons/stock_barcode_mrp/static/src/models/barcode_mrp_model.js:0
+msgid "Print Finished Product Label (ZPL)"
+msgstr "چاپ برچسب محصول نهایی (ZPL)"
+
+#. module: stock_barcode_mrp
+#. odoo-javascript
+#: code:addons/stock_barcode_mrp/static/src/models/barcode_mrp_model.js:0
+msgid "Print Production Order"
+msgstr "چاپ دستور تولید"
+
+#. module: stock_barcode_mrp
+#. odoo-javascript
+#: code:addons/stock_barcode_mrp/static/src/models/barcode_mrp_model.js:0
+msgid "Produce"
+msgstr "تولید"
+
+#. module: stock_barcode_mrp
+#. odoo-javascript
+#: code:addons/stock_barcode_mrp/static/src/models/barcode_mrp_model.js:0
+msgid "Produce All"
+msgstr "تولید همه"
+
+#. module: stock_barcode_mrp
+#. odoo-javascript
+#: code:addons/stock_barcode_mrp/static/src/components/header.xml:0
+msgid "Producing"
+msgstr "در حال تولید"
+
+#. module: stock_barcode_mrp
+#: model_terms:ir.ui.view,arch_db:stock_barcode_mrp.mrp_product_selector
+msgid "Product"
+msgstr "محصول"
+
+#. module: stock_barcode_mrp
+#: model:ir.model,name:stock_barcode_mrp.model_stock_move_line
+msgid "Product Moves (Stock Move Line)"
+msgstr "جابجایی‌های محصول (سطر انتقال موجودی)"
+
+#. module: stock_barcode_mrp
+#: model:ir.model,name:stock_barcode_mrp.model_product_product
+msgid "Product Variant"
+msgstr "گونه محصول"
+
+#. module: stock_barcode_mrp
+#. odoo-javascript
+#: code:addons/stock_barcode_mrp/static/src/models/barcode_mrp_model.js:0
+msgid "Product not Allowed"
+msgstr "محصول مجاز نیست"
+
+#. module: stock_barcode_mrp
+#: model:ir.model.fields,field_description:stock_barcode_mrp.field_mrp_production__backorder_ids
+msgid "Productions"
+msgstr "تولیدات"
+
+#. module: stock_barcode_mrp
+#: model_terms:ir.ui.view,arch_db:stock_barcode_mrp.mrp_product_selector
+msgid "Quantity"
+msgstr "مقدار"
+
+#. module: stock_barcode_mrp
+#. odoo-javascript
+#: code:addons/stock_barcode_mrp/static/src/models/barcode_mrp_model.js:0
+msgid "Scan a component"
+msgstr "اسکن یک قطعه"
+
+#. module: stock_barcode_mrp
+#. odoo-python
+#: code:addons/stock_barcode_mrp/models/mrp_production.py:0
+msgid "Scan a product to filter the orders."
+msgstr "یک محصول را برای فیلتر سفارش‌ها اسکن کنید."
+
+#. module: stock_barcode_mrp
+#. odoo-javascript
+#: code:addons/stock_barcode_mrp/static/src/kanban/stock_barcode_kanban_renderer.js:0
+msgid ""
+"Scan an %(bold_start)s order %(bold_end)s or a %(bold_start)s product %"
+"(bold_end)s to filter your records"
+msgstr ""
+"یک %(bold_start)sسفارش%(bold_end)s یا یک %(bold_start)sمحصول%(bold_end)s "
+"اسکن کنید تا رکوردهای خود را فیلتر کنید"
+
+#. module: stock_barcode_mrp
+#. odoo-javascript
+#: code:addons/stock_barcode_mrp/static/src/models/barcode_mrp_model.js:0
+msgid "Scan your final product or more components"
+msgstr "محصول نهایی یا قطعات بیشتری را اسکن کنید"
+
+#. module: stock_barcode_mrp
+#: model_terms:ir.ui.view,arch_db:stock_barcode_mrp.mrp_product_selector
+#: model_terms:ir.ui.view,arch_db:stock_barcode_mrp.stock_move_line_product_selector
+msgid "Serial/Lot Number"
+msgstr "شماره سریال/لات"
+
+#. module: stock_barcode_mrp
+#: model:ir.model,name:stock_barcode_mrp.model_stock_move
+msgid "Stock Move"
+msgstr "جابجایی موجودی"
+
+#. module: stock_barcode_mrp
+#. odoo-javascript
+#: code:addons/stock_barcode_mrp/static/src/models/barcode_mrp_model.js:0
+msgid "The Manufacturing Order has been cancelled"
+msgstr "دستور تولید لغو شد"
+
+#. module: stock_barcode_mrp
+#. odoo-javascript
+#: code:addons/stock_barcode_mrp/static/src/models/barcode_picking_model.js:0
+msgid ""
+"The lines with a kit have been replaced with their components. Please check "
+"the picking before the final validation."
+msgstr ""
+"سطرهای دارای کیت با قطعات آن‌ها جایگزین شده‌اند. لطفاً قبل از تأیید نهایی، "
+"حواله را بررسی کنید."
+
+#. module: stock_barcode_mrp
+#. odoo-javascript
+#: code:addons/stock_barcode_mrp/static/src/models/barcode_mrp_model.js:0
+msgid "The manufacturing order has been validated"
+msgstr "دستور تولید تأیید شد"
+
+#. module: stock_barcode_mrp
+#. odoo-javascript
+#: code:addons/stock_barcode_mrp/static/src/models/barcode_mrp_model.js:0
+msgid "This order is cancelled"
+msgstr "این سفارش لغو شده است"
+
+#. module: stock_barcode_mrp
+#: model:ir.model,name:stock_barcode_mrp.model_stock_picking
+msgid "Transfer"
+msgstr "انتقال"
+
+#. module: stock_barcode_mrp
+#: model_terms:ir.actions.act_window,help:stock_barcode_mrp.mrp_action_kanban
+msgid "Transfers allow you to move products from one location to another."
+msgstr "انتقالات به شما امکان می‌دهند محصولات را از یک مکان به مکان دیگر منتقل کنید."
+
+#. module: stock_barcode_mrp
+#: model_terms:ir.ui.view,arch_db:stock_barcode_mrp.mrp_product_selector
+msgid "Unit"
+msgstr "واحد"
+
+#. module: stock_barcode_mrp
+#: model:ir.model.fields,help:stock_barcode_mrp.field_stock_move_line__manual_consumption
+msgid ""
+"When activated, then the registration of consumption for that component is "
+"recorded manually exclusively.\n"
+"If not activated, and any of the components consumption is edited manually "
+"on the manufacturing order, Odoo assumes manual consumption also."
+msgstr ""
+"در صورت فعال بودن، ثبت مصرف برای آن قطعه منحصراً به صورت دستی ثبت می‌شود.\n"
+"اگر فعال نباشد و هر یک از مصارف قطعات به صورت دستی در دستور تولید ویرایش شود، "
+"اودو مصرف دستی را نیز در نظر می‌گیرد."
+
+#. module: stock_barcode_mrp
+#: model:ir.model,name:stock_barcode_mrp.model_mrp_production_backorder
+msgid "Wizard to mark as done or create back order"
+msgstr "ابزار علامت‌گذاری به عنوان انجام‌شده یا ایجاد سفارش معوقه"
+
+#. module: stock_barcode_mrp
+#. odoo-javascript
+#: code:addons/stock_barcode_mrp/static/src/models/barcode_mrp_model.js:0
+msgid "You are expected to scan one or more products."
+msgstr "انتظار می‌رود یک یا چند محصول را اسکن کنید."
+
+#. module: stock_barcode_mrp
+#. odoo-javascript
+#: code:addons/stock_barcode_mrp/static/src/models/barcode_mrp_model.js:0
+msgid "You can't add the final product of a MO as a byproduct."
+msgstr "نمی‌توانید محصول نهایی یک دستور تولید را به عنوان محصول جانبی اضافه کنید."
