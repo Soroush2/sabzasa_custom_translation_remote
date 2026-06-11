@@ -1,0 +1,14 @@
+#. module: stock_barcode_quality_mrp
+#: model:ir.model.fields,field_description:stock_barcode_quality_mrp.field_mrp_production__display_name
+msgid "Display Name"
+msgstr "عنوان نمایشی"
+
+#. module: stock_barcode_quality_mrp
+#: model:ir.model.fields,field_description:stock_barcode_quality_mrp.field_mrp_production__id
+msgid "ID"
+msgstr "شناسه"
+
+#. module: stock_barcode_quality_mrp
+#: model:ir.model,name:stock_barcode_quality_mrp.model_mrp_production
+msgid "Manufacturing Order"
+msgstr "دستور تولید"

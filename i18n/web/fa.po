@@ -27459,4 +27459,4 @@ msgstr "کوکو"
 
 #~ msgid "set (true)"
 #~ msgstr "تنظیم شده (درست)"
-##
+
