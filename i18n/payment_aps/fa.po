@@ -1,0 +1,98 @@
+#. module: payment_aps
+#: model:ir.model.fields,field_description:payment_aps.field_payment_provider__aps_access_code
+msgid "APS Access Code"
+msgstr "کد دسترسی APS"
+
+#. module: payment_aps
+#: model:ir.model.fields,field_description:payment_aps.field_payment_provider__aps_merchant_identifier
+msgid "APS Merchant Identifier"
+msgstr "شناسه تاجر APS"
+
+#. module: payment_aps
+#: model:ir.model.fields,field_description:payment_aps.field_payment_provider__aps_sha_request
+msgid "APS SHA Request Phrase"
+msgstr "عبارت درخواست SHA APS"
+
+#. module: payment_aps
+#: model:ir.model.fields,field_description:payment_aps.field_payment_provider__aps_sha_response
+msgid "APS SHA Response Phrase"
+msgstr "عبارت پاسخ SHA APS"
+
+#. module: payment_aps
+#: model_terms:ir.ui.view,arch_db:payment_aps.payment_provider_form
+msgid "Access Code"
+msgstr "کد دسترسی"
+
+#. module: payment_aps
+#: model:ir.model.fields.selection,name:payment_aps.selection__payment_provider__code__aps
+msgid "Amazon Payment Services"
+msgstr "خدمات پرداخت آمازون"
+
+#. module: payment_aps
+#: model:ir.model.fields,field_description:payment_aps.field_payment_provider__code
+msgid "Code"
+msgstr "کد"
+
+#. module: payment_aps
+#: model:ir.model.fields,field_description:payment_aps.field_payment_provider__display_name
+#: model:ir.model.fields,field_description:payment_aps.field_payment_transaction__display_name
+msgid "Display Name"
+msgstr "نام نمایشی"
+
+#. module: payment_aps
+#: model:ir.model.fields,field_description:payment_aps.field_payment_provider__id
+#: model:ir.model.fields,field_description:payment_aps.field_payment_transaction__id
+msgid "ID"
+msgstr "شناسه"
+
+#. module: payment_aps
+#: model_terms:ir.ui.view,arch_db:payment_aps.payment_provider_form
+msgid "Merchant Identifier"
+msgstr "شناسه تاجر"
+
+#. module: payment_aps
+#: model:ir.model,name:payment_aps.model_payment_provider
+msgid "Payment Provider"
+msgstr "ارائه‌دهنده پرداخت"
+
+#. module: payment_aps
+#: model:ir.model,name:payment_aps.model_payment_transaction
+msgid "Payment Transaction"
+msgstr "تراکنش پرداخت"
+
+#. module: payment_aps
+#. odoo-python
+#: code:addons/payment_aps/models/payment_transaction.py:0
+msgid "Received data with missing payment state."
+msgstr "داده‌های دریافتی فاقد وضعیت پرداخت هستند."
+
+#. module: payment_aps
+#. odoo-python
+#: code:addons/payment_aps/models/payment_transaction.py:0
+msgid "Received invalid transaction status %(status)s and reason '%(reason)s'."
+msgstr "وضعیت نامعتبر تراکنش %(status)s و دلیل '%(reason)s' دریافت شد."
+
+#. module: payment_aps
+#: model_terms:ir.ui.view,arch_db:payment_aps.payment_provider_form
+msgid "SHA Request Phrase"
+msgstr "عبارت درخواست SHA"
+
+#. module: payment_aps
+#: model_terms:ir.ui.view,arch_db:payment_aps.payment_provider_form
+msgid "SHA Response Phrase"
+msgstr "عبارت پاسخ SHA"
+
+#. module: payment_aps
+#: model:ir.model.fields,help:payment_aps.field_payment_provider__aps_access_code
+msgid "The access code associated with the merchant account."
+msgstr "کد دسترسی مرتبط با حساب تاجر."
+
+#. module: payment_aps
+#: model:ir.model.fields,help:payment_aps.field_payment_provider__aps_merchant_identifier
+msgid "The code of the merchant account to use with this provider."
+msgstr "کد حساب تجاری برای استفاده با این ارائه‌دهنده."
+
+#. module: payment_aps
+#: model:ir.model.fields,help:payment_aps.field_payment_provider__code
+msgid "The technical code of this payment provider."
+msgstr "کد فنی این ارائه‌دهنده پرداخت."
