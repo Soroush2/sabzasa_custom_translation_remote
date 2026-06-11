@@ -14995,8 +14995,7 @@ msgstr "همستر"
 msgid "hand"
 msgstr "دست"
 
-#. module: web
-#. odoo-javascript
+#. module: web#. odoo-javascript
 #: code:addons/web/static/src/core/emoji_picker/emoji_data.js:0
 msgid "hand with fingers splayed"
 msgstr "دست با انگشتان باز"
@@ -26144,7 +26143,7 @@ msgstr "زن آتش‌نشان"
 #. odoo-javascript
 #: code:addons/web/static/src/core/emoji_picker/emoji_data.js:0
 msgid "woman frowning"
-msgstr "زن اخمو"
+msgstr "زن با چهره درهم"
 
 #. module: web
 #. odoo-javascript
@@ -26156,25 +26155,25 @@ msgstr "زن جن"
 #. odoo-javascript
 #: code:addons/web/static/src/core/emoji_picker/emoji_data.js:0
 msgid "woman gesturing NO"
-msgstr "زن علامت نه"
+msgstr "زن علامت «نه» می‌دهد"
 
 #. module: web
 #. odoo-javascript
 #: code:addons/web/static/src/core/emoji_picker/emoji_data.js:0
 msgid "woman gesturing OK"
-msgstr "زن علامت خوب"
+msgstr "زن علامت «اوکی» می‌دهد"
 
 #. module: web
 #. odoo-javascript
 #: code:addons/web/static/src/core/emoji_picker/emoji_data.js:0
 msgid "woman getting haircut"
-msgstr "زن کوتاهی مو"
+msgstr "زن در حال کوتاهی مو"
 
 #. module: web
 #. odoo-javascript
 #: code:addons/web/static/src/core/emoji_picker/emoji_data.js:0
 msgid "woman getting massage"
-msgstr "زن ماساژ گیرنده"
+msgstr "زن در حال ماساژ"
 
 #. module: web
 #. odoo-javascript
@@ -26192,7 +26191,7 @@ msgstr "زن نگهبان"
 #. odoo-javascript
 #: code:addons/web/static/src/core/emoji_picker/emoji_data.js:0
 msgid "woman health worker"
-msgstr "زن کارمند بهداشت"
+msgstr "زن مددکار بهداشت"
 
 #. module: web
 #. odoo-javascript
@@ -26204,25 +26203,25 @@ msgstr "زن در حالت نیلوفر"
 #. odoo-javascript
 #: code:addons/web/static/src/core/emoji_picker/emoji_data.js:0
 msgid "woman in manual wheelchair"
-msgstr "زن در ویلچر دستی"
+msgstr "زن با ویلچر دستی"
 
 #. module: web
 #. odoo-javascript
 #: code:addons/web/static/src/core/emoji_picker/emoji_data.js:0
 msgid "woman in motorised wheelchair"
-msgstr "زن در ویلچر موتوری"
+msgstr "زن با ویلچر موتوری"
 
 #. module: web
 #. odoo-javascript
 #: code:addons/web/static/src/core/emoji_picker/emoji_data.js:0
 msgid "woman in motorized wheelchair"
-msgstr "زن در ویلچر موتوری"
+msgstr "زن با ویلچر موتوری"
 
 #. module: web
 #. odoo-javascript
 #: code:addons/web/static/src/core/emoji_picker/emoji_data.js:0
 msgid "woman in powered wheelchair"
-msgstr "زن در ویلچر برقی"
+msgstr "زن با ویلچر برقی"
 
 #. module: web
 #. odoo-javascript
@@ -26258,7 +26257,7 @@ msgstr "زن زانو زده"
 #. odoo-javascript
 #: code:addons/web/static/src/core/emoji_picker/emoji_data.js:0
 msgid "woman lifting weights"
-msgstr "زن وزنه بردار"
+msgstr "زن وزنه‌بردار"
 
 #. module: web
 #. odoo-javascript
@@ -26282,7 +26281,7 @@ msgstr "زن دوچرخه‌سواری کوهستان"
 #. odoo-javascript
 #: code:addons/web/static/src/core/emoji_picker/emoji_data.js:0
 msgid "woman office worker"
-msgstr "زن کارمند"
+msgstr "زن کارمند اداری"
 
 #. module: web
 #. odoo-javascript
@@ -26312,13 +26311,13 @@ msgstr "زن افسر پلیس"
 #. odoo-javascript
 #: code:addons/web/static/src/core/emoji_picker/emoji_data.js:0
 msgid "woman pouting"
-msgstr "زن ترشرو"
+msgstr "زن با قیافه ترش"
 
 #. module: web
 #. odoo-javascript
 #: code:addons/web/static/src/core/emoji_picker/emoji_data.js:0
 msgid "woman raising hand"
-msgstr "زن دست بالا"
+msgstr "زن دست بلند کرده"
 
 #. module: web
 #. odoo-javascript
@@ -26366,7 +26365,7 @@ msgstr "زن ایستاده"
 #. odoo-javascript
 #: code:addons/web/static/src/core/emoji_picker/emoji_data.js:0
 msgid "woman student"
-msgstr "زن دانش آموز"
+msgstr "زن دانش‌آموز یا دانشجو"
 
 #. module: web
 #. odoo-javascript
@@ -26402,25 +26401,25 @@ msgstr "زن معلم"
 #. odoo-javascript
 #: code:addons/web/static/src/core/emoji_picker/emoji_data.js:0
 msgid "woman technologist"
-msgstr "زن فناور"
+msgstr "زن متخصص فناوری"
 
 #. module: web
 #. odoo-javascript
 #: code:addons/web/static/src/core/emoji_picker/emoji_data.js:0
 msgid "woman tipping hand"
-msgstr "زن دست انعام"
+msgstr "زن با دست انعام‌گیر"
 
 #. module: web
 #. odoo-javascript
 #: code:addons/web/static/src/core/emoji_picker/emoji_data.js:0
 msgid "woman vampire"
-msgstr "زن خون آشام"
+msgstr "زن خون‌آشام"
 
 #. module: web
 #. odoo-javascript
 #: code:addons/web/static/src/core/emoji_picker/emoji_data.js:0
 msgid "woman walking"
-msgstr "زن راه‌رو"
+msgstr "زن در حال راه رفتن"
 
 #. module: web
 #. odoo-javascript
@@ -26516,7 +26515,7 @@ msgstr "زنان"
 #. odoo-javascript
 #: code:addons/web/static/src/core/emoji_picker/emoji_data.js:0
 msgid "women holding hands"
-msgstr "زنان دست در دست"
+msgstr "زنان دست در دست هم"
 
 #. module: web
 #. odoo-javascript
@@ -26576,7 +26575,7 @@ msgstr "پشم"
 #. odoo-javascript
 #: code:addons/web/static/src/core/emoji_picker/emoji_data.js:0
 msgid "woozy face"
-msgstr "چهره خواب‌آلود"
+msgstr "چهره مریض‌حال"
 
 #. module: web
 #. odoo-javascript
@@ -26624,19 +26623,19 @@ msgstr "عبادت"
 #. odoo-javascript
 #: code:addons/web/static/src/core/emoji_picker/emoji_data.js:0
 msgid "wrap"
-msgstr "بسته بندی"
+msgstr "بسته‌بندی"
 
 #. module: web
 #. odoo-javascript
 #: code:addons/web/static/src/core/emoji_picker/emoji_data.js:0
 msgid "wrapped"
-msgstr "بسته بندی شده"
+msgstr "بسته‌بندی شده"
 
 #. module: web
 #. odoo-javascript
 #: code:addons/web/static/src/core/emoji_picker/emoji_data.js:0
 msgid "wrapped gift"
-msgstr "هدیه بسته بندی شده"
+msgstr "هدیه بسته‌بندی شده"
 
 #. module: web
 #. odoo-javascript
@@ -26654,7 +26653,7 @@ msgstr "کشتی گرفتن"
 #. odoo-javascript
 #: code:addons/web/static/src/core/emoji_picker/emoji_data.js:0
 msgid "wrestler"
-msgstr "کشتی گیر"
+msgstr "کشتی‌گیر"
 
 #. module: web
 #. odoo-javascript
@@ -26666,7 +26665,7 @@ msgstr "نوشتن"
 #. odoo-javascript
 #: code:addons/web/static/src/core/emoji_picker/emoji_data.js:0
 msgid "writing hand"
-msgstr "دست نوشتن"
+msgstr "دست در حال نوشتن"
 
 #. module: web
 #. odoo-javascript
@@ -26702,7 +26701,7 @@ msgstr "خمیازه"
 #. odoo-javascript
 #: code:addons/web/static/src/core/emoji_picker/emoji_data.js:0
 msgid "yawning face"
-msgstr "چهره خمیازه کش"
+msgstr "چهره خمیازه‌کش"
 
 #. module: web
 #. odoo-javascript
@@ -26792,7 +26791,7 @@ msgstr "خوشمزه"
 #. odoo-javascript
 #: code:addons/web/static/src/core/emoji_picker/emoji_data.js:0
 msgid "yuèbǐng"
-msgstr "یوئه بینگ"
+msgstr "یوئه‌بینگ"
 
 #. module: web
 #. odoo-javascript
@@ -26824,7 +26823,7 @@ msgstr "زیپ"
 #. odoo-javascript
 #: code:addons/web/static/src/core/emoji_picker/emoji_data.js:0
 msgid "zipper-mouth face"
-msgstr "چهره دهان بسته"
+msgstr "چهره با دهان زیپ‌شده"
 
 #. module: web
 #. odoo-javascript
@@ -26902,7 +26901,7 @@ msgstr "\"مبلغ ماهانه\""
 #. odoo-javascript
 #: code:addons/web/static/src/core/emoji_picker/emoji_data.js:0
 msgid "“no vacancy”"
-msgstr "\"بدون جا\""
+msgstr "\"بدون جای خالی\""
 
 #. module: web
 #. odoo-javascript
@@ -26914,7 +26913,7 @@ msgstr "\"غیر رایگان\""
 #. odoo-javascript
 #: code:addons/web/static/src/core/emoji_picker/emoji_data.js:0
 msgid "“open for business”"
-msgstr "\"باز برای کسب و کار\""
+msgstr "\"باز برای کسب‌وکار\""
 
 #. module: web
 #. odoo-javascript
@@ -27459,4 +27458,4 @@ msgstr "کوکو"
 
 #~ msgid "set (true)"
 #~ msgstr "تنظیم شده (درست)"
-
+##
