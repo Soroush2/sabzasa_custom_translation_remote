@@ -1,0 +1,29 @@
+#. module: mrp_landed_costs
+#: model:ir.model.fields,field_description:mrp_landed_costs.field_stock_landed_cost__target_model
+msgid "Apply On"
+msgstr "اعمال بر روی"
+
+#. module: mrp_landed_costs
+#: model:ir.model.fields,field_description:mrp_landed_costs.field_stock_landed_cost__display_name
+msgid "Display Name"
+msgstr "عنوان نمایشی"
+
+#. module: mrp_landed_costs
+#: model:ir.model.fields,field_description:mrp_landed_costs.field_stock_landed_cost__id
+msgid "ID"
+msgstr "شناسه"
+
+#. module: mrp_landed_costs
+#: model:ir.model.fields.selection,name:mrp_landed_costs.selection__stock_landed_cost__target_model__manufacturing
+msgid "Manufacturing Orders"
+msgstr "دستورات تولید"
+
+#. module: mrp_landed_costs
+#: model:ir.model.fields,field_description:mrp_landed_costs.field_stock_landed_cost__mrp_production_ids
+msgid "Manufacturing order"
+msgstr "دستور تولید"
+
+#. module: mrp_landed_costs
+#: model:ir.model,name:mrp_landed_costs.model_stock_landed_cost
+msgid "Stock Landed Cost"
+msgstr "هزینه سربار موجودی"

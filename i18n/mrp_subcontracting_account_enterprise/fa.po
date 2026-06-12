@@ -1,0 +1,52 @@
+#. module: mrp_subcontracting_account_enterprise
+#: model_terms:ir.ui.view,arch_db:mrp_subcontracting_account_enterprise.mrp_report_pivot_view_inherit_subcontracting
+msgid "Average Subcontracting Cost / Unit"
+msgstr "میانگین هزینه پیمانکاری / واحد"
+
+#. module: mrp_subcontracting_account_enterprise
+#: model:ir.model.fields,field_description:mrp_subcontracting_account_enterprise.field_mrp_report__display_name
+msgid "Display Name"
+msgstr "عنوان نمایشی"
+
+#. module: mrp_subcontracting_account_enterprise
+#: model:ir.model.fields,field_description:mrp_subcontracting_account_enterprise.field_mrp_report__id
+msgid "Id"
+msgstr "شناسه"
+
+#. module: mrp_subcontracting_account_enterprise
+#: model:ir.model,name:mrp_subcontracting_account_enterprise.model_mrp_report
+msgid "Manufacturing Report"
+msgstr "گزارش تولید"
+
+#. module: mrp_subcontracting_account_enterprise
+#: model:ir.model.fields,help:mrp_subcontracting_account_enterprise.field_mrp_report__unit_subcontracting_cost
+msgid ""
+"Subcontracting cost per unit produced (in product UoM) of manufacturing order"
+msgstr "هزینه پیمانکاری به ازای هر واحد تولیدشده (بر حسب واحد اندازه‌گیری محصول) در دستور تولید"
+
+#. module: mrp_subcontracting_account_enterprise
+#: model:ir.model.fields,field_description:mrp_subcontracting_account_enterprise.field_mrp_report__total_cost
+msgid "Total Cost"
+msgstr "کل هزینه"
+
+#. module: mrp_subcontracting_account_enterprise
+#: model:ir.model.fields,field_description:mrp_subcontracting_account_enterprise.field_mrp_report__subcontracting_cost
+msgid "Total Subcontracting Cost"
+msgstr "کل هزینه پیمانکاری"
+
+#. module: mrp_subcontracting_account_enterprise
+#: model:ir.model.fields,field_description:mrp_subcontracting_account_enterprise.field_mrp_report__unit_subcontracting_cost
+msgid "Total Subcontracting Cost / Unit"
+msgstr "کل هزینه پیمانکاری / واحد"
+
+#. module: mrp_subcontracting_account_enterprise
+#: model:ir.model.fields,help:mrp_subcontracting_account_enterprise.field_mrp_report__total_cost
+msgid ""
+"Total cost of manufacturing order (component + operation costs + "
+"subcontracting cost)"
+msgstr "کل هزینه دستور تولید (هزینه قطعات + عملیات + پیمانکاری)"
+
+#. module: mrp_subcontracting_account_enterprise
+#: model:ir.model.fields,help:mrp_subcontracting_account_enterprise.field_mrp_report__subcontracting_cost
+msgid "Total cost of subcontracting for manufacturing order"
+msgstr "کل هزینه پیمانکاری برای دستور تولید"
