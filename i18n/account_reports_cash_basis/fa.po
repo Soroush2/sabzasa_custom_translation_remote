@@ -1,0 +1,38 @@
+#. module: account_reports_cash_basis
+#: model:ir.model,name:account_reports_cash_basis.model_account_report
+msgid "Accounting Report"
+msgstr "گزارش حسابداری"
+
+#. module: account_reports_cash_basis
+#: model:ir.model.fields,field_description:account_reports_cash_basis.field_account_report__filter_cash_basis
+msgid "Cash Basis"
+msgstr "مبنای نقدی"
+
+#. module: account_reports_cash_basis
+#. odoo-javascript
+#: code:addons/account_reports_cash_basis/static/src/components/cash_basis_report/filter_extra_options.xml:0
+#, python-format
+msgid "Cash Basis Method"
+msgstr "روش مبنای نقدی"
+
+#. module: account_reports_cash_basis
+#: model:ir.model.fields,help:account_reports_cash_basis.field_account_report__filter_cash_basis
+msgid "Display the option to switch to cash basis mode."
+msgstr "نمایش گزینهٔ تغییر به حالت مبنای نقدی."
+
+#. module: account_reports_cash_basis
+#: model:ir.model.fields,field_description:account_reports_cash_basis.field_account_bank_statement_line__impacting_cash_basis
+#: model:ir.model.fields,field_description:account_reports_cash_basis.field_account_move__impacting_cash_basis
+#: model:ir.model.fields,field_description:account_reports_cash_basis.field_account_payment__impacting_cash_basis
+msgid "Impacting Cash Basis"
+msgstr "تأثیرگذار بر مبنای نقدی"
+
+#. module: account_reports_cash_basis
+#: model:ir.model,name:account_reports_cash_basis.model_account_move
+msgid "Journal Entry"
+msgstr "سند دفتر روزنامه"
+
+#. module: account_reports_cash_basis
+#: model:ir.model,name:account_reports_cash_basis.model_account_move_line
+msgid "Journal Item"
+msgstr "ردیف دفتر روزنامه"

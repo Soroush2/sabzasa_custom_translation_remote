@@ -1,0 +1,51 @@
+
+#. module: pos_imin
+#. odoo-javascript
+#: code:addons/pos_imin/static/src/app/utils/imin_printer.js:0
+msgid "An unknown error occurred: %s"
+msgstr "یک خطای ناشناخته رخ داد: %s"
+
+#. module: pos_imin
+#: model:ir.model,name:pos_imin.model_res_config_settings
+msgid "Config Settings"
+msgstr "تنظیمات پیکربندی"
+
+#. module: pos_imin
+#: model:ir.model.fields,field_description:pos_imin.field_res_config_settings__display_name
+msgid "Display Name"
+msgstr "نام نمایشی"
+
+#. module: pos_imin
+#: model:ir.model.fields,field_description:pos_imin.field_res_config_settings__id
+msgid "ID"
+msgstr "شناسه"
+
+#. module: pos_imin
+#. odoo-javascript
+#: code:addons/pos_imin/static/src/app/utils/imin_printer.js:0
+msgid "No paper feed"
+msgstr "کاغذ تغذیه نمی‌شود"
+
+#. module: pos_imin
+#. odoo-javascript
+#: code:addons/pos_imin/static/src/app/utils/imin_printer.js:0
+msgid "Paper running out"
+msgstr "کاغذ رو به اتمام است"
+
+#. module: pos_imin
+#. odoo-javascript
+#: code:addons/pos_imin/static/src/app/utils/imin_printer.js:0
+msgid "Print head open"
+msgstr "هد چاپ باز است"
+
+#. module: pos_imin
+#. odoo-javascript
+#: code:addons/pos_imin/static/src/app/utils/imin_printer.js:0
+msgid "Printing failed"
+msgstr "چاپ ناموفق بود"
+
+#. module: pos_imin
+#. odoo-javascript
+#: code:addons/pos_imin/static/src/app/utils/imin_printer.js:0
+msgid "The printer is not connected or not powered on"
+msgstr "چاپگر متصل نیست یا روشن نشده است"

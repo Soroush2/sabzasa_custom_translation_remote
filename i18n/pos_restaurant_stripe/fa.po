@@ -1,0 +1,14 @@
+#. module: pos_restaurant_stripe
+#: model:ir.model.fields,field_description:pos_restaurant_stripe.field_pos_payment__display_name
+msgid "Display Name"
+msgstr "نام نمایشی"
+
+#. module: pos_restaurant_stripe
+#: model:ir.model.fields,field_description:pos_restaurant_stripe.field_pos_payment__id
+msgid "ID"
+msgstr "شناسه"
+
+#. module: pos_restaurant_stripe
+#: model:ir.model,name:pos_restaurant_stripe.model_pos_payment
+msgid "Point of Sale Payments"
+msgstr "پرداخت‌های پایانه فروش"

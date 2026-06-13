@@ -1,0 +1,53 @@
+#. module: account_reports_cash_basis
+#: model:ir.model,name:account_reports_cash_basis.model_account_report
+msgid "Accounting Report"
+msgstr "گزارش حسابداری"
+
+#. module: account_reports_cash_basis
+#: model:ir.model.fields,field_description:account_reports_cash_basis.field_account_report__filter_cash_basis
+msgid "Cash Basis"
+msgstr "مبنای نقدی"
+
+#. module: account_reports_cash_basis
+#. odoo-javascript
+#: code:addons/account_reports_cash_basis/static/src/components/cash_basis_report/filter_extra_options.xml:0
+#, python-format
+msgid "Cash Basis Method"
+msgstr "روش مبنای نقدی"
+
+#. module: account_reports_cash_basis
+#: model:ir.model.fields,help:account_reports_cash_basis.field_account_report__filter_cash_basis
+msgid "Display the option to switch to cash basis mode."
+msgstr "نمایش گزینه برای تغییر به حالت مبنای نقدی."
+
+#. module: account_reports_cash_basis
+#: model:ir.model.fields,field_description:account_reports_cash_basis.field_account_bank_statement_line__impacting_cash_basis
+#: model:ir.model.fields,field_description:account_reports_cash_basis.field_account_move__impacting_cash_basis
+#: model:ir.model.fields,field_description:account_reports_cash_basis.field_account_payment__impacting_cash_basis
+msgid "Impacting Cash Basis"
+msgstr "مؤثر بر مبنای نقدی"
+
+#. module: account_reports_cash_basis
+#: model:ir.model,name:account_reports_cash_basis.model_account_move
+msgid "Journal Entry"
+msgstr "سند دفتر روزنامه"
+
+#. module: account_reports_cash_basis
+#: model:ir.model,name:account_reports_cash_basis.model_account_move_line
+msgid "Journal Item"
+msgstr "آیتم دفتر روزنامه"
+
+#. module: account_reports_tax_reminder
+#: model:ir.model,name:account_reports_tax_reminder.model_account_move
+msgid "Journal Entry"
+msgstr "سند دفتر روزنامه"
+
+#. module: account_reports_tax_reminder
+#: model:mail.activity.type,name:account_reports_tax_reminder.mail_activity_type_tax_report_to_be_sent
+msgid "Tax Report Ready"
+msgstr "گزارش مالیاتی آماده است"
+
+#. module: account_reports_tax_reminder
+#: model:mail.activity.type,summary:account_reports_tax_reminder.mail_activity_type_tax_report_to_be_sent
+msgid "Tax report is ready to be sent to the administration"
+msgstr "گزارش مالیاتی آماده ارسال به مرجع مربوطه است"

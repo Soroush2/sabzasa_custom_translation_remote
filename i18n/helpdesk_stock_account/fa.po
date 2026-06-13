@@ -1,0 +1,34 @@
+#. module: helpdesk_stock_account
+#: model:ir.model,name:helpdesk_stock_account.model_account_move_reversal
+msgid "Account Move Reversal"
+msgstr "برگشت سند حسابداری"
+
+#. module: helpdesk_stock_account
+#: model:ir.model.fields,help:helpdesk_stock_account.field_account_move_reversal__tracking
+msgid "Ensure the traceability of a storable product in your warehouse."
+msgstr "قابلیت رهگیری محصول قابل انبارش را در انبار خود تضمین کنید."
+
+#. module: helpdesk_stock_account
+#: model:ir.model.fields,field_description:helpdesk_stock_account.field_account_move_reversal__lot_id
+msgid "Lot/Serial Number"
+msgstr "سری ساخت/شماره سریال"
+
+#. module: helpdesk_stock_account
+#: model:ir.model.fields,field_description:helpdesk_stock_account.field_account_move_reversal__product_id
+msgid "Product"
+msgstr "محصول"
+
+#. module: helpdesk_stock_account
+#: model:ir.model.fields,help:helpdesk_stock_account.field_account_move_reversal__product_id
+msgid "Product this ticket is about. If selected, only the sales orders, deliveries and invoices including this product will be visible."
+msgstr "محصولی که این تیکت مربوط به آن است. در صورت انتخاب، تنها سفارش‌های فروش، تحویل‌ها و فاکتورهای شامل این محصول نمایش داده خواهند شد."
+
+#. module: helpdesk_stock_account
+#: model:ir.model.fields,field_description:helpdesk_stock_account.field_account_move_reversal__suitable_product_ids
+msgid "Suitable Product"
+msgstr "محصول مناسب"
+
+#. module: helpdesk_stock_account
+#: model:ir.model.fields,field_description:helpdesk_stock_account.field_account_move_reversal__tracking
+msgid "Tracking"
+msgstr "رهگیری"

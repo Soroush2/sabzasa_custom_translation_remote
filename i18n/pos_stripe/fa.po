@@ -1,0 +1,97 @@
+#. module: pos_stripe
+#: model:ir.model.fields,field_description:pos_stripe.field_pos_payment_method__display_name
+msgid "Display Name"
+msgstr "نام نمایشی"
+
+#. module: pos_stripe
+#. odoo-python
+#: code:addons/pos_stripe/models/pos_payment_method.py:0
+msgid "Do not have access to fetch token from Stripe"
+msgstr "دسترسی لازم برای دریافت توکن از Stripe را ندارید"
+
+#. module: pos_stripe
+#: model_terms:ir.ui.view,arch_db:pos_stripe.pos_payment_method_view_form_inherit_pos_stripe
+msgid ""
+"Don't forget to complete Stripe connect before using this payment method."
+msgstr "فراموش نکنید پیش از استفاده از این روش پرداخت، اتصال Stripe را تکمیل کنید."
+
+#. module: pos_stripe
+#. odoo-javascript
+#: code:addons/pos_stripe/static/src/app/payment_stripe.js:0
+msgid "Failed to discover: %s"
+msgstr "کشف ناموفق: %s"
+
+#. module: pos_stripe
+#. odoo-javascript
+#: code:addons/pos_stripe/static/src/app/payment_stripe.js:0
+msgid "Failed to load resource: net::ERR_INTERNET_DISCONNECTED."
+msgstr "بارگذاری منبع ناموفق بود: net::ERR_INTERNET_DISCONNECTED."
+
+#. module: pos_stripe
+#: model:ir.model.fields,field_description:pos_stripe.field_pos_payment_method__id
+msgid "ID"
+msgstr "شناسه"
+
+#. module: pos_stripe
+#. odoo-javascript
+#: code:addons/pos_stripe/static/src/app/payment_stripe.js:0
+msgid "No available Stripe readers."
+msgstr "هیچ کارت‌خوان Stripe در دسترس نیست."
+
+#. module: pos_stripe
+#. odoo-javascript
+#: code:addons/pos_stripe/static/src/app/payment_stripe.js:0
+msgid "Payment cancelled because not reader connected"
+msgstr "پرداخت لغو شد زیرا هیچ کارت‌خوانی متصل نیست"
+
+#. module: pos_stripe
+#: model:ir.model,name:pos_stripe.model_pos_payment_method
+msgid "Point of Sale Payment Methods"
+msgstr "روش‌های پرداخت پایانه فروش"
+
+#. module: pos_stripe
+#. odoo-javascript
+#: code:addons/pos_stripe/static/src/app/payment_stripe.js:0
+msgid "Reader disconnected"
+msgstr "کارت‌خوان قطع شد"
+
+#. module: pos_stripe
+#. odoo-python
+#: code:addons/pos_stripe/models/pos_payment_method.py:0
+msgid "Stripe"
+msgstr "استریپ"
+
+#. module: pos_stripe
+#. odoo-javascript
+#: code:addons/pos_stripe/static/src/app/payment_stripe.js:0
+msgid "Stripe Error"
+msgstr "خطای Stripe"
+
+#. module: pos_stripe
+#: model:ir.model.fields,field_description:pos_stripe.field_pos_payment_method__stripe_serial_number
+msgid "Stripe Serial Number"
+msgstr "شماره سریال Stripe"
+
+#. module: pos_stripe
+#. odoo-python
+#: code:addons/pos_stripe/models/pos_payment_method.py:0
+msgid "Stripe payment provider for company %s is missing"
+msgstr "ارائه‌دهنده پرداخت Stripe برای شرکت %s وجود ندارد"
+
+#. module: pos_stripe
+#. odoo-javascript
+#: code:addons/pos_stripe/static/src/app/payment_stripe.js:0
+msgid "Stripe readers %s not listed in your account"
+msgstr "کارت‌خوان‌های Stripe %s در حساب شما ثبت نشده‌اند"
+
+#. module: pos_stripe
+#. odoo-python
+#: code:addons/pos_stripe/models/pos_payment_method.py:0
+msgid ""
+"Terminal %(terminal)s is already used on payment method %(payment_method)s."
+msgstr "ترمینال %(terminal)s قبلاً در روش پرداخت %(payment_method)s استفاده شده است."
+
+#. module: pos_stripe
+#: model:ir.model.fields,help:pos_stripe.field_pos_payment_method__stripe_serial_number
+msgid "[Serial number of the stripe terminal], for example: WSC513105011295"
+msgstr "[شماره سریال ترمینال Stripe]، برای مثال: WSC513105011295"

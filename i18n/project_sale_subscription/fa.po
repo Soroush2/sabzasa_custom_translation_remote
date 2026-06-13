@@ -1,0 +1,27 @@
+
+#. module: project_sale_subscription
+#: model:ir.model.fields,field_description:project_sale_subscription.field_project_project__subscriptions_count
+msgid "# Subscriptions"
+msgstr "تعداد اشتراک‌ها"
+
+#. module: project_sale_subscription
+#: model:ir.model,name:project_sale_subscription.model_project_project
+msgid "Project"
+msgstr "پروژه"
+
+#. module: project_sale_subscription
+#: model:ir.model,name:project_sale_subscription.model_sale_order
+msgid "Sales Order"
+msgstr "سفارش فروش"
+
+#. module: project_sale_subscription
+#: model:ir.model,name:project_sale_subscription.model_sale_order_line
+msgid "Sales Order Line"
+msgstr "سطر سفارش‌فروش"
+
+#. module: project_sale_subscription
+#. odoo-python
+#: code:addons/project_sale_subscription/models/project.py:0
+#, python-format
+msgid "Subscriptions"
+msgstr "اشتراک ها"

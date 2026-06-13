@@ -1,0 +1,14 @@
+#. module: account_avatax_stock
+#: model:ir.model,name:account_avatax_stock.model_account_move
+msgid "Journal Entry"
+msgstr "سند حسابداری"
+
+#. module: account_avatax_stock
+#: model:ir.model,name:account_avatax_stock.model_account_external_tax_mixin
+msgid "Mixin to manage common parts of external tax calculation"
+msgstr "Mixin برای مدیریت بخش‌های مشترک محاسبه مالیات خارجی"
+
+#. module: account_avatax_stock
+#: model:ir.model,name:account_avatax_stock.model_sale_order
+msgid "Sales Order"
+msgstr "سفارش فروش"

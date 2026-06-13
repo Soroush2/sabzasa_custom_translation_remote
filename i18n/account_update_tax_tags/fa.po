@@ -1,0 +1,94 @@
+#. module: account_update_tax_tags
+#: model:ir.model.fields,field_description:account_update_tax_tags.field_account_update_tax_tags_wizard__company_id
+msgid "Company"
+msgstr "شرکت"
+
+#. module: account_update_tax_tags
+#: model:ir.model.fields,field_description:account_update_tax_tags.field_account_update_tax_tags_wizard__create_uid
+msgid "Created by"
+msgstr "ایجادشده توسط"
+
+#. module: account_update_tax_tags
+#: model:ir.model.fields,field_description:account_update_tax_tags.field_account_update_tax_tags_wizard__create_date
+msgid "Created on"
+msgstr "ایجادشده در"
+
+#. module: account_update_tax_tags
+#: model:ir.model.fields,help:account_update_tax_tags.field_account_update_tax_tags_wizard__date_from
+msgid "Date from which journal items will be updated."
+msgstr "تاریخی که از آن به بعد، سطرهای سند حسابداری به‌روزرسانی خواهند شد."
+
+#. module: account_update_tax_tags
+#: model_terms:ir.ui.view,arch_db:account_update_tax_tags.view_account_update_tax_tags_wizard_form
+msgid "Discard"
+msgstr "انصراف"
+
+#. module: account_update_tax_tags
+#: model:ir.model.fields,field_description:account_update_tax_tags.field_account_update_tax_tags_wizard__display_lock_date_warning
+msgid "Display Lock Date Warning"
+msgstr "نمایش هشدار تاریخ بستن مالیاتی"
+
+#. module: account_update_tax_tags
+#: model:ir.model.fields,field_description:account_update_tax_tags.field_account_update_tax_tags_wizard__display_name
+msgid "Display Name"
+msgstr "نام نمایشی"
+
+#. module: account_update_tax_tags
+#: model:ir.model.fields,field_description:account_update_tax_tags.field_account_update_tax_tags_wizard__id
+msgid "ID"
+msgstr "شناسه"
+
+#. module: account_update_tax_tags
+#: model:ir.model.fields,field_description:account_update_tax_tags.field_account_update_tax_tags_wizard__write_uid
+msgid "Last Updated by"
+msgstr "آخرین ویرایش توسط"
+
+#. module: account_update_tax_tags
+#: model:ir.model.fields,field_description:account_update_tax_tags.field_account_update_tax_tags_wizard__write_date
+msgid "Last Updated on"
+msgstr "آخرین به‌روزرسانی در"
+
+#. module: account_update_tax_tags
+#: model:ir.model.fields,field_description:account_update_tax_tags.field_account_update_tax_tags_wizard__date_from
+msgid "Starting from"
+msgstr "شروع از"
+
+#. module: account_update_tax_tags
+#: model_terms:ir.ui.view,arch_db:account_update_tax_tags.view_account_update_tax_tags_wizard_form
+msgid "The date you chose is violating the tax lock date, do this at your own risk."
+msgstr "تاریخ انتخابی شما با تاریخ بستن مالیاتی تداخل دارد، این کار را با مسئولیت خود انجام دهید."
+
+#. module: account_update_tax_tags
+#: model_terms:ir.ui.view,arch_db:account_update_tax_tags.view_account_update_tax_tags_wizard_form
+msgid "Update"
+msgstr "به‌روزرسانی"
+
+#. module: account_update_tax_tags
+#: model:ir.model,name:account_update_tax_tags.model_account_update_tax_tags_wizard
+msgid "Update Tax Tags Wizard"
+msgstr "راهنمای به‌روزرسانی برچسب‌های مالیاتی"
+
+#. module: account_update_tax_tags
+#: model:ir.actions.act_window,name:account_update_tax_tags.action_open_wizard
+#: model_terms:ir.ui.view,arch_db:account_update_tax_tags.res_config_settings_view_form
+msgid "Update tax tags on existing Journal Entries"
+msgstr "به‌روزرسانی برچسب‌های مالیاتی در سندهای حسابداری موجود"
+
+#. module: account_update_tax_tags
+#. odoo-python
+#: code:addons/account_update_tax_tags/wizard/account_update_tax_tags_wizard.py:0
+msgid "Update with children taxes that are child of multiple parents is not supported."
+msgstr "به‌روزرسانی شامل مالیات‌های فرعی که زیرمجموعه چندین مالیات اصلی هستند، پشتیبانی نمی‌شود."
+
+#. module: account_update_tax_tags
+#: model_terms:ir.ui.view,arch_db:account_update_tax_tags.view_account_update_tax_tags_wizard_form
+msgid ""
+"Updating tax tags on existing Journal Entries is an <b>irreversible</b> action that will impact\n"
+"                    your reports.<br/>\n"
+"                    It is highly recommended to backup your database beforehand.<br/>\n"
+"                    The update will change tax tags on your accounting history, starting from and including selected date,\n"
+"                    so that it matches with the current configuration of your taxes.<br/>"
+msgstr ""
+"به‌روزرسانی برچسب‌های مالیاتی در سندهای حسابداری موجود، یک اقدام <b>غیرقابل بازگشت</b> است که بر گزارش‌های شما تأثیر می‌گذارد.<br/>\n"
+"اکیداً توصیه می‌شود پیش از این کار از پایگاه داده خود پشتیبان (بک‌آپ) تهیه کنید.<br/>\n"
+"این به‌روزرسانی، برچسب‌های مالیاتی را در سوابق حسابداری شما، از تاریخ انتخابی (شامل خود آن تاریخ) به بعد تغییر می‌دهد تا با پیکربندی فعلی مالیات‌های شما مطابقت داشته باشد.<br/>"

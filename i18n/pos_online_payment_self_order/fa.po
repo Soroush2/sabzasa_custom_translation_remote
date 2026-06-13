@@ -1,0 +1,122 @@
+
+#. module: pos_online_payment_self_order
+#: model:ir.model,name:pos_online_payment_self_order.model_res_config_settings
+msgid "Config Settings"
+msgstr "تنظیمات پیکربندی"
+
+#. module: pos_online_payment_self_order
+#: model:ir.model.fields,field_description:pos_online_payment_self_order.field_payment_transaction__display_name
+#: model:ir.model.fields,field_description:pos_online_payment_self_order.field_pos_config__display_name
+#: model:ir.model.fields,field_description:pos_online_payment_self_order.field_pos_order__display_name
+#: model:ir.model.fields,field_description:pos_online_payment_self_order.field_pos_payment_method__display_name
+#: model:ir.model.fields,field_description:pos_online_payment_self_order.field_res_config_settings__display_name
+msgid "Display Name"
+msgstr "نام نمایشی"
+
+#. module: pos_online_payment_self_order
+#: model:ir.model.fields,field_description:pos_online_payment_self_order.field_payment_transaction__id
+#: model:ir.model.fields,field_description:pos_online_payment_self_order.field_pos_config__id
+#: model:ir.model.fields,field_description:pos_online_payment_self_order.field_pos_order__id
+#: model:ir.model.fields,field_description:pos_online_payment_self_order.field_pos_payment_method__id
+#: model:ir.model.fields,field_description:pos_online_payment_self_order.field_res_config_settings__id
+msgid "ID"
+msgstr "شناسه"
+
+#. module: pos_online_payment_self_order
+#: model_terms:ir.ui.view,arch_db:pos_online_payment_self_order.res_config_settings_view_form_menu
+msgid "Online Payment"
+msgstr "پرداخت آنلاین"
+
+#. module: pos_online_payment_self_order
+#. odoo-javascript
+#: code:addons/pos_online_payment_self_order/static/src/app/components/order_widget/order_widget.js:0
+msgid "Order"
+msgstr "سفارش"
+
+#. module: pos_online_payment_self_order
+#. odoo-javascript
+#: code:addons/pos_online_payment_self_order/static/src/app/components/order_widget/order_widget.js:0
+msgid "Pay"
+msgstr "پرداخت"
+
+#. module: pos_online_payment_self_order
+#. odoo-javascript
+#: code:addons/pos_online_payment_self_order/static/src/app/components/order_widget/order_widget.js:0
+msgid "Pay at cashier"
+msgstr "پرداخت نزد صندوق"
+
+#. module: pos_online_payment_self_order
+#: model_terms:ir.ui.view,arch_db:pos_online_payment_self_order.res_config_settings_view_form_menu
+msgid "Pay at cashier if empty"
+msgstr "اگر خالی بود، پرداخت نزد صندوق"
+
+#. module: pos_online_payment_self_order
+#: model_terms:ir.ui.view,arch_db:pos_online_payment_self_order.res_config_settings_view_form_menu
+msgid "Payment Methods"
+msgstr "روش‌های پرداخت"
+
+#. module: pos_online_payment_self_order
+#: model:ir.model,name:pos_online_payment_self_order.model_payment_transaction
+msgid "Payment Transaction"
+msgstr "تراکنش پرداخت"
+
+#. module: pos_online_payment_self_order
+#. odoo-javascript
+#: code:addons/pos_online_payment_self_order/static/src/app/pages/payment_page/payment_page.xml:0
+msgid "Payment in progress"
+msgstr "پرداخت در حال انجام است"
+
+#. module: pos_online_payment_self_order
+#: model:ir.model,name:pos_online_payment_self_order.model_pos_config
+msgid "Point of Sale Configuration"
+msgstr "پیکربندی پایانه فروش"
+
+#. module: pos_online_payment_self_order
+#: model:ir.model,name:pos_online_payment_self_order.model_pos_order
+msgid "Point of Sale Orders"
+msgstr "سفارشات پایانه فروش"
+
+#. module: pos_online_payment_self_order
+#: model:ir.model,name:pos_online_payment_self_order.model_pos_payment_method
+msgid "Point of Sale Payment Methods"
+msgstr "روش‌های پرداخت پایانه فروش"
+
+#. module: pos_online_payment_self_order
+#. odoo-javascript
+#: code:addons/pos_online_payment_self_order/static/src/app/pages/payment_page/payment_page.xml:0
+msgid "Scan the QR code to pay"
+msgstr "برای پرداخت کد QR را اسکن کنید"
+
+#. module: pos_online_payment_self_order
+#: model:ir.model.fields,field_description:pos_online_payment_self_order.field_pos_config__self_order_online_payment_method_id
+#: model:ir.model.fields,field_description:pos_online_payment_self_order.field_res_config_settings__pos_self_order_online_payment_method_id
+msgid "Self Online Payment"
+msgstr "پرداخت آنلاین سلف‌اُردر"
+
+#. module: pos_online_payment_self_order
+#. odoo-javascript
+#: code:addons/pos_online_payment_self_order/static/src/app/pages/payment_page/payment_page.js:0
+msgid "The current order cannot be paid (maybe it is already paid)."
+msgstr "این سفارش قابل پرداخت نیست (ممکن است قبلاً پرداخت شده باشد)."
+
+#. module: pos_online_payment_self_order
+#: model:ir.model.fields,help:pos_online_payment_self_order.field_pos_config__self_order_online_payment_method_id
+#: model:ir.model.fields,help:pos_online_payment_self_order.field_res_config_settings__pos_self_order_online_payment_method_id
+msgid ""
+"The online payment method to use when a customer pays a self-order online."
+msgstr "روش پرداخت آنلاینی که هنگام پرداخت آنلاین سلف‌اُردر توسط مشتری استفاده می‌شود."
+
+#. module: pos_online_payment_self_order
+#. odoo-python
+#: code:addons/pos_online_payment_self_order/models/pos_config.py:0
+msgid ""
+"The online payment method used for self-order in a POS config must have at "
+"least one published payment provider supporting the currency of that POS "
+"config."
+msgstr ""
+"روش پرداخت آنلاینی که برای سلف‌اُردر در پیکربندی پایانه فروش استفاده می‌شود، باید حداقل یک ارائه‌دهنده پرداختِ منتشرشده داشته باشد که ارز آن پیکربندی پایانه فروش را پشتیبانی کند."
+
+#. module: pos_online_payment_self_order
+#: model:ir.model.fields,field_description:pos_online_payment_self_order.field_pos_order__use_self_order_online_payment
+msgid "Use Self Order Online Payment"
+msgstr "استفاده از پرداخت آنلاین سلف‌اُردر"

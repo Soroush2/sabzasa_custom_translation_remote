@@ -1,0 +1,21 @@
+#. module: pos_self_order_qfpay
+#: model:ir.model.fields,field_description:pos_self_order_qfpay.field_pos_config__display_name
+#: model:ir.model.fields,field_description:pos_self_order_qfpay.field_pos_payment_method__display_name
+msgid "Display Name"
+msgstr "نام نمایشی"
+
+#. module: pos_self_order_qfpay
+#: model:ir.model.fields,field_description:pos_self_order_qfpay.field_pos_config__id
+#: model:ir.model.fields,field_description:pos_self_order_qfpay.field_pos_payment_method__id
+msgid "ID"
+msgstr "شناسه"
+
+#. module: pos_self_order_qfpay
+#: model:ir.model,name:pos_self_order_qfpay.model_pos_config
+msgid "Point of Sale Configuration"
+msgstr "پیکربندی پایانه فروش"
+
+#. module: pos_self_order_qfpay
+#: model:ir.model,name:pos_self_order_qfpay.model_pos_payment_method
+msgid "Point of Sale Payment Methods"
+msgstr "روش‌های پرداخت پایانه فروش"

@@ -1,0 +1,123 @@
+#. module: documents_product
+#: model:ir.model,name:documents_product.model_documents_workflow_rule
+msgid ""
+"A set of condition and actions which will be available to all attachments "
+"matching the conditions"
+msgstr ""
+"مجموعه‌ای از شرایط و اقدامات که برای تمامی پیوست‌های منطبق با این شرایط در دسترس خواهد بود"
+
+#. module: documents_product
+#: model_terms:ir.ui.view,arch_db:documents_product.res_config_settings_view_form
+msgid "Centralize files attached to products"
+msgstr "فایل‌های پیوست‌شده به محصولات را متمرکز کنید"
+
+#. module: documents_product
+#: model:ir.model,name:documents_product.model_res_company
+msgid "Companies"
+msgstr "شرکت‌ها"
+
+#. module: documents_product
+#: model:ir.model,name:documents_product.model_res_config_settings
+msgid "Config Settings"
+msgstr "تنظیمات پیکربندی"
+
+#. module: documents_product
+#: model:ir.model.fields,field_description:documents_product.field_documents_workflow_rule__create_model
+msgid "Create"
+msgstr "ایجاد"
+
+#. module: documents_product
+#: model:documents.tag,name:documents_product.documents_product_sheet_tag
+msgid "DataSheets"
+msgstr "برگه اطلاعات"
+
+#. module: documents_product
+#: model_terms:ir.ui.view,arch_db:documents_product.res_config_settings_view_form
+msgid "Default Tags"
+msgstr "برچسب‌های پیش‌فرض"
+
+#. module: documents_product
+#: model:ir.model,name:documents_product.model_documents_document
+msgid "Document"
+msgstr "سند"
+
+#. module: documents_product
+#: model:documents.facet,name:documents_product.documents_product_documents_facet
+msgid "Documents"
+msgstr "اسناد"
+
+#. module: documents_product
+#: model:ir.model.fields,field_description:documents_product.field_res_company__documents_product_settings
+msgid "Documents Product Settings"
+msgstr "تنظیمات اسناد محصول"
+
+#. module: documents_product
+#. odoo-python
+#: code:addons/documents_product/models/document.py:0
+#, python-format
+msgid "Invalid %s search"
+msgstr "جستجوی %s نامعتبر است"
+
+#. module: documents_product
+#: model:documents.tag,name:documents_product.documents_product_msds_tag
+msgid "MSDS"
+msgstr "برگه ایمنی (MSDS)"
+
+#. module: documents_product
+#: model:documents.tag,name:documents_product.documents_product_new_tag
+msgid "New"
+msgstr "جدید"
+
+#. module: documents_product
+#: model:documents.tag,name:documents_product.documents_product_plans_tag
+msgid "Plans"
+msgstr "نقشه‌ها"
+
+#. module: documents_product
+#: model:ir.model,name:documents_product.model_product_template
+#: model:ir.model.fields,field_description:documents_product.field_documents_document__product_template_id
+#: model:ir.model.fields,field_description:documents_product.field_res_config_settings__documents_product_settings
+msgid "Product"
+msgstr "محصول"
+
+#. module: documents_product
+#: model:ir.model.fields,field_description:documents_product.field_res_company__product_tags
+#: model:ir.model.fields,field_description:documents_product.field_res_config_settings__product_tags
+msgid "Product Tags"
+msgstr "برچسب‌های محصول"
+
+#. module: documents_product
+#: model:ir.model,name:documents_product.model_product_product
+#: model:ir.model.fields,field_description:documents_product.field_documents_document__product_id
+msgid "Product Variant"
+msgstr "گونه محصول"
+
+#. module: documents_product
+#: model:ir.model.fields,field_description:documents_product.field_res_company__product_folder
+msgid "Product Workspace"
+msgstr "فضای کاری محصول"
+
+#. module: documents_product
+#: model:ir.model.fields.selection,name:documents_product.selection__documents_workflow_rule__create_model__product_template
+msgid "Product template"
+msgstr "قالب محصول"
+
+#. module: documents_product
+#: model:documents.folder,name:documents_product.documents_product_folder
+msgid "Products"
+msgstr "محصولات"
+
+#. module: documents_product
+#: model:documents.tag,name:documents_product.documents_product_specs_tag
+msgid "Specs"
+msgstr "مشخصات فنی"
+
+#. module: documents_product
+#: model_terms:ir.ui.view,arch_db:documents_product.res_config_settings_view_form
+msgid "Workspace"
+msgstr "فضای کاری"
+
+#. module: documents_product
+#: model:ir.model.fields,field_description:documents_product.field_res_config_settings__product_folder
+msgid "product default workspace"
+msgstr "فضای کاری پیش‌فرض محصول"

@@ -1,0 +1,14 @@
+#. module: account_avatax_sale
+#: model:ir.model.fields,field_description:account_avatax_sale.field_sale_order__avatax_unique_code
+msgid "Avalara Code"
+msgstr "کد آوالارا"
+
+#. module: account_avatax_sale
+#: model:ir.model,name:account_avatax_sale.model_sale_order
+msgid "Sales Order"
+msgstr "سفارش فروش"
+
+#. module: account_avatax_sale
+#: model:ir.model.fields,help:account_avatax_sale.field_sale_order__avatax_unique_code
+msgid "Use this code to cross-reference in the Avalara portal."
+msgstr "از این کد برای ارجاع متقابل در پورتال آوالارا استفاده کنید."
