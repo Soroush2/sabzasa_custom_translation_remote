@@ -1,0 +1,14 @@
+#. module: mrp_subcontracting_quality
+#: model:ir.model.fields,field_description:mrp_subcontracting_quality.field_stock_move_line__display_name
+msgid "Display Name"
+msgstr "عنوان نمایشی"
+
+#. module: mrp_subcontracting_quality
+#: model:ir.model.fields,field_description:mrp_subcontracting_quality.field_stock_move_line__id
+msgid "ID"
+msgstr "شناسه"
+
+#. module: mrp_subcontracting_quality
+#: model:ir.model,name:mrp_subcontracting_quality.model_stock_move_line
+msgid "Product Moves (Stock Move Line)"
+msgstr "جابجایی‌های محصول (سطر انتقال موجودی)"
