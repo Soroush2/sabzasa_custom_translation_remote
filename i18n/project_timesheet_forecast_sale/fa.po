@@ -1,0 +1,139 @@
+
+#. module: project_timesheet_forecast_sale
+#. odoo-python
+#: code:addons/project_timesheet_forecast_sale/models/project.py:0
+#, python-format
+msgid "%(name)s's Timesheets and Planning Analysis"
+msgstr "تحلیل برنامه‌ریزی و برگه‌های ساعت کارکرد %(name)s"
+
+#. module: project_timesheet_forecast_sale
+#: model:ir.model,name:project_timesheet_forecast_sale.model_account_analytic_line
+msgid "Analytic Line"
+msgstr "سطر تحلیلی"
+
+#. module: project_timesheet_forecast_sale
+#: model:ir.model.fields,field_description:project_timesheet_forecast_sale.field_planning_analysis_report__billable_allocated_hours
+msgid "Billable Hours Allocated"
+msgstr "ساعت‌های تخصیص‌یافته قابل فاکتور"
+
+#. module: project_timesheet_forecast_sale
+#: model:planning.role,name:project_timesheet_forecast_sale.planning_role_consultant
+msgid "Consultant"
+msgstr "مشاور"
+
+#. module: project_timesheet_forecast_sale
+#: model:ir.model.fields,field_description:project_timesheet_forecast_sale.field_project_project__display_planning_timesheet_analysis
+msgid "Display Planning Timesheet Analysis"
+msgstr "نمایش تحلیل برگه ساعت کارکرد برنامه‌ریزی"
+
+#. module: project_timesheet_forecast_sale
+#: model:ir.model.fields,field_description:project_timesheet_forecast_sale.field_project_timesheet_forecast_report_analysis__effective_billable_hours
+msgid "Effective Billable Hours"
+msgstr "ساعت‌های قابل فاکتور مؤثر"
+
+#. module: project_timesheet_forecast_sale
+#: model:ir.model.fields,field_description:project_timesheet_forecast_sale.field_project_timesheet_forecast_report_analysis__effective_margin
+msgid "Effective Margin"
+msgstr "حاشیه سود مؤثر"
+
+#. module: project_timesheet_forecast_sale
+#: model:ir.model.fields,field_description:project_timesheet_forecast_sale.field_project_timesheet_forecast_report_analysis__effective_non_billable_hours
+msgid "Effective Non-Billable Hours"
+msgstr "ساعت‌های غیرقابل فاکتور مؤثر"
+
+#. module: project_timesheet_forecast_sale
+#: model:ir.model.fields,field_description:project_timesheet_forecast_sale.field_project_timesheet_forecast_report_analysis__effective_revenues
+msgid "Effective Revenues"
+msgstr "درآمدهای مؤثر"
+
+#. module: project_timesheet_forecast_sale
+#: model:ir.model.fields,field_description:project_timesheet_forecast_sale.field_planning_analysis_report__non_billable_allocated_hours
+msgid "Non-billable Hours Allocated"
+msgstr "ساعت‌های تخصیص‌یافته غیرقابل فاکتور"
+
+#. module: project_timesheet_forecast_sale
+#: model:ir.model.fields,field_description:project_timesheet_forecast_sale.field_project_timesheet_forecast_report_analysis__planned_billable_hours
+msgid "Planned Billable Hours"
+msgstr "ساعت‌های قابل فاکتور برنامه‌ریزی‌شده"
+
+#. module: project_timesheet_forecast_sale
+#: model:ir.model.fields,field_description:project_timesheet_forecast_sale.field_project_timesheet_forecast_report_analysis__planned_margin
+msgid "Planned Margin"
+msgstr "حاشیه سود برنامه‌ریزی‌شده"
+
+#. module: project_timesheet_forecast_sale
+#: model:ir.model.fields,field_description:project_timesheet_forecast_sale.field_project_timesheet_forecast_report_analysis__planned_non_billable_hours
+msgid "Planned Non-Billable Hours"
+msgstr "ساعت‌های غیرقابل فاکتور برنامه‌ریزی‌شده"
+
+#. module: project_timesheet_forecast_sale
+#: model:ir.model.fields,field_description:project_timesheet_forecast_sale.field_project_timesheet_forecast_report_analysis__planned_revenues
+msgid "Planned Revenues"
+msgstr "درآمدهای برنامه‌ریزی‌شده"
+
+#. module: project_timesheet_forecast_sale
+#: model:ir.model,name:project_timesheet_forecast_sale.model_planning_analysis_report
+msgid "Planning Analysis Report"
+msgstr "گزارش تحلیل برنامه‌ریزی"
+
+#. module: project_timesheet_forecast_sale
+#: model:ir.model,name:project_timesheet_forecast_sale.model_planning_slot
+msgid "Planning Shift"
+msgstr "شیفت برنامه‌ریزی"
+
+#. module: project_timesheet_forecast_sale
+#: model:ir.model,name:project_timesheet_forecast_sale.model_project_project
+msgid "Project"
+msgstr "پروژه"
+
+#. module: project_timesheet_forecast_sale
+#: model:ir.model,name:project_timesheet_forecast_sale.model_project_update
+msgid "Project Update"
+msgstr "به‌روزرسانی پروژه"
+
+#. module: project_timesheet_forecast_sale
+#: model:ir.model,name:project_timesheet_forecast_sale.model_sale_order_line
+msgid "Sales Order Line"
+msgstr "سطر سفارش فروش"
+
+#. module: project_timesheet_forecast_sale
+#: model:ir.model.fields,help:project_timesheet_forecast_sale.field_project_project__display_planning_timesheet_analysis
+msgid "Should we display the planning and timesheet analysis button?"
+msgstr "آیا باید دکمه تحلیل برنامه‌ریزی و برگه ساعت کارکرد نمایش داده شود؟"
+
+#. module: project_timesheet_forecast_sale
+#: model:planning.role,name:project_timesheet_forecast_sale.planning_role_junior_architect
+msgid "Software Junior Architect"
+msgstr "معمار جونیور نرم‌افزار"
+
+#. module: project_timesheet_forecast_sale
+#: model:planning.role,name:project_timesheet_forecast_sale.planning_role_senior_architect
+msgid "Software Senior Architect"
+msgstr "معمار سنیور نرم‌افزار"
+
+#. module: project_timesheet_forecast_sale
+#: model:ir.model.fields,help:project_timesheet_forecast_sale.field_planning_analysis_report__billable_allocated_hours
+msgid "Sum of hours allocated to shifts linked to a SOL."
+msgstr "مجموع ساعت‌های تخصیص‌یافته به شیفت‌های متصل به یک سطر سفارش فروش (SOL)."
+
+#. module: project_timesheet_forecast_sale
+#: model:ir.model.fields,help:project_timesheet_forecast_sale.field_planning_analysis_report__non_billable_allocated_hours
+msgid "Sum of hours allocated to shifts not linked to a SOL."
+msgstr "مجموع ساعت‌های تخصیص‌یافته به شیفت‌هایی که به سطر سفارش فروش (SOL) متصل نیستند."
+
+#. module: project_timesheet_forecast_sale
+#: model:ir.model,name:project_timesheet_forecast_sale.model_project_timesheet_forecast_report_analysis
+msgid "Timesheet & Planning Statistics"
+msgstr "آمار برگه ساعت کارکرد و برنامه‌ریزی"
+
+#. module: project_timesheet_forecast_sale
+#. odoo-python
+#: code:addons/project_timesheet_forecast_sale/models/project.py:0
+#, python-format
+msgid "Timesheets and Planning"
+msgstr "برگه‌های ساعت کارکرد و برنامه‌ریزی"
+
+#. module: project_timesheet_forecast_sale
+#: model_terms:ir.ui.view,arch_db:project_timesheet_forecast_sale.project_timesheet_forecast_view_kanban_inherit_sale_timesheet
+msgid "Timesheets and Planning Analysis"
+msgstr "تحلیل برگه‌های ساعت کارکرد و برنامه‌ریزی"

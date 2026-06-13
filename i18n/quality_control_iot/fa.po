@@ -1,0 +1,29 @@
+#. module: quality_control_iot
+#: model:ir.model.fields,field_description:quality_control_iot.field_quality_check_wizard__display_name
+msgid "Display Name"
+msgstr "نام نمایشی"
+
+#. module: quality_control_iot
+#: model:ir.model.fields,field_description:quality_control_iot.field_quality_check_wizard__ip
+msgid "Domain Address"
+msgstr "آدرس دامنه"
+
+#. module: quality_control_iot
+#: model:ir.model.fields,field_description:quality_control_iot.field_quality_check_wizard__id
+msgid "ID"
+msgstr "شناسه"
+
+#. module: quality_control_iot
+#: model:ir.model.fields,field_description:quality_control_iot.field_quality_check_wizard__identifier
+msgid "Identifier"
+msgstr "شناسه"
+
+#. module: quality_control_iot
+#: model:ir.model.fields,field_description:quality_control_iot.field_quality_check_wizard__iot_box_id
+msgid "IoT Box"
+msgstr "جعبه IoT"
+
+#. module: quality_control_iot
+#: model:ir.model,name:quality_control_iot.model_quality_check_wizard
+msgid "Wizard for Quality Check Pop Up"
+msgstr "ویزارد پنجره بازشوی کنترل کیفیت"

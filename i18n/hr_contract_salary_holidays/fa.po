@@ -1,0 +1,84 @@
+#. module: hr_contract_salary_holidays
+#: model_terms:ir.ui.view,arch_db:hr_contract_salary_holidays.hr_contract_view_form
+msgid "<span>Allocations</span>"
+msgstr "<span>تخصیص‌ها</span>"
+
+#. module: hr_contract_salary_holidays
+#: model:ir.model.constraint,message:hr_contract_salary_holidays.constraint_res_company_auto_allocation
+msgid ""
+"A Time Off Type is required once the Extra Time Off automatic allocation is "
+"set."
+msgstr ""
+"هنگامی که تخصیص خودکار مرخصی اضافی تنظیم می‌شود، یک نوع مرخصی الزامی است."
+
+#. module: hr_contract_salary_holidays
+#: model:ir.model.fields,field_description:hr_contract_salary_holidays.field_hr_contract__leave_allocation_id
+msgid "Allocation"
+msgstr "تخصیص"
+
+#. module: hr_contract_salary_holidays
+#. odoo-python
+#: code:addons/hr_contract_salary_holidays/controllers/main.py:0
+#, python-format
+msgid "Allocation automatically created from Contract Signature."
+msgstr "تخصیص به طور خودکار از امضای قرارداد ایجاد شده است."
+
+#. module: hr_contract_salary_holidays
+#: model:ir.model,name:hr_contract_salary_holidays.model_res_company
+msgid "Companies"
+msgstr "شرکت‌ها"
+
+#. module: hr_contract_salary_holidays
+#: model:ir.model,name:hr_contract_salary_holidays.model_res_config_settings
+msgid "Config Settings"
+msgstr "تنظیمات پیکربندی"
+
+#. module: hr_contract_salary_holidays
+#. odoo-python
+#: code:addons/hr_contract_salary_holidays/models/hr_contract.py:0
+#, python-format
+msgid "Contract has been cancelled."
+msgstr "قرارداد لغو شده است."
+
+#. module: hr_contract_salary_holidays
+#: model:ir.model,name:hr_contract_salary_holidays.model_hr_contract
+msgid "Employee Contract"
+msgstr "قرارداد کارمند"
+
+#. module: hr_contract_salary_holidays
+#: model:hr.leave.type,name:hr_contract_salary_holidays.holiday_status_eto
+msgid "Extra Time Off"
+msgstr "مرخصی اضافی"
+
+#. module: hr_contract_salary_holidays
+#: model_terms:ir.ui.view,arch_db:hr_contract_salary_holidays.res_config_settings_view_form
+msgid "Extra Time Off Allocation"
+msgstr "تخصیص مرخصی اضافی"
+
+#. module: hr_contract_salary_holidays
+#: model:ir.model.fields,field_description:hr_contract_salary_holidays.field_res_company__hr_contract_timeoff_auto_allocation
+#: model:ir.model.fields,field_description:hr_contract_salary_holidays.field_res_config_settings__hr_contract_timeoff_auto_allocation
+msgid "Extra Time Off Allocation on contract signature"
+msgstr "تخصیص مرخصی اضافی هنگام امضای قرارداد"
+
+#. module: hr_contract_salary_holidays
+#: model_terms:ir.ui.view,arch_db:hr_contract_salary_holidays.res_config_settings_view_form
+msgid ""
+"If the employee requested extra time off in his salary configurator, create "
+"automatically the allocation request"
+msgstr ""
+"اگر کارمند مرخصی اضافی را در پیکربندی حقوق خود درخواست کرده باشد، درخواست تخصیص را به طور خودکار ایجاد کن"
+
+#. module: hr_contract_salary_holidays
+#: model_terms:ir.ui.view,arch_db:hr_contract_salary_holidays.res_config_settings_view_form
+msgid ""
+"If the employee requested extra time off in his salary configurator, create "
+"automatically the allocation request."
+msgstr ""
+"اگر کارمند مرخصی اضافی را در پیکربندی حقوق خود درخواست کرده باشد، درخواست تخصیص را به طور خودکار ایجاد کن."
+
+#. module: hr_contract_salary_holidays
+#: model:ir.model.fields,field_description:hr_contract_salary_holidays.field_res_company__hr_contract_timeoff_auto_allocation_type_id
+#: model:ir.model.fields,field_description:hr_contract_salary_holidays.field_res_config_settings__hr_contract_timeoff_auto_allocation_type_id
+msgid "Time Off Type"
+msgstr "نوع مرخصی"

@@ -1,0 +1,46 @@
+#. module: sale_management_renting
+#: model_terms:ir.actions.act_window,help:sale_management_renting.sale_order_template_action
+msgid "Create your quotation template"
+msgstr "قالب پیش‌فاکتور خود را ایجاد کنید"
+
+#. module: sale_management_renting
+#: model:ir.model.fields,field_description:sale_management_renting.field_sale_order_template_line__display_name
+msgid "Display Name"
+msgstr "نام نمایشی"
+
+#. module: sale_management_renting
+#: model:ir.model.fields,field_description:sale_management_renting.field_sale_order_template_line__id
+msgid "ID"
+msgstr "شناسه"
+
+#. module: sale_management_renting
+#: model:sale.order.template.line,name:sale_management_renting.rental_order_template_line_section_1
+msgid "Optional Products Section"
+msgstr "بخش محصولات اختیاری"
+
+#. module: sale_management_renting
+#: model:ir.model,name:sale_management_renting.model_sale_order_template_line
+msgid "Quotation Template Line"
+msgstr "سطر قالب پیش‌فاکتور"
+
+#. module: sale_management_renting
+#: model:ir.ui.menu,name:sale_management_renting.menu_quotation_template
+msgid "Quotation Templates"
+msgstr "قالب‌های پیش‌فاکتور"
+
+#. module: sale_management_renting
+#: model:ir.actions.act_window,name:sale_management_renting.sale_order_template_action
+msgid "Rental Quotation Templates"
+msgstr "قالب‌های پیش‌فاکتور اجاره"
+
+#. module: sale_management_renting
+#: model_terms:ir.actions.act_window,help:sale_management_renting.sale_order_template_action
+msgid ""
+"Use templates to create polished, professional quotes in minutes.\n"
+"                Send these quotes by email and let your customers sign "
+"online.\n"
+"                Use cross-selling and discounts to push and boost your sales."
+msgstr ""
+"از قالب‌ها برای ایجاد پیش‌فاکتورهای آراسته و حرفه‌ای در چند دقیقه استفاده کنید.\n"
+"                این پیش‌فاکتورها را از طریق ایمیل ارسال کنید و به مشتریان خود اجازه دهید به‌صورت آنلاین امضا کنند.\n"
+"                از فروش مکمل و تخفیف‌ها برای افزایش و تقویت فروش خود استفاده کنید."

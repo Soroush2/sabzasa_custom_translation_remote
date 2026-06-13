@@ -1,0 +1,14 @@
+#. module: mail_enterprise
+#: model:ir.model.fields,field_description:mail_enterprise.field_publisher_warranty_contract__display_name
+msgid "Display Name"
+msgstr "نام نمایشی"
+
+#. module: mail_enterprise
+#: model:ir.model.fields,field_description:mail_enterprise.field_publisher_warranty_contract__id
+msgid "ID"
+msgstr "شناسه"
+
+#. module: mail_enterprise
+#: model:ir.model,name:mail_enterprise.model_publisher_warranty_contract
+msgid "Publisher Warranty Contract For IoT Box"
+msgstr "قرارداد گارانتی ناشر برای جعبه IoT"

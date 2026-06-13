@@ -1,0 +1,160 @@
+#. module: spreadsheet_dashboard_hr_expense
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_hr_expense/data/files/expense_sample_dashboard.json:0
+msgid "# Expenses"
+msgstr "# هزینه‌ها"
+
+#. module: spreadsheet_dashboard_hr_expense
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_hr_expense/data/files/expense_sample_dashboard.json:0
+msgid "Category"
+msgstr "دسته‌بندی"
+
+#. module: spreadsheet_dashboard_hr_expense
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_hr_expense/data/files/expense_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_hr_expense/data/files/expense_sample_dashboard.json:0
+msgid "Employee"
+msgstr "کارمند"
+
+#. module: spreadsheet_dashboard_hr_expense
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_hr_expense/data/files/expense_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_hr_expense/data/files/expense_sample_dashboard.json:0
+msgid "Expense"
+msgstr "هزینه"
+
+#. module: spreadsheet_dashboard_hr_expense
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_hr_expense/data/files/expense_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_hr_expense/data/files/expense_sample_dashboard.json:0
+#: model:spreadsheet.dashboard,name:spreadsheet_dashboard_hr_expense.spreadsheet_dashboard_expense
+msgid "Expenses"
+msgstr "هزینه‌ها"
+
+#. module: spreadsheet_dashboard_hr_expense
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_hr_expense/data/files/expense_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_hr_expense/data/files/expense_sample_dashboard.json:0
+msgid "Expenses Analysis"
+msgstr "تحلیل هزینه‌ها"
+
+#. module: spreadsheet_dashboard_hr_expense
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_hr_expense/data/files/expense_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_hr_expense/data/files/expense_sample_dashboard.json:0
+msgid "KPI - Expenses"
+msgstr "KPI - هزینه‌ها"
+
+#. module: spreadsheet_dashboard_hr_expense
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_hr_expense/data/files/expense_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_hr_expense/data/files/expense_sample_dashboard.json:0
+msgid "KPI - To reimburse"
+msgstr "KPI - برای بازپرداخت"
+
+#. module: spreadsheet_dashboard_hr_expense
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_hr_expense/data/files/expense_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_hr_expense/data/files/expense_sample_dashboard.json:0
+msgid "KPI - To report"
+msgstr "KPI - برای گزارش"
+
+#. module: spreadsheet_dashboard_hr_expense
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_hr_expense/data/files/expense_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_hr_expense/data/files/expense_sample_dashboard.json:0
+msgid "KPI - To validate"
+msgstr "KPI - برای تأیید"
+
+#. module: spreadsheet_dashboard_hr_expense
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_hr_expense/data/files/expense_sample_dashboard.json:0
+msgid "Meals"
+msgstr "غذا"
+
+#. module: spreadsheet_dashboard_hr_expense
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_hr_expense/data/files/expense_sample_dashboard.json:0
+msgid "Mileage"
+msgstr "مسافت"
+
+#. module: spreadsheet_dashboard_hr_expense
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_hr_expense/data/files/expense_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_hr_expense/data/files/expense_sample_dashboard.json:0
+msgid "Order"
+msgstr "سفارش"
+
+#. module: spreadsheet_dashboard_hr_expense
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_hr_expense/data/files/expense_dashboard.json:0
+msgid "Period"
+msgstr "دوره"
+
+#. module: spreadsheet_dashboard_hr_expense
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_hr_expense/data/files/expense_dashboard.json:0
+msgid "Product"
+msgstr "محصول"
+
+#. module: spreadsheet_dashboard_hr_expense
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_hr_expense/data/files/expense_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_hr_expense/data/files/expense_sample_dashboard.json:0
+msgid "To reimburse"
+msgstr "برای بازپرداخت"
+
+#. module: spreadsheet_dashboard_hr_expense
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_hr_expense/data/files/expense_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_hr_expense/data/files/expense_sample_dashboard.json:0
+msgid "To report"
+msgstr "برای گزارش"
+
+#. module: spreadsheet_dashboard_hr_expense
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_hr_expense/data/files/expense_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_hr_expense/data/files/expense_sample_dashboard.json:0
+msgid "To validate"
+msgstr "برای تأیید"
+
+#. module: spreadsheet_dashboard_hr_expense
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_hr_expense/data/files/expense_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_hr_expense/data/files/expense_sample_dashboard.json:0
+msgid "Top Categories"
+msgstr "دسته‌بندی‌های برتر"
+
+#. module: spreadsheet_dashboard_hr_expense
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_hr_expense/data/files/expense_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_hr_expense/data/files/expense_sample_dashboard.json:0
+msgid "Top Employees"
+msgstr "کارمندان برتر"
+
+#. module: spreadsheet_dashboard_hr_expense
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_hr_expense/data/files/expense_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_hr_expense/data/files/expense_sample_dashboard.json:0
+msgid "Top Expenses"
+msgstr "هزینه‌های برتر"
+
+#. module: spreadsheet_dashboard_hr_expense
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_hr_expense/data/files/expense_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_hr_expense/data/files/expense_sample_dashboard.json:0
+msgid "Top Reinvoiced Orders"
+msgstr "سفارشات فاکتور شده مجدد برتر"
+
+#. module: spreadsheet_dashboard_hr_expense
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_hr_expense/data/files/expense_sample_dashboard.json:0
+msgid "Total"
+msgstr "کل"
+
+#. module: spreadsheet_dashboard_hr_expense
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_hr_expense/data/files/expense_sample_dashboard.json:0
+msgid "Travel"
+msgstr "سفر"

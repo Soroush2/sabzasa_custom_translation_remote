@@ -1,0 +1,244 @@
+#. module: ai_fields
+#. odoo-javascript
+#: code:addons/ai_fields/static/src/views/fields/properties_field_patch/properties_field_patch.xml:0
+#: model_terms:ir.ui.view,arch_db:ai_fields.view_model_fields_form
+#: model_terms:ir.ui.view,arch_db:ai_fields.view_model_form
+msgid "AI"
+msgstr "AI"
+
+#. module: ai_fields
+#. odoo-javascript
+#: code:addons/ai_fields/static/src/views/fields/ai_fields/ai_fields.js:0
+msgid "AI Checkbox"
+msgstr "چک‌باکس AI"
+
+#. module: ai_fields
+#. odoo-javascript
+#: code:addons/ai_fields/static/src/views/fields/ai_fields/ai_fields.js:0
+msgid "AI Date"
+msgstr "تاریخ AI"
+
+#. module: ai_fields
+#. odoo-javascript
+#: code:addons/ai_fields/static/src/views/fields/ai_fields/ai_fields.js:0
+msgid "AI Date & Time"
+msgstr "تاریخ و زمان AI"
+
+#. module: ai_fields
+#: model:ir.actions.server,name:ai_fields.ir_cron_fill_ai_fields_ir_actions_server
+msgid "AI Fields: Compute AI fields"
+msgstr "فیلدهای AI: محاسبه فیلدهای AI"
+
+#. module: ai_fields
+#. odoo-javascript
+#: code:addons/ai_fields/static/src/views/fields/ai_fields/ai_fields.js:0
+msgid "AI Float"
+msgstr "اعشاری AI"
+
+#. module: ai_fields
+#. odoo-javascript
+#: code:addons/ai_fields/static/src/views/fields/ai_fields/ai_fields.js:0
+msgid "AI Html"
+msgstr "Html AI"
+
+#. module: ai_fields
+#. odoo-javascript
+#: code:addons/ai_fields/static/src/views/fields/ai_fields/ai_fields.js:0
+msgid "AI Integer"
+msgstr "عدد صحیح AI"
+
+#. module: ai_fields
+#. odoo-javascript
+#: code:addons/ai_fields/static/src/views/fields/ai_fields/ai_fields.js:0
+msgid "AI Many2Many Tags"
+msgstr "برچسب‌های Many2Many AI"
+
+#. module: ai_fields
+#. odoo-javascript
+#: code:addons/ai_fields/static/src/views/fields/ai_fields/ai_fields.js:0
+msgid "AI Many2Many Tags Avatar"
+msgstr "آواتار برچسب‌های Many2Many AI"
+
+#. module: ai_fields
+#. odoo-javascript
+#: code:addons/ai_fields/static/src/views/fields/ai_fields/ai_fields.js:0
+msgid "AI Many2One"
+msgstr "Many2One AI"
+
+#. module: ai_fields
+#. odoo-javascript
+#: code:addons/ai_fields/static/src/views/fields/ai_fields/ai_fields.js:0
+msgid "AI Monetary"
+msgstr "پولی AI"
+
+#. module: ai_fields
+#: model:ir.model.fields,field_description:ai_fields.field_ir_model_fields__system_prompt
+msgid "AI Prompt"
+msgstr "پرامپت AI"
+
+#. module: ai_fields
+#. odoo-javascript
+#: code:addons/ai_fields/static/src/views/fields/ai_fields/ai_fields.js:0
+msgid "AI Selection"
+msgstr "انتخابی AI"
+
+#. module: ai_fields
+#. odoo-javascript
+#: code:addons/ai_fields/static/src/views/fields/ai_fields/ai_fields.js:0
+msgid "AI Text"
+msgstr "متن AI"
+
+#. module: ai_fields
+#: model:ir.model.fields,help:ai_fields.field_ir_model_fields__ai
+msgid "AI computed field"
+msgstr "فیلد محاسبه‌شده توسط AI"
+
+#. module: ai_fields
+#: model:ir.model.fields,field_description:ai_fields.field_ir_model_fields__ai
+msgid "AI field"
+msgstr "فیلد AI"
+
+#. module: ai_fields
+#: model:ir.model.fields,field_description:ai_fields.field_ir_model_fields__ai_domain
+msgid "AI field domain"
+msgstr "دامنه فیلد AI"
+
+#. module: ai_fields
+#: model:ir.model,name:ai_fields.model_base
+msgid "Base"
+msgstr "پایه"
+
+#. module: ai_fields
+#: model:ir.model.fields,field_description:ai_fields.field_ir_model_fields__display_name
+#: model:ir.model.fields,field_description:ai_fields.field_mail_message__display_name
+msgid "Display Name"
+msgstr "نام نمایشی"
+
+#. module: ai_fields
+#. odoo-javascript
+#: code:addons/ai_fields/static/src/model/relational_model/record.js:0
+msgid "Felt like a riddle I couldn’t solve"
+msgstr "مثل معمایی بود که نتوانستم حل کنم"
+
+#. module: ai_fields
+#: model:ir.model,name:ai_fields.model_ir_model_fields
+msgid "Fields"
+msgstr "فیلدها"
+
+#. module: ai_fields
+#. odoo-javascript
+#: code:addons/ai_fields/static/src/model/relational_model/record.js:0
+msgid "Hmm... that was a bit fuzzy for me"
+msgstr "همم... آن برای من کمی مبهم بود"
+
+#. module: ai_fields
+#. odoo-javascript
+#: code:addons/ai_fields/static/src/model/relational_model/record.js:0
+msgid "I couldn't connect the dots"
+msgstr "نتوانستم نقطه‌ها را به هم وصل کنم"
+
+#. module: ai_fields
+#. odoo-javascript
+#: code:addons/ai_fields/static/src/model/relational_model/record.js:0
+msgid "I couldn't quite make sense of that"
+msgstr "نتوانستم کاملاً آن را درک کنم"
+
+#. module: ai_fields
+#. odoo-javascript
+#: code:addons/ai_fields/static/src/model/relational_model/record.js:0
+msgid "I gave it a shot, but came up empty"
+msgstr "تلاشم را کردم، اما نتیجه‌ای نداشت"
+
+#. module: ai_fields
+#: model:ir.model.fields,field_description:ai_fields.field_ir_model_fields__id
+#: model:ir.model.fields,field_description:ai_fields.field_mail_message__id
+msgid "ID"
+msgstr "شناسه"
+
+#. module: ai_fields
+#: model:ir.model,name:ai_fields.model_mail_message
+msgid "Message"
+msgstr "پیام"
+
+#. module: ai_fields
+#. odoo-javascript
+#: code:addons/ai_fields/static/src/model/relational_model/record.js:0
+msgid "Missing a few pieces of the puzzle"
+msgstr "چند تکه از پازل کم است"
+
+#. module: ai_fields
+#. odoo-javascript
+#: code:addons/ai_fields/static/src/model/relational_model/record.js:0
+msgid "My circuits didn't quite get it"
+msgstr "مدارهای من کاملاً آن را دریافت نکردند"
+
+#. module: ai_fields
+#. odoo-python
+#: code:addons/ai_fields/tools.py:0
+msgid "No allowed values are provided in the prompt."
+msgstr "هیچ مقدار مجازی در پرامپت ارائه نشده است."
+
+#. module: ai_fields
+#. odoo-python
+#: code:addons/ai_fields/tools.py:0
+msgid "Oops, an unexpected error occurred."
+msgstr "اوه، یک خطای غیرمنتظره رخ داد."
+
+#. module: ai_fields
+#. odoo-python
+#: code:addons/ai_fields/tools.py:0
+msgid "Oops, the connection failed."
+msgstr "اوه، اتصال ناموفق بود."
+
+#. module: ai_fields
+#. odoo-python
+#: code:addons/ai_fields/tools.py:0
+msgid "Oops, the request timed out."
+msgstr "اوه، زمان درخواست به پایان رسید."
+
+#. module: ai_fields
+#. odoo-python
+#: code:addons/ai_fields/tools.py:0
+msgid "Oops, the response could not be processed."
+msgstr "اوه، پاسخ قابل پردازش نبود."
+
+#. module: ai_fields
+#. odoo-javascript
+#: code:addons/ai_fields/static/src/views/fields/properties_field_patch/properties_field_patch.xml:0
+msgid "Prompt"
+msgstr "پرامپت"
+
+#. module: ai_fields
+#: model:ir.model.fields,help:ai_fields.field_ir_model_fields__system_prompt
+msgid "Prompt given to the AI model to compute the field value"
+msgstr "پرامپت داده‌شده به مدل AI برای محاسبه مقدار فیلد"
+
+#. module: ai_fields
+#. odoo-javascript
+#: code:addons/ai_fields/static/src/views/fields/ai_fields/ai_fields.xml:0
+msgid "Refresh value"
+msgstr "بازخوانی مقدار"
+
+#. module: ai_fields
+#. odoo-javascript
+#: code:addons/ai_fields/static/src/model/relational_model/record.js:0
+msgid "That was a bit over my head"
+msgstr "آن کمی فراتر از توان من بود"
+
+#. module: ai_fields
+#. odoo-javascript
+#: code:addons/ai_fields/static/src/views/fields/properties_field_patch/properties_field_patch.xml:0
+msgid "Write a prompt, use '/field' to insert dynamic values"
+msgstr "یک پرامپت بنویسید، از '/field' برای درج مقادیر پویا استفاده کنید"
+
+#. module: ai_fields
+#. odoo-python
+#: code:addons/ai_fields/models/models.py:0
+msgid "You can not use the field %(field)s in a prompt."
+msgstr "نمی‌توانید از فیلد %(field)s در یک پرامپت استفاده کنید."
+
+#. module: ai_fields
+#. odoo-javascript
+#: code:addons/ai_fields/static/src/views/fields/ai_fields/ai_fields.xml:0
+msgid "ai icon"
+msgstr "آیکون ai"

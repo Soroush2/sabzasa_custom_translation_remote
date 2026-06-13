@@ -1,0 +1,47 @@
+#. module: account_qr_code_sepa
+#: model:ir.model,name:account_qr_code_sepa.model_res_partner_bank
+msgid "Bank Accounts"
+msgstr "حساب‌های بانکی"
+
+#. module: account_qr_code_sepa
+#. odoo-python
+#: code:addons/account_qr_code_sepa/models/res_bank.py:0
+msgid "Can't generate a SEPA QR Code with the %s currency."
+msgstr "امکان ایجاد کد QR ‏SEPA با ارز %s وجود ندارد."
+
+#. module: account_qr_code_sepa
+#. odoo-python
+#: code:addons/account_qr_code_sepa/models/res_bank.py:0
+msgid "Can't generate a SEPA QR code if the account type isn't IBAN."
+msgstr "در صورتی که نوع حساب IBAN نباشد، امکان ایجاد کد QR ‏SEPA وجود ندارد."
+
+#. module: account_qr_code_sepa
+#. odoo-python
+#: code:addons/account_qr_code_sepa/models/res_bank.py:0
+msgid "Can't generate a SEPA QR code with a non SEPA iban."
+msgstr "امکان ایجاد کد QR ‏SEPA با یک IBAN غیر SEPA وجود ندارد."
+
+#. module: account_qr_code_sepa
+#: model:ir.model.fields,field_description:account_qr_code_sepa.field_res_partner_bank__display_name
+msgid "Display Name"
+msgstr "نام نمایشی"
+
+#. module: account_qr_code_sepa
+#: model:ir.model.fields,field_description:account_qr_code_sepa.field_res_partner_bank__id
+msgid "ID"
+msgstr "شناسه"
+
+#. module: account_qr_code_sepa
+#. odoo-python
+#: code:addons/account_qr_code_sepa/models/res_bank.py:0
+msgid "SEPA Credit Transfer QR"
+msgstr "کد QR انتقال وجه SEPA"
+
+#. module: account_qr_code_sepa
+#. odoo-python
+#: code:addons/account_qr_code_sepa/models/res_bank.py:0
+msgid ""
+"The account receiving the payment must have an account holder name or "
+"partner name set."
+msgstr ""
+"حساب دریافت‌کننده پرداخت باید دارای نام صاحب حساب یا نام طرف حساب باشد."

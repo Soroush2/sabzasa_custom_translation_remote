@@ -1,0 +1,68 @@
+
+#. module: project_hr_skills
+#: model:ir.model,website_form_label:project_hr_skills.model_project_task
+msgid "Create a Task"
+msgstr "ایجاد یک وظیفه"
+
+#. module: project_hr_skills
+#: model:ir.model.fields,field_description:project_hr_skills.field_project_task__display_name
+#: model:ir.model.fields,field_description:project_hr_skills.field_report_project_task_user__display_name
+#: model:ir.model.fields,field_description:project_hr_skills.field_res_users__display_name
+msgid "Display Name"
+msgstr "نام نمایشی"
+
+#. module: project_hr_skills
+#: model:ir.model.fields,field_description:project_hr_skills.field_project_task__id
+#: model:ir.model.fields,field_description:project_hr_skills.field_report_project_task_user__id
+#: model:ir.model.fields,field_description:project_hr_skills.field_res_users__id
+msgid "ID"
+msgstr "شناسه"
+
+#. module: project_hr_skills
+#: model:ir.model.fields,field_description:project_hr_skills.field_project_task__user_skill_ids
+#: model:ir.model.fields,field_description:project_hr_skills.field_report_project_task_user__user_skill_ids
+#: model:ir.model.fields,field_description:project_hr_skills.field_res_users__employee_skill_ids
+#: model_terms:ir.ui.view,arch_db:project_hr_skills.view_task_search_form_project_fsm_base_inherit
+msgid "Skills"
+msgstr "مهارت‌ها"
+
+#. module: project_hr_skills
+#: model:ir.model,name:project_hr_skills.model_project_task
+msgid "Task"
+msgstr "وظیفه"
+
+#. module: project_hr_skills
+#: model:ir.model,name:project_hr_skills.model_report_project_task_user
+msgid "Tasks Analysis"
+msgstr "تحلیل وظایف"
+
+#. module: project_hr_skills
+#: model:ir.model.fields,help:project_hr_skills.field_project_task__display_name
+msgid ""
+"Use these keywords in the title to set new tasks:\n"
+"\n"
+"        30h Allocate 30 hours to the task\n"
+"        #tags Set tags on the task\n"
+"        @user Assign the task to a user\n"
+"        ! Set the task a medium priority\n"
+"        !! Set the task a high priority\n"
+"        !!! Set the task a urgent priority\n"
+"\n"
+"        Make sure to use the right format and order e.g. Improve the "
+"configuration screen 5h #feature #v16 @Mitchell !"
+msgstr ""
+"از این کلمات کلیدی در عنوان برای تنظیم وظایف جدید استفاده کنید:\n"
+"\n"
+"        30h اختصاص ۳۰ ساعت به وظیفه\n"
+"        #tags تنظیم برچسب‌ها روی وظیفه\n"
+"        @user تخصیص وظیفه به یک کاربر\n"
+"        ! تنظیم اولویت وظیفه روی متوسط\n"
+"        !! تنظیم اولویت وظیفه روی بالا\n"
+"        !!! تنظیم اولویت وظیفه روی فوری\n"
+"\n"
+"        مطمئن شوید که از فرمت و ترتیب صحیح استفاده می‌کنید، به عنوان مثال: بهبود صفحه پیکربندی 5h #feature #v16 @Mitchell !"
+
+#. module: project_hr_skills
+#: model:ir.model,name:project_hr_skills.model_res_users
+msgid "User"
+msgstr "کاربر"

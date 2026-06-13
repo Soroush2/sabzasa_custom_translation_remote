@@ -1,0 +1,45 @@
+#. module: documents_hr_contract
+#: model:ir.model,name:documents_hr_contract.model_res_company
+msgid "Companies"
+msgstr "شرکت‌ها"
+
+#. module: documents_hr_contract
+#: model:ir.model,name:documents_hr_contract.model_res_config_settings
+msgid "Config Settings"
+msgstr "تنظیمات پیکربندی"
+
+#. module: documents_hr_contract
+#: model:documents.tag,name:documents_hr_contract.documents_hr_documents_contracts
+#: model:ir.model.fields,field_description:documents_hr_contract.field_res_config_settings__documents_hr_contracts_tags
+msgid "Contracts"
+msgstr "قراردادها"
+
+#. module: documents_hr_contract
+#: model:ir.model.fields,field_description:documents_hr_contract.field_res_company__documents_hr_contracts_tags
+msgid "Documents Hr Contracts Tags"
+msgstr "برچسب‌های قراردادهای منابع انسانی"
+
+#. module: documents_hr_contract
+#: model:ir.model,name:documents_hr_contract.model_hr_contract
+msgid "Employee Contract"
+msgstr "قرارداد کارمند"
+
+#. module: documents_hr_contract
+#: model:documents.tag,name:documents_hr_contract.document_tag_signature_request
+msgid "Signature Request"
+msgstr "درخواست امضا"
+
+#. module: documents_hr_contract
+#: model:ir.model,name:documents_hr_contract.model_documents_tag
+msgid "Tag"
+msgstr "برچسب"
+
+#. module: documents_hr_contract
+#. odoo-python
+#: code:addons/documents_hr_contract/models/documents_tag.py:0
+#, python-format
+msgid ""
+"You cannot delete this tag as it is used to link employee contracts and "
+"signatures."
+msgstr ""
+"شما نمی‌توانید این برچسب را حذف کنید، زیرا برای پیوند دادن قراردادهای کارمند و امضاها استفاده می‌شود."

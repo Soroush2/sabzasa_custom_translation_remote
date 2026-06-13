@@ -1,0 +1,141 @@
+#. module: spreadsheet_dashboard_website_sale
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_website_sale/data/files/ecommerce_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_website_sale/data/files/ecommerce_sample_dashboard.json:0
+msgid "Abandoned Carts"
+msgstr "سبدهای خرید رها شده"
+
+#. module: spreadsheet_dashboard_website_sale
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_website_sale/data/files/ecommerce_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_website_sale/data/files/ecommerce_sample_dashboard.json:0
+msgid "Carts"
+msgstr "سبدهای خرید"
+
+#. module: spreadsheet_dashboard_website_sale
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_website_sale/data/files/ecommerce_sample_dashboard.json:0
+msgid "Categories"
+msgstr "دسته‌بندی‌ها"
+
+#. module: spreadsheet_dashboard_website_sale
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_website_sale/data/files/ecommerce_dashboard.json:0
+msgid "Category"
+msgstr "دسته‌بندی"
+
+#. module: spreadsheet_dashboard_website_sale
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_website_sale/data/files/ecommerce_dashboard.json:0
+msgid "Country"
+msgstr "کشور"
+
+#. module: spreadsheet_dashboard_website_sale
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_website_sale/data/files/ecommerce_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_website_sale/data/files/ecommerce_sample_dashboard.json:0
+msgid "Current"
+msgstr "جاری"
+
+#. module: spreadsheet_dashboard_website_sale
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_website_sale/data/files/ecommerce_dashboard.json:0
+msgid "Customer"
+msgstr "مشتری"
+
+#. module: spreadsheet_dashboard_website_sale
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_website_sale/data/files/ecommerce_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_website_sale/data/files/ecommerce_sample_dashboard.json:0
+msgid "KPI"
+msgstr "KPI"
+
+#. module: spreadsheet_dashboard_website_sale
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_website_sale/data/files/ecommerce_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_website_sale/data/files/ecommerce_sample_dashboard.json:0
+msgid "Monthly Sales"
+msgstr "فروش ماهانه"
+
+#. module: spreadsheet_dashboard_website_sale
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_website_sale/data/files/ecommerce_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_website_sale/data/files/ecommerce_sample_dashboard.json:0
+msgid "Orders"
+msgstr "سفارش‌ها"
+
+#. module: spreadsheet_dashboard_website_sale
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_website_sale/data/files/ecommerce_dashboard.json:0
+msgid "Period"
+msgstr "دوره"
+
+#. module: spreadsheet_dashboard_website_sale
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_website_sale/data/files/ecommerce_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_website_sale/data/files/ecommerce_sample_dashboard.json:0
+msgid "Previous"
+msgstr "قبلی"
+
+#. module: spreadsheet_dashboard_website_sale
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_website_sale/data/files/ecommerce_dashboard.json:0
+msgid "Product"
+msgstr "محصول"
+
+#. module: spreadsheet_dashboard_website_sale
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_website_sale/data/files/ecommerce_sample_dashboard.json:0
+msgid "Products"
+msgstr "محصولات"
+
+#. module: spreadsheet_dashboard_website_sale
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_website_sale/data/files/ecommerce_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_website_sale/data/files/ecommerce_sample_dashboard.json:0
+msgid "Revenue"
+msgstr "درآمد"
+
+#. module: spreadsheet_dashboard_website_sale
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_website_sale/data/files/ecommerce_sample_dashboard.json:0
+msgid "Top Categories"
+msgstr "دسته‌بندی‌های برتر"
+
+#. module: spreadsheet_dashboard_website_sale
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_website_sale/data/files/ecommerce_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_website_sale/data/files/ecommerce_sample_dashboard.json:0
+msgid "Top Products"
+msgstr "محصولات برتر"
+
+#. module: spreadsheet_dashboard_website_sale
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_website_sale/data/files/ecommerce_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_website_sale/data/files/ecommerce_sample_dashboard.json:0
+msgid "Total Revenue"
+msgstr "درآمد کل"
+
+#. module: spreadsheet_dashboard_website_sale
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_website_sale/data/files/ecommerce_sample_dashboard.json:0
+msgid "Units"
+msgstr "واحدها"
+
+#. module: spreadsheet_dashboard_website_sale
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_website_sale/data/files/ecommerce_dashboard.json:0
+msgid "Website"
+msgstr "وب‌سایت"
+
+#. module: spreadsheet_dashboard_website_sale
+#: model:spreadsheet.dashboard,name:spreadsheet_dashboard_website_sale.spreadsheet_dashboard_ecommerce
+msgid "eCommerce"
+msgstr "تجارت الکترونیک"
+
+#. module: spreadsheet_dashboard_website_sale
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_website_sale/data/files/ecommerce_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_website_sale/data/files/ecommerce_sample_dashboard.json:0
+msgid "since last period"
+msgstr "نسبت به دوره قبل"

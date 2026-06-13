@@ -1,0 +1,25 @@
+
+#. module: hr_recruitment_sms
+#: model:ir.model,name:hr_recruitment_sms.model_hr_applicant
+msgid "Applicant"
+msgstr "متقاضی"
+
+#. module: hr_recruitment_sms
+#: model:ir.model,website_form_label:hr_recruitment_sms.model_hr_applicant
+msgid "Apply for a Job"
+msgstr "درخواست شغل"
+
+#. module: hr_recruitment_sms
+#: model:ir.model.fields,field_description:hr_recruitment_sms.field_hr_applicant__display_name
+msgid "Display Name"
+msgstr "نام نمایشی"
+
+#. module: hr_recruitment_sms
+#: model:ir.model.fields,field_description:hr_recruitment_sms.field_hr_applicant__id
+msgid "ID"
+msgstr "شناسه"
+
+#. module: hr_recruitment_sms
+#: model:ir.actions.server,name:hr_recruitment_sms.action_applicant_send_sms
+msgid "Send SMS"
+msgstr "ارسال پیامک"

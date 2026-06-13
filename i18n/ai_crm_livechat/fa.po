@@ -1,0 +1,42 @@
+#. module: ai_crm_livechat
+#: model_terms:ir.ui.view,arch_db:ai_crm_livechat.ai_agent_view_form
+msgid "<span class=\"o_stat_text\">Leads</span>"
+msgstr "<span class=\"o_stat_text\">سرنخ‌ها</span>"
+
+#. module: ai_crm_livechat
+#: model:ir.model,name:ai_crm_livechat.model_ai_agent
+msgid "AI Agent"
+msgstr "نماینده AI"
+
+#. module: ai_crm_livechat
+#: model:ir.model,website_form_label:ai_crm_livechat.model_crm_lead
+msgid "Create an Opportunity"
+msgstr "ایجاد یک فرصت"
+
+#. module: ai_crm_livechat
+#: model:ir.model.fields,field_description:ai_crm_livechat.field_ai_agent__created_leads_count
+msgid "Created Leads Count"
+msgstr "تعداد سرنخ‌های ایجادشده"
+
+#. module: ai_crm_livechat
+#: model:ir.model.fields,field_description:ai_crm_livechat.field_ai_agent__display_name
+#: model:ir.model.fields,field_description:ai_crm_livechat.field_crm_lead__display_name
+msgid "Display Name"
+msgstr "نام نمایشی"
+
+#. module: ai_crm_livechat
+#: model:ir.model.fields,field_description:ai_crm_livechat.field_ai_agent__id
+#: model:ir.model.fields,field_description:ai_crm_livechat.field_crm_lead__id
+msgid "ID"
+msgstr "شناسه"
+
+#. module: ai_crm_livechat
+#: model:ir.model,name:ai_crm_livechat.model_crm_lead
+msgid "Lead"
+msgstr "سرنخ"
+
+#. module: ai_crm_livechat
+#. odoo-python
+#: code:addons/ai_crm_livechat/models/ai_agent.py:0
+msgid "Leads created by %s"
+msgstr "سرنخ‌های ایجادشده توسط %s"

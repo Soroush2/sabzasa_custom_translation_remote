@@ -3696,8 +3696,6 @@ msgstr "قطع اتصال"
 msgid "Disconnected from the call by the server"
 msgstr "اتصال به تماس توسط سرور قطع شد"
 
-
-
 #. module: mail
 #: model_terms:ir.ui.view,arch_db:mail.res_users_settings_view_form
 msgid "Discuss sidebar"
@@ -5654,6 +5652,7 @@ msgid "Is In Call"
 msgstr "در حال تماس است"
 
 #. module: mail
+
 #: model_terms:ir.model_terms,arch_db:mail.view_email_server_form
 msgid "Last Error"
 msgstr "آخرین خطا"

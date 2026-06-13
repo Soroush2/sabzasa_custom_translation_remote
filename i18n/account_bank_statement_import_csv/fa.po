@@ -1,0 +1,44 @@
+#. module: account_bank_statement_import_csv
+#: model:ir.model,name:account_bank_statement_import_csv.model_base_import_import
+msgid "Base Import"
+msgstr "درون‌ریزی پایه"
+
+#. module: account_bank_statement_import_csv
+#. odoo-javascript
+#: code:addons/account_bank_statement_import_csv/static/src/bank_statement_csv_import_action.js:0
+#, python-format
+msgid "Import Bank Statement"
+msgstr "درون‌ریزی صورت‌حساب بانکی"
+
+#. module: account_bank_statement_import_csv
+#: model:ir.model,name:account_bank_statement_import_csv.model_account_journal
+msgid "Journal"
+msgstr "دفتر روزنامه"
+
+#. module: account_bank_statement_import_csv
+#. odoo-python
+#: code:addons/account_bank_statement_import_csv/wizard/account_bank_statement_import_csv.py:0
+#, python-format
+msgid "Make sure that an Amount or Debit and Credit is in the file."
+msgstr "اطمینان حاصل کنید که در فایل، ستون «مبلغ» یا ستون‌های «بدهکار» و «بستانکار» وجود دارد."
+
+#. module: account_bank_statement_import_csv
+#. odoo-python
+#: code:addons/account_bank_statement_import_csv/models/account_journal.py:0
+#, python-format
+msgid "Mixing CSV files with other file types is not allowed."
+msgstr "ترکیب فایل‌های CSV با سایر انواع فایل مجاز نیست."
+
+#. module: account_bank_statement_import_csv
+#. odoo-python
+#: code:addons/account_bank_statement_import_csv/models/account_journal.py:0
+#, python-format
+msgid "Only one CSV file can be selected."
+msgstr "تنها انتخاب یک فایل CSV مجاز است."
+
+#. module: account_bank_statement_import_csv
+#. odoo-python
+#: code:addons/account_bank_statement_import_csv/wizard/account_bank_statement_import_csv.py:0
+#, python-format
+msgid "Rows must be sorted by date."
+msgstr "ردیف‌ها باید بر اساس تاریخ مرتب شده باشند."

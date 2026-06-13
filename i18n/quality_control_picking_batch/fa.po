@@ -1,0 +1,61 @@
+#. module: quality_control_picking_batch
+#: model:ir.model,name:quality_control_picking_batch.model_stock_picking_batch
+#: model:ir.model.fields,field_description:quality_control_picking_batch.field_quality_check__batch_id
+msgid "Batch Transfer"
+msgstr "انتقال دسته‌ای"
+
+#. module: quality_control_picking_batch
+#: model:ir.model.fields,help:quality_control_picking_batch.field_quality_check__batch_id
+msgid "Batch associated to this transfer"
+msgstr "دسته مرتبط با این انتقال"
+
+#. module: quality_control_picking_batch
+#: model_terms:ir.ui.view,arch_db:quality_control_picking_batch.view_move_line_tree
+msgid "Check Quality"
+msgstr "بررسی کیفیت"
+
+#. module: quality_control_picking_batch
+#: model:ir.model.fields,field_description:quality_control_picking_batch.field_quality_check__display_name
+#: model:ir.model.fields,field_description:quality_control_picking_batch.field_stock_move_line__display_name
+#: model:ir.model.fields,field_description:quality_control_picking_batch.field_stock_picking__display_name
+#: model:ir.model.fields,field_description:quality_control_picking_batch.field_stock_picking_batch__display_name
+msgid "Display Name"
+msgstr "نام نمایشی"
+
+#. module: quality_control_picking_batch
+#: model:ir.model.fields,field_description:quality_control_picking_batch.field_quality_check__id
+#: model:ir.model.fields,field_description:quality_control_picking_batch.field_stock_move_line__id
+#: model:ir.model.fields,field_description:quality_control_picking_batch.field_stock_picking__id
+#: model:ir.model.fields,field_description:quality_control_picking_batch.field_stock_picking_batch__id
+msgid "ID"
+msgstr "شناسه"
+
+#. module: quality_control_picking_batch
+#: model:ir.model,name:quality_control_picking_batch.model_stock_move_line
+msgid "Product Moves (Stock Move Line)"
+msgstr "انتقال‌های محصول (سطر انتقال موجودی)"
+
+#. module: quality_control_picking_batch
+#: model:ir.model,name:quality_control_picking_batch.model_quality_check
+msgid "Quality Check"
+msgstr "کنترل کیفیت"
+
+#. module: quality_control_picking_batch
+#: model:ir.model.fields,field_description:quality_control_picking_batch.field_stock_picking_batch__quality_check_todo
+msgid "Quality Check Todo"
+msgstr "کنترل‌های کیفیت انجام‌نشده"
+
+#. module: quality_control_picking_batch
+#: model_terms:ir.ui.view,arch_db:quality_control_picking_batch.stock_picking_batch_form
+msgid "Quality Checks"
+msgstr "کنترل‌های کیفیت"
+
+#. module: quality_control_picking_batch
+#: model:ir.model,name:quality_control_picking_batch.model_stock_picking
+msgid "Transfer"
+msgstr "انتقال"
+
+#. module: quality_control_picking_batch
+#: model_terms:ir.ui.view,arch_db:quality_control_picking_batch.stock_picking_batch_form
+msgid "Validate"
+msgstr "تأیید"

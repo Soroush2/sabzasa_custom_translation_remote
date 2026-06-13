@@ -1,0 +1,119 @@
+#. module: sale_subscription_stock
+#. odoo-python
+#: code:addons/sale_subscription_stock/models/sale_order.py:0
+msgid ""
+"A system error prevented the automatic creation of delivery orders for this "
+"subscription. To ensure your delivery is processed, please trigger it "
+"manually by using the \"Subscription: Generate delivery\" action."
+msgstr ""
+"یک خطای سیستمی مانع از ایجاد خودکار سفارش‌های تحویل برای این اشتراک شد. "
+"برای اطمینان از پردازش تحویل، لطفاً با استفاده از کُنش "
+"\"اشتراک: ایجاد تحویل\" آن را به‌صورت دستی اجرا کنید."
+
+#. module: sale_subscription_stock
+#. odoo-python
+#: code:addons/sale_subscription_stock/models/stock_picking.py:0
+msgid "Delivered Product(s) (Already Invoiced)"
+msgstr "محصول(های) تحویل‌شده (قبلاً فاکتور شده)"
+
+#. module: sale_subscription_stock
+#. odoo-python
+#: code:addons/sale_subscription_stock/models/sale_order.py:0
+msgid "Delivery creation failed"
+msgstr "ایجاد تحویل ناموفق بود"
+
+#. module: sale_subscription_stock
+#: model:product.template,name:sale_subscription_stock.product_recurring_detergent_product_template
+msgid "Detergent (SUB)"
+msgstr "مواد شوینده (اشتراک)"
+
+#. module: sale_subscription_stock
+#: model:ir.model.fields,field_description:sale_subscription_stock.field_sale_order__display_name
+#: model:ir.model.fields,field_description:sale_subscription_stock.field_sale_order_line__display_name
+#: model:ir.model.fields,field_description:sale_subscription_stock.field_stock_forecasted_product_product__display_name
+#: model:ir.model.fields,field_description:sale_subscription_stock.field_stock_picking__display_name
+#: model:ir.model.fields,field_description:sale_subscription_stock.field_stock_return_picking_line__display_name
+msgid "Display Name"
+msgstr "نام نمایشی"
+
+#. module: sale_subscription_stock
+#: model:ir.model.fields,field_description:sale_subscription_stock.field_sale_order__display_recurring_stock_delivery_warning
+msgid "Display Recurring Stock Delivery Warning"
+msgstr "نمایش هشدار تحویل موجودی تکرارشونده"
+
+#. module: sale_subscription_stock
+#: model:ir.model.fields,field_description:sale_subscription_stock.field_sale_order__id
+#: model:ir.model.fields,field_description:sale_subscription_stock.field_sale_order_line__id
+#: model:ir.model.fields,field_description:sale_subscription_stock.field_stock_forecasted_product_product__id
+#: model:ir.model.fields,field_description:sale_subscription_stock.field_stock_picking__id
+#: model:ir.model.fields,field_description:sale_subscription_stock.field_stock_return_picking_line__id
+msgid "ID"
+msgstr "شناسه"
+
+#. module: sale_subscription_stock
+#. odoo-python
+#: code:addons/sale_subscription_stock/models/stock_picking.py:0
+msgid "New picking has been confirmed"
+msgstr "برداشت جدید تأیید شد"
+
+#. module: sale_subscription_stock
+#: model_terms:ir.ui.view,arch_db:sale_subscription_stock.product_template_form_view
+msgid ""
+"Recurring order with this product will be invoiced at the beginning of the "
+"period."
+msgstr ""
+"سفارش تکرارشونده با این محصول در ابتدای دوره فاکتور خواهد شد."
+
+#. module: sale_subscription_stock
+#: model_terms:ir.ui.view,arch_db:sale_subscription_stock.product_template_form_view
+msgid ""
+"Recurring order with this product will be invoiced at the end of the period."
+msgstr ""
+"سفارش تکرارشونده با این محصول در پایان دوره فاکتور خواهد شد."
+
+#. module: sale_subscription_stock
+#: model:ir.model,name:sale_subscription_stock.model_stock_return_picking_line
+msgid "Return Picking Line"
+msgstr "سطر برداشت مرجوعی"
+
+#. module: sale_subscription_stock
+#: model:ir.model,name:sale_subscription_stock.model_sale_order
+msgid "Sales Order"
+msgstr "سفارش فروش"
+
+#. module: sale_subscription_stock
+#: model:ir.model,name:sale_subscription_stock.model_sale_order_line
+msgid "Sales Order Line"
+msgstr "سطر سفارش فروش"
+
+#. module: sale_subscription_stock
+#: model:ir.model,name:sale_subscription_stock.model_stock_forecasted_product_product
+msgid "Stock Replenishment Report"
+msgstr "گزارش تأمین مجدد موجودی"
+
+#. module: sale_subscription_stock
+#: model:ir.actions.server,name:sale_subscription_stock.action_compute_price_bom_product
+msgid "Subscription: Generate delivery"
+msgstr "اشتراک: ایجاد تحویل"
+
+#. module: sale_subscription_stock
+#. odoo-javascript
+#: code:addons/sale_subscription_stock/static/src/report_stock_forecasted.xml:0
+msgid "Subscriptions"
+msgstr "اشتراک‌ها"
+
+#. module: sale_subscription_stock
+#: model_terms:ir.ui.view,arch_db:sale_subscription_stock.sale_subscription_order_view_form
+msgid ""
+"The delivery order of the recurring product(s) will be created soon. If "
+"another delivery order exists,\n"
+"                    recurring product will be added to it automatically."
+msgstr ""
+"سفارش تحویل محصولات تکرارشونده به‌زودی ایجاد خواهد شد. اگر سفارش تحویل دیگری "
+"وجود داشته باشد،\n"
+"                    محصول تکرارشونده به‌صورت خودکار به آن افزوده خواهد شد."
+
+#. module: sale_subscription_stock
+#: model:ir.model,name:sale_subscription_stock.model_stock_picking
+msgid "Transfer"
+msgstr "انتقال"

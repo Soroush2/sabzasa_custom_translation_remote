@@ -1,0 +1,68 @@
+
+#. module: project_purchase
+#: model:product.template,name:project_purchase.product_product_bricks_product_template
+msgid "Bricks"
+msgstr "آجرها"
+
+#. module: project_purchase
+#: model:product.template,name:project_purchase.product_product_cement_product_template
+msgid "Cement"
+msgstr "سیمان"
+
+#. module: project_purchase
+#: model:ir.model.fields,field_description:project_purchase.field_project_project__display_name
+#: model:ir.model.fields,field_description:project_purchase.field_purchase_order__display_name
+#: model:ir.model.fields,field_description:project_purchase.field_purchase_order_line__display_name
+msgid "Display Name"
+msgstr "نام نمایشی"
+
+#. module: project_purchase
+#: model:ir.model.fields,field_description:project_purchase.field_project_project__id
+#: model:ir.model.fields,field_description:project_purchase.field_purchase_order__id
+#: model:ir.model.fields,field_description:project_purchase.field_purchase_order_line__id
+msgid "ID"
+msgstr "شناسه"
+
+#. module: project_purchase
+#. odoo-python
+#: code:addons/project_purchase/models/project_project.py:0
+msgid "No purchase order found. Let's create one."
+msgstr "هیچ سفارش خریدی یافت نشد. بیایید یکی بسازیم."
+
+#. module: project_purchase
+#. odoo-python
+#: code:addons/project_purchase/models/project_project.py:0
+msgid ""
+"Once you ordered your products from your supplier, confirm your request for "
+"quotation and it will turn into a purchase order."
+msgstr ""
+"پس از اینکه محصولات خود را به تأمین‌کننده سفارش دادید، استعلام قیمت خود را تأیید کنید تا به یک سفارش خرید تبدیل شود."
+
+#. module: project_purchase
+#: model:ir.model,name:project_purchase.model_project_project
+#: model:ir.model.fields,field_description:project_purchase.field_purchase_order__project_id
+msgid "Project"
+msgstr "پروژه"
+
+#. module: project_purchase
+#: model:ir.model,name:project_purchase.model_purchase_order
+msgid "Purchase Order"
+msgstr "سفارش خرید"
+
+#. module: project_purchase
+#: model:ir.model,name:project_purchase.model_purchase_order_line
+msgid "Purchase Order Line"
+msgstr "سطر سفارش خرید"
+
+#. module: project_purchase
+#. odoo-python
+#: code:addons/project_purchase/models/project_project.py:0
+#: model:ir.embedded.actions,name:project_purchase.project_embedded_action_purchase_orders
+#: model:ir.embedded.actions,name:project_purchase.project_embedded_action_purchase_orders_dashboard
+msgid "Purchase Orders"
+msgstr "سفارشات خرید"
+
+#. module: project_purchase
+#: model:product.template,name:project_purchase.product_product_sand_product_template
+msgid "Sand"
+msgstr "شن"

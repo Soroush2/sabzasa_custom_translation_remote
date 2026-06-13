@@ -1,0 +1,14 @@
+#. module: helpdesk_fsm_report
+#: model:ir.model,name:helpdesk_fsm_report.model_helpdesk_create_fsm_task
+msgid "Create a Field Service task"
+msgstr "ایجاد وظیفه خدمات میدانی"
+
+#. module: helpdesk_fsm_report
+#: model:ir.model.fields,field_description:helpdesk_fsm_report.field_helpdesk_create_fsm_task__worksheet_template_id
+msgid "Worksheet Template"
+msgstr "قالب کاربرگ عملیاتی"
+
+#. module: helpdesk_fsm_report
+#: model:ir.model.fields,field_description:helpdesk_fsm_report.field_helpdesk_create_fsm_task__allow_worksheets
+msgid "Worksheets"
+msgstr "کاربرگ‌های عملیاتی"

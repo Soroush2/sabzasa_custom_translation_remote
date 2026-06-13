@@ -1,0 +1,155 @@
+
+#. module: project_account_budget
+#: model_terms:ir.ui.view,arch_db:project_account_budget.project_update_default_description
+msgid ") of the"
+msgstr ") از"
+
+#. module: project_account_budget
+#: model_terms:ir.ui.view,arch_db:project_account_budget.project_update_default_description
+msgid ") of the budget is remaining."
+msgstr ") از بودجه باقی‌مانده است."
+
+#. module: project_account_budget
+#. odoo-javascript
+#: code:addons/project_account_budget/static/src/components/project_right_side_panel/project_right_side_panel.xml:0
+#, python-format
+msgid "Actual"
+msgstr "واقعی"
+
+#. module: project_account_budget
+#. odoo-javascript
+#: code:addons/project_account_budget/static/src/components/project_right_side_panel/project_right_side_panel.xml:0
+#, python-format
+msgid "Add Budget"
+msgstr "افزودن بودجه"
+
+#. module: project_account_budget
+#: model:ir.model.fields,field_description:project_account_budget.field_crossovered_budget_lines__analytic_account_id
+msgid "Analytic Account"
+msgstr "حساب تحلیلی"
+
+#. module: project_account_budget
+#: model:ir.model,name:project_account_budget.model_crossovered_budget
+#: model_terms:ir.ui.view,arch_db:project_account_budget.project_project_kanban_view_inherited
+msgid "Budget"
+msgstr "بودجه"
+
+#. module: project_account_budget
+#. odoo-python
+#: code:addons/project_account_budget/models/project.py:0
+#, python-format
+msgid "Budget Items"
+msgstr "آیتم های بودجه"
+
+#. module: project_account_budget
+#: model:ir.model,name:project_account_budget.model_crossovered_budget_lines
+msgid "Budget Line"
+msgstr "سطر بودجه"
+
+#. module: project_account_budget
+#: model_terms:ir.ui.view,arch_db:project_account_budget.project_project_kanban_view_inherited
+msgid ""
+"Budget {{ budget_progress >= 0.25 ? 'on track' : budget_progress >= 0 ? "
+"'soon overspent' : 'overspent' }}"
+msgstr ""
+"بودجه {{ budget_progress >= 0.25 ? 'در وضعیت مطلوب' : budget_progress >= 0 ? "
+"'در معرض اضافه مصرف' : 'اضافه مصرف شده' }}"
+
+
+#. module: project_account_budget
+#. odoo-javascript
+#: code:addons/project_account_budget/static/src/components/project_right_side_panel/project_right_side_panel.xml:0
+#, python-format
+msgid "Budgetary Positions"
+msgstr "موقعیت‌های بودجه‌ای"
+
+#. module: project_account_budget
+#. odoo-javascript
+#: code:addons/project_account_budget/static/src/components/project_right_side_panel/project_right_side_panel.xml:0
+#, python-format
+msgid "Budgets"
+msgstr "بودجه‌ها"
+
+#. module: project_account_budget
+#. odoo-javascript
+#: code:addons/project_account_budget/static/src/components/project_right_side_panel/project_right_side_panel.xml:0
+#, python-format
+msgid "Compare expected and actual revenues and costs."
+msgstr "مقایسه درآمدهای مورد انتظار و واقعی با هزینه‌ها."
+
+#. module: project_account_budget
+#. odoo-javascript
+#: code:addons/project_account_budget/static/src/components/project_right_side_panel/project_right_side_panel.xml:0
+#, python-format
+msgid "Difference"
+msgstr "تفاوت"
+
+#. module: project_account_budget
+#: model_terms:ir.ui.view,arch_db:project_account_budget.crossovered_budget_lines_view_tree_inherit
+msgid "Entries..."
+msgstr "ورودی ها..."
+
+#. module: project_account_budget
+#. odoo-javascript
+#: code:addons/project_account_budget/static/src/components/project_right_side_panel/project_right_side_panel.xml:0
+#, python-format
+msgid "Forecast"
+msgstr "پیش بینی"
+
+#. module: project_account_budget
+#. odoo-javascript
+#: code:addons/project_account_budget/static/src/components/project_right_side_panel/project_right_side_panel.js:0
+#, python-format
+msgid "New Budget"
+msgstr "بودجه جدید"
+
+#. module: project_account_budget
+#. odoo-javascript
+#: code:addons/project_account_budget/static/src/components/project_right_side_panel/project_right_side_panel.xml:0
+#, python-format
+msgid "No Budgetary Position"
+msgstr "بدون ردیف بودجه"
+
+
+#. module: project_account_budget
+#: model:ir.model,name:project_account_budget.model_project_project
+msgid "Project"
+msgstr "پروژه"
+
+#. module: project_account_budget
+#: model:ir.model,name:project_account_budget.model_project_update
+msgid "Project Update"
+msgstr "به‌روزرسانی پروژه"
+
+#. module: project_account_budget
+#. odoo-javascript
+#: code:addons/project_account_budget/static/src/components/project_right_side_panel/project_right_side_panel.xml:0
+#, python-format
+msgid "Total"
+msgstr "مجموع"
+
+#. module: project_account_budget
+#: model:ir.model.fields,field_description:project_account_budget.field_project_project__total_budget_progress
+msgid "Total Budget Progress"
+msgstr "پیشرفت کل بودجه"
+
+#. module: project_account_budget
+#: model:ir.model.fields,field_description:project_account_budget.field_project_project__total_planned_amount
+msgid "Total Planned Amount"
+msgstr "مجموع مبلغ برنامه‌ریزی شده"
+
+#. module: project_account_budget
+#: model:ir.model.fields,field_description:project_account_budget.field_project_project__total_practical_amount
+msgid "Total Practical Amount"
+msgstr "مجموع مبلغ درست"
+
+#. module: project_account_budget
+#: model:ir.model.fields,field_description:project_account_budget.field_project_project__budget
+msgid "Total planned amount"
+msgstr "مبلغ کل برنامه‌ریزی‌شده"
+
+#. module: project_account_budget
+#: model_terms:ir.ui.view,arch_db:project_account_budget.project_update_default_description
+msgid "budget has been spent."
+msgstr "از بودجه مصرف شده است."
+

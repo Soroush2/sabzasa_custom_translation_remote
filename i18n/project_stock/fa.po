@@ -1,0 +1,47 @@
+
+#. module: project_stock
+#: model:ir.model.fields,field_description:project_stock.field_project_project__display_name
+#: model:ir.model.fields,field_description:project_stock.field_stock_picking__display_name
+msgid "Display Name"
+msgstr "نام نمایشی"
+
+#. module: project_stock
+#. odoo-python
+#: code:addons/project_stock/models/project_project.py:0
+#: model:ir.embedded.actions,name:project_stock.project_embedded_action_from_wh
+#: model:ir.embedded.actions,name:project_stock.project_embedded_action_from_wh_dashboard
+msgid "From WH"
+msgstr "از انبار"
+
+#. module: project_stock
+#: model:ir.model.fields,field_description:project_stock.field_project_project__id
+#: model:ir.model.fields,field_description:project_stock.field_stock_picking__id
+msgid "ID"
+msgstr "شناسه"
+
+#. module: project_stock
+#: model:ir.model,name:project_stock.model_project_project
+#: model:ir.model.fields,field_description:project_stock.field_stock_picking__project_id
+msgid "Project"
+msgstr "پروژه"
+
+#. module: project_stock
+#. odoo-python
+#: code:addons/project_stock/models/project_project.py:0
+#: model:ir.embedded.actions,name:project_stock.project_embedded_action_all_pickings
+#: model:ir.embedded.actions,name:project_stock.project_embedded_action_all_pickings_dashboard
+msgid "Stock Moves"
+msgstr "انتقالات موجودی"
+
+#. module: project_stock
+#. odoo-python
+#: code:addons/project_stock/models/project_project.py:0
+#: model:ir.embedded.actions,name:project_stock.project_embedded_action_to_wh
+#: model:ir.embedded.actions,name:project_stock.project_embedded_action_to_wh_dashboard
+msgid "To WH"
+msgstr "به انبار"
+
+#. module: project_stock
+#: model:ir.model,name:project_stock.model_stock_picking
+msgid "Transfer"
+msgstr "انتقال"

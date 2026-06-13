@@ -1,0 +1,70 @@
+#. module: ai_knowledge
+#: model:ir.model,name:ai_knowledge.model_ai_agent_source
+msgid "AI Agent Source"
+msgstr "منبع نماینده AI"
+
+#. module: ai_knowledge
+#: model:ir.model,name:ai_knowledge.model_ai_composer
+msgid "AI model configurations (system prompts) for text drafting."
+msgstr "پیکربندی‌های مدل AI (پرامپت‌های سیستم) برای پیش‌نویس متن."
+
+#. module: ai_knowledge
+#: model:ir.model.fields,field_description:ai_knowledge.field_ai_composer__interface_key
+msgid "Action"
+msgstr "اقدام"
+
+#. module: ai_knowledge
+#. odoo-javascript
+#: code:addons/ai_knowledge/static/src/components/agent_add_source_dialog/agent_add_source_dialog.js:0
+msgid "Add from Knowledge"
+msgstr "افزودن از دانش"
+
+#. module: ai_knowledge
+#: model:ir.model.fields,field_description:ai_knowledge.field_ai_agent_source__display_name
+#: model:ir.model.fields,field_description:ai_knowledge.field_ai_composer__display_name
+msgid "Display Name"
+msgstr "نام نمایشی"
+
+#. module: ai_knowledge
+#. odoo-python
+#: code:addons/ai_knowledge/models/ai_agent_source.py:0
+msgid "Failed to extract content from the articles."
+msgstr "استخراج محتوا از مقالات ناموفق بود."
+
+#. module: ai_knowledge
+#. odoo-javascript
+#: code:addons/ai_knowledge/static/src/wysiwyg_article_helper_ptach.xml:0
+msgid "Generate an Article with AI"
+msgstr "تولید یک مقاله با AI"
+
+#. module: ai_knowledge
+#: model:ir.model.fields,field_description:ai_knowledge.field_ai_agent_source__id
+#: model:ir.model.fields,field_description:ai_knowledge.field_ai_composer__id
+msgid "ID"
+msgstr "شناسه"
+
+#. module: ai_knowledge
+#: model:ir.model.fields.selection,name:ai_knowledge.selection__ai_agent_source__type__knowledge_article
+msgid "Knowledge Article"
+msgstr "مقاله دانش"
+
+#. module: ai_knowledge
+#. odoo-javascript
+#: code:addons/ai_knowledge/static/src/wysiwyg_article_helper_patch.js:0
+msgid "Knowledge Article Editor"
+msgstr "ویرایشگر مقاله دانش"
+
+#. module: ai_knowledge
+#: model:ir.model.fields,field_description:ai_knowledge.field_ai_agent_source__article_id
+msgid "Source Article"
+msgstr "مقاله منبع"
+
+#. module: ai_knowledge
+#: model:ir.model.fields,field_description:ai_knowledge.field_ai_agent_source__type
+msgid "Type"
+msgstr "نوع"
+
+#. module: ai_knowledge
+#: model:ir.model.fields.selection,name:ai_knowledge.selection__ai_composer__interface_key__html_field_knowledge
+msgid "Write a new Knowledge article"
+msgstr "نوشتن یک مقاله دانش جدید"

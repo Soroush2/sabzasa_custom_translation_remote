@@ -1,0 +1,54 @@
+#. module: account_bank_statement_import_qif
+#: model:ir.model.fields,help:account_bank_statement_import_qif.field_account_journal__qif_date_format
+msgid ""
+"Although the historic QIF date format is month-first (mm/dd/yy), many "
+"financial institutions use the local format.Therefore, it is frequent "
+"outside the US to have QIF date formatted day-first (dd/mm/yy)."
+msgstr ""
+"هرچند فرمت اصلی تاریخ QIF ماه اول است (ماه/روز/سال)، بسیاری از مؤسسات مالی "
+"از فرمت بومی خود استفاده می‌کنند. بنابراین، در خارج از ایالات متحده، "
+"استفاده از تاریخ با فرمت روز اول (روز/ماه/سال) بسیار رایج است."
+
+#. module: account_bank_statement_import_qif
+#. odoo-python
+#: code:addons/account_bank_statement_import_qif/models/account_journal.py:0
+#, python-format
+msgid "Could not decipher the QIF file."
+msgstr "امکان رمزگشایی فایل QIF وجود ندارد."
+
+#. module: account_bank_statement_import_qif
+#: model:ir.model.fields,help:account_bank_statement_import_qif.field_account_journal__qif_decimal_point
+msgid "Field used to avoid conversion issues."
+msgstr "فیلدی که برای جلوگیری از مشکلات تبدیل استفاده می‌شود."
+
+#. module: account_bank_statement_import_qif
+#: model:ir.model,name:account_bank_statement_import_qif.model_account_journal
+msgid "Journal"
+msgstr "دفتر روزنامه"
+
+#. module: account_bank_statement_import_qif
+#: model:ir.model.fields,field_description:account_bank_statement_import_qif.field_account_journal__qif_date_format
+msgid "QIF Dates format"
+msgstr "فرمت تاریخ‌های QIF"
+
+#. module: account_bank_statement_import_qif
+#: model:ir.model.fields,field_description:account_bank_statement_import_qif.field_account_journal__qif_decimal_point
+msgid "QIF Decimal Separator"
+msgstr "ممیز اعشاری QIF"
+
+#. module: account_bank_statement_import_qif
+#. odoo-python
+#: code:addons/account_bank_statement_import_qif/models/account_journal.py:0
+#, python-format
+msgid "This file is either not a bank statement or is not correctly formed."
+msgstr "این فایل یا یک صورت‌وضعیت بانکی نیست، یا به‌درستی تشکیل نشده است."
+
+#. module: account_bank_statement_import_qif
+#: model:ir.model.fields.selection,name:account_bank_statement_import_qif.selection__account_journal__qif_date_format__day_first
+msgid "dd/mm/yy"
+msgstr "روز/ماه/سال"
+
+#. module: account_bank_statement_import_qif
+#: model:ir.model.fields.selection,name:account_bank_statement_import_qif.selection__account_journal__qif_date_format__month_first
+msgid "mm/dd/yy"
+msgstr "ماه/روز/سال"

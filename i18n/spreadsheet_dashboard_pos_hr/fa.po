@@ -1,0 +1,156 @@
+#. module: spreadsheet_dashboard_pos_hr
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_pos_hr/data/files/pos_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_pos_hr/data/files/pos_sample_dashboard.json:0
+msgid "Average order"
+msgstr "میانگین سفارش"
+
+#. module: spreadsheet_dashboard_pos_hr
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_pos_hr/data/files/pos_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_pos_hr/data/files/pos_sample_dashboard.json:0
+msgid "Current"
+msgstr "جاری"
+
+#. module: spreadsheet_dashboard_pos_hr
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_pos_hr/data/files/pos_sample_dashboard.json:0
+msgid "Customer"
+msgstr "مشتری"
+
+#. module: spreadsheet_dashboard_pos_hr
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_pos_hr/data/files/pos_sample_dashboard.json:0
+msgid "Date"
+msgstr "تاریخ"
+
+#. module: spreadsheet_dashboard_pos_hr
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_pos_hr/data/files/pos_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_pos_hr/data/files/pos_sample_dashboard.json:0
+msgid "Employee"
+msgstr "کارمند"
+
+#. module: spreadsheet_dashboard_pos_hr
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_pos_hr/data/files/pos_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_pos_hr/data/files/pos_sample_dashboard.json:0
+msgid "KPI"
+msgstr "KPI"
+
+#. module: spreadsheet_dashboard_pos_hr
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_pos_hr/data/files/pos_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_pos_hr/data/files/pos_sample_dashboard.json:0
+msgid "Orders"
+msgstr "سفارش‌ها"
+
+#. module: spreadsheet_dashboard_pos_hr
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_pos_hr/data/files/pos_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_pos_hr/data/files/pos_sample_dashboard.json:0
+msgid "Orders by Month"
+msgstr "سفارش‌ها بر اساس ماه"
+
+#. module: spreadsheet_dashboard_pos_hr
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_pos_hr/data/files/pos_dashboard.json:0
+msgid "Period"
+msgstr "دوره"
+
+#. module: spreadsheet_dashboard_pos_hr
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_pos_hr/data/files/pos_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_pos_hr/data/files/pos_sample_dashboard.json:0
+#: model:spreadsheet.dashboard,name:spreadsheet_dashboard_pos_hr.spreadsheet_dashboard_pos
+msgid "Point of Sale"
+msgstr "فروشگاهی"
+
+#. module: spreadsheet_dashboard_pos_hr
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_pos_hr/data/files/pos_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_pos_hr/data/files/pos_sample_dashboard.json:0
+msgid "Previous"
+msgstr "قبلی"
+
+#. module: spreadsheet_dashboard_pos_hr
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_pos_hr/data/files/pos_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_pos_hr/data/files/pos_sample_dashboard.json:0
+msgid "Product"
+msgstr "محصول"
+
+#. module: spreadsheet_dashboard_pos_hr
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_pos_hr/data/files/pos_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_pos_hr/data/files/pos_sample_dashboard.json:0
+msgid "Responsible"
+msgstr "مسئول"
+
+#. module: spreadsheet_dashboard_pos_hr
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_pos_hr/data/files/pos_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_pos_hr/data/files/pos_sample_dashboard.json:0
+msgid "Revenue"
+msgstr "درآمد"
+
+#. module: spreadsheet_dashboard_pos_hr
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_pos_hr/data/files/pos_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_pos_hr/data/files/pos_sample_dashboard.json:0
+msgid "Session"
+msgstr "جلسه"
+
+#. module: spreadsheet_dashboard_pos_hr
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_pos_hr/data/files/pos_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_pos_hr/data/files/pos_sample_dashboard.json:0
+msgid "Sessions"
+msgstr "جلسات"
+
+#. module: spreadsheet_dashboard_pos_hr
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_pos_hr/data/files/pos_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_pos_hr/data/files/pos_sample_dashboard.json:0
+msgid "Top Orders"
+msgstr "سفارش‌های برتر"
+
+#. module: spreadsheet_dashboard_pos_hr
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_pos_hr/data/files/pos_sample_dashboard.json:0
+msgid "Top Points of Sale"
+msgstr "فروشگاه‌های برتر"
+
+#. module: spreadsheet_dashboard_pos_hr
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_pos_hr/data/files/pos_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_pos_hr/data/files/pos_sample_dashboard.json:0
+msgid "Top Products"
+msgstr "محصولات برتر"
+
+#. module: spreadsheet_dashboard_pos_hr
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_pos_hr/data/files/pos_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_pos_hr/data/files/pos_sample_dashboard.json:0
+msgid "Top Responsibles"
+msgstr "مسئولین برتر"
+
+#. module: spreadsheet_dashboard_pos_hr
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_pos_hr/data/files/pos_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_pos_hr/data/files/pos_sample_dashboard.json:0
+msgid "Top Sessions"
+msgstr "جلسات برتر"
+
+#. module: spreadsheet_dashboard_pos_hr
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_pos_hr/data/files/pos_sample_dashboard.json:0
+msgid "Total"
+msgstr "کل"
+
+#. module: spreadsheet_dashboard_pos_hr
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_pos_hr/data/files/pos_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_pos_hr/data/files/pos_sample_dashboard.json:0
+msgid "since last period"
+msgstr "نسبت به دوره قبل"

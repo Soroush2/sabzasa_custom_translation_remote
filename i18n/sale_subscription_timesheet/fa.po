@@ -1,0 +1,21 @@
+#. module: sale_subscription_timesheet
+#: model:ir.model.fields,field_description:sale_subscription_timesheet.field_account_move__display_name
+#: model:ir.model.fields,field_description:sale_subscription_timesheet.field_sale_order_line__display_name
+msgid "Display Name"
+msgstr "نام نمایشی"
+
+#. module: sale_subscription_timesheet
+#: model:ir.model.fields,field_description:sale_subscription_timesheet.field_account_move__id
+#: model:ir.model.fields,field_description:sale_subscription_timesheet.field_sale_order_line__id
+msgid "ID"
+msgstr "شناسه"
+
+#. module: sale_subscription_timesheet
+#: model:ir.model,name:sale_subscription_timesheet.model_account_move
+msgid "Journal Entry"
+msgstr "سند روزنامه"
+
+#. module: sale_subscription_timesheet
+#: model:ir.model,name:sale_subscription_timesheet.model_sale_order_line
+msgid "Sales Order Line"
+msgstr "سطر سفارش فروش"

@@ -1,0 +1,102 @@
+#. module: sale_renting_planning
+#: model:ir.model.fields,help:sale_renting_planning.field_planning_role__sync_shift_rental
+#: model:ir.model.fields,help:sale_renting_planning.field_planning_slot__role_sync_shift_rental
+msgid ""
+"- Create rental orders for your shifts.\n"
+"- Orders for products linked to this role can’t be confirmed if no resources "
+"are available to handle the shifts.\n"
+"- On the website, users can’t select dates when no resources are available.\n"
+"- The order's rental period and the shift dates are synchronized."
+msgstr ""
+"- ایجاد سفارش‌های اجاره برای شیفت‌های شما.\n"
+"- سفارش‌های مربوط به محصولات متصل به این نقش، در صورتی که منبعی برای پوشش شیفت‌ها در دسترس نباشد، قابل تأیید نخواهند بود.\n"
+"- در وب‌سایت، هنگامی که منبعی در دسترس نباشد، کاربران نمی‌توانند تاریخ‌ها را انتخاب کنند.\n"
+"- دوره اجاره سفارش و تاریخ‌های شیفت با یکدیگر همگام‌سازی می‌شوند."
+
+#. module: sale_renting_planning
+#: model_terms:ir.ui.view,arch_db:sale_renting_planning.planning_view_form_in_gantt_inherit
+msgid "Add to Last Order"
+msgstr "افزودن به آخرین سفارش"
+
+#. module: sale_renting_planning
+#: model:ir.model.fields,field_description:sale_renting_planning.field_planning_role__display_name
+#: model:ir.model.fields,field_description:sale_renting_planning.field_planning_slot__display_name
+#: model:ir.model.fields,field_description:sale_renting_planning.field_sale_order__display_name
+#: model:ir.model.fields,field_description:sale_renting_planning.field_sale_order_line__display_name
+msgid "Display Name"
+msgstr "نام نمایشی"
+
+#. module: sale_renting_planning
+#: model:ir.model.fields,field_description:sale_renting_planning.field_planning_role__id
+#: model:ir.model.fields,field_description:sale_renting_planning.field_planning_slot__id
+#: model:ir.model.fields,field_description:sale_renting_planning.field_sale_order__id
+#: model:ir.model.fields,field_description:sale_renting_planning.field_sale_order_line__id
+msgid "ID"
+msgstr "شناسه"
+
+#. module: sale_renting_planning
+#: model_terms:ir.ui.view,arch_db:sale_renting_planning.planning_view_form_in_gantt_inherit
+msgid "New Order"
+msgstr "سفارش جدید"
+
+#. module: sale_renting_planning
+#. odoo-python
+#: code:addons/sale_renting_planning/models/planning_slot.py:0
+msgid "No Rental Order is found."
+msgstr "هیچ سفارش اجاره‌ای یافت نشد."
+
+#. module: sale_renting_planning
+#. odoo-python
+#: code:addons/sale_renting_planning/models/planning_slot.py:0
+msgid "No resources are available for the shifts in: %s."
+msgstr "هیچ منبعی برای شیفت‌های موجود در «%s» در دسترس نیست."
+
+#. module: sale_renting_planning
+#: model:ir.model,name:sale_renting_planning.model_planning_role
+msgid "Planning Role"
+msgstr "نقش برنامه‌ریزی"
+
+#. module: sale_renting_planning
+#: model:ir.model,name:sale_renting_planning.model_planning_slot
+msgid "Planning Shift"
+msgstr "شیفت برنامه‌ریزی"
+
+#. module: sale_renting_planning
+#: model:ir.model,name:sale_renting_planning.model_sale_order
+msgid "Sales Order"
+msgstr "سفارش فروش"
+
+#. module: sale_renting_planning
+#: model:ir.model,name:sale_renting_planning.model_sale_order_line
+msgid "Sales Order Line"
+msgstr "سطر سفارش فروش"
+
+#. module: sale_renting_planning
+#. odoo-python
+#: code:addons/sale_renting_planning/models/planning_slot.py:0
+msgid "Shift added to last order"
+msgstr "شیفت به آخرین سفارش اضافه شد"
+
+#. module: sale_renting_planning
+#: model:ir.model.fields,field_description:sale_renting_planning.field_planning_role__sync_shift_rental
+#: model:ir.model.fields,field_description:sale_renting_planning.field_planning_slot__role_sync_shift_rental
+msgid "Sync Shifts and Rental Orders"
+msgstr "همگام‌سازی شیفت‌ها و سفارش‌های اجاره"
+
+#. module: sale_renting_planning
+#. odoo-python
+#: code:addons/sale_renting_planning/models/sale_order_line.py:0
+msgid ""
+"This Sales Order can't be confirmed. No enough resources are available for "
+"the shifts in: %(product_name)s."
+msgstr ""
+"این سفارش فروش قابل تأیید نیست. منابع کافی برای شیفت‌های موجود در «%(product_name)s» در دسترس نمی‌باشد."
+
+#. module: sale_renting_planning
+#. odoo-python
+#: code:addons/sale_renting_planning/models/sale_order_line.py:0
+msgid ""
+"This Sales Order can't be confirmed. No resources are available for the "
+"shifts in: %(problematic_services)s."
+msgstr ""
+"این سفارش فروش قابل تأیید نیست. هیچ منبعی برای شیفت‌های موجود در «%(problematic_services)s» در دسترس نمی‌باشد."

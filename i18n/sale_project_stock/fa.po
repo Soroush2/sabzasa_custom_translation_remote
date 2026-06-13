@@ -1,0 +1,85 @@
+#. module: sale_project_stock
+#: model:ir.model.fields,field_description:sale_project_stock.field_project_project__display_name
+#: model:ir.model.fields,field_description:sale_project_stock.field_sale_order_line__display_name
+#: model:ir.model.fields,field_description:sale_project_stock.field_stock_move__display_name
+#: model:ir.model.fields,field_description:sale_project_stock.field_stock_picking__display_name
+msgid "Display Name"
+msgstr "نام نمایشی"
+
+#. module: sale_project_stock
+#: model:ir.model.fields,field_description:sale_project_stock.field_project_project__id
+#: model:ir.model.fields,field_description:sale_project_stock.field_sale_order_line__id
+#: model:ir.model.fields,field_description:sale_project_stock.field_stock_move__id
+#: model:ir.model.fields,field_description:sale_project_stock.field_stock_picking__id
+msgid "ID"
+msgstr "شناسه"
+
+#. module: sale_project_stock
+#: model_terms:ir.actions.act_window,help:sale_project_stock.stock_move_per_sale_order_line_action
+msgid "No stock move found"
+msgstr "هیچ جابجایی موجودی‌ای یافت نشد"
+
+#. module: sale_project_stock
+#: model:ir.model,name:sale_project_stock.model_project_project
+msgid "Project"
+msgstr "پروژه"
+
+#. module: sale_project_stock
+#: model:ir.model,name:sale_project_stock.model_sale_order_line
+msgid "Sales Order Line"
+msgstr "سطر سفارش فروش"
+
+#. module: sale_project_stock
+#: model:ir.model,name:sale_project_stock.model_stock_move
+msgid "Stock Move"
+msgstr "جابجایی موجودی"
+
+#. module: sale_project_stock
+#. odoo-python
+#: code:addons/sale_project_stock/models/stock_picking.py:0
+msgid ""
+"The Sales Order %(order)s linked to the Project %(project)s is cancelled. "
+"You cannot validate a stock picking on a cancelled Sales Order."
+msgstr ""
+"سفارش فروش %(order)s که به پروژه %(project)s لینک شده است لغو شده است. شما نمی‌توانید یک برداشت/تحویل انبار را روی سفارش فروش لغوشده تأیید کنید."
+
+#. module: sale_project_stock
+#. odoo-python
+#: code:addons/sale_project_stock/models/stock_picking.py:0
+msgid ""
+"The Sales Order %(order)s linked to the Project %(project)s is currently "
+"locked. You cannot validate a stock picking on a locked Sales Order. Please "
+"create a new SO linked to this Project."
+msgstr ""
+"سفارش فروش %(order)s که به پروژه %(project)s لینک شده است در حال حاضر قفل است. شما نمی‌توانید یک برداشت/تحویل انبار را روی سفارش فروش قفل‌شده تأیید کنید. لطفاً یک SO جدید مرتبط با این پروژه ایجاد کنید."
+
+#. module: sale_project_stock
+#. odoo-python
+#: code:addons/sale_project_stock/models/stock_picking.py:0
+msgid ""
+"The Sales Order %(order)s linked to the Project %(project)s must be "
+"validated before validating the stock picking."
+msgstr ""
+"پیش از تأیید برداشت/تحویل انبار، سفارش فروش %(order)s که به پروژه %(project)s لینک شده است باید تأیید شود."
+
+#. module: sale_project_stock
+#: model_terms:ir.actions.act_window,help:sale_project_stock.stock_move_per_sale_order_line_action
+msgid ""
+"This menu gives you the full traceability of inventory\n"
+"                operations on a specific product. You can filter on the "
+"product\n"
+"                to see all the past or future movements for the product."
+msgstr ""
+"این منو امکان ردیابی کامل عملیات موجودی\n"
+"                روی یک محصول مشخص را به شما می‌دهد. می‌توانید بر اساس محصول\n"
+"                فیلتر کنید تا همه جابجایی‌های گذشته یا آینده آن محصول را ببینید."
+
+#. module: sale_project_stock
+#: model:ir.model,name:sale_project_stock.model_stock_picking
+msgid "Transfer"
+msgstr "انتقال"
+
+#. module: sale_project_stock
+#: model:ir.actions.act_window,name:sale_project_stock.stock_move_per_sale_order_line_action
+msgid "Transfers"
+msgstr "انتقالات"

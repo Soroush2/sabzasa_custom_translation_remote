@@ -1,0 +1,56 @@
+#. module: sale_project_forecast
+#: model:ir.model.fields,field_description:sale_project_forecast.field_planning_role__display_name
+#: model:ir.model.fields,field_description:sale_project_forecast.field_planning_slot__display_name
+#: model:ir.model.fields,field_description:sale_project_forecast.field_product_template__display_name
+#: model:ir.model.fields,field_description:sale_project_forecast.field_sale_order_line__display_name
+msgid "Display Name"
+msgstr "نام نمایشی"
+
+#. module: sale_project_forecast
+#: model:ir.model.fields,field_description:sale_project_forecast.field_planning_role__id
+#: model:ir.model.fields,field_description:sale_project_forecast.field_planning_slot__id
+#: model:ir.model.fields,field_description:sale_project_forecast.field_product_template__id
+#: model:ir.model.fields,field_description:sale_project_forecast.field_sale_order_line__id
+msgid "ID"
+msgstr "شناسه"
+
+#. module: sale_project_forecast
+#: model:ir.model,name:sale_project_forecast.model_planning_role
+msgid "Planning Role"
+msgstr "نقش برنامه‌ریزی"
+
+#. module: sale_project_forecast
+#: model:ir.model,name:sale_project_forecast.model_planning_slot
+msgid "Planning Shift"
+msgstr "شیفت برنامه‌ریزی"
+
+#. module: sale_project_forecast
+#: model:ir.model,name:sale_project_forecast.model_product_template
+msgid "Product"
+msgstr "محصول"
+
+#. module: sale_project_forecast
+#: model:ir.model.fields,field_description:sale_project_forecast.field_planning_slot__sale_line_id
+msgid "Sales Order Item"
+msgstr "آیتم سفارش فروش"
+
+#. module: sale_project_forecast
+#: model:ir.model,name:sale_project_forecast.model_sale_order_line
+msgid "Sales Order Line"
+msgstr "سطر سفارش فروش"
+
+#. module: sale_project_forecast
+#: model:ir.model.fields,help:sale_project_forecast.field_planning_slot__sale_line_id
+msgid ""
+"Sales order item for which this shift will be performed. When sales orders "
+"are automatically planned, the remaining hours of the sales order item, as "
+"well as the role defined on the service, are taken into account."
+msgstr ""
+"آیتم سفارش فروشی که این شیفت برای آن انجام خواهد شد. هنگامی که سفارش‌های فروش "
+"به‌طور خودکار برنامه‌ریزی می‌شوند، ساعت‌های باقی‌مانده آیتم سفارش فروش، و "
+"همچنین نقش تعریف‌شده برای خدمت، در نظر گرفته می‌شوند."
+
+#. module: sale_project_forecast
+#: model:ir.model.fields,field_description:sale_project_forecast.field_planning_role__product_ids
+msgid "Services"
+msgstr "خدمات"

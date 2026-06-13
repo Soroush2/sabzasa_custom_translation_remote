@@ -1,0 +1,90 @@
+#. module: helpdesk_mail_plugin
+#. odoo-javascript
+#: code:addons/helpdesk_mail_plugin/static/src/to_translate/translations_outlook.xml:0
+#, python-format
+msgid "Closed"
+msgstr "بسته شده"
+
+#. module: helpdesk_mail_plugin
+#. odoo-javascript
+#: code:addons/helpdesk_mail_plugin/static/src/to_translate/translations_gmail.xml:0
+#, python-format
+msgid "Could not create the ticket"
+msgstr "امکان ایجاد تیکت وجود ندارد"
+
+#. module: helpdesk_mail_plugin
+#. odoo-javascript
+#: code:addons/helpdesk_mail_plugin/static/src/to_translate/translations_gmail.xml:0
+#, python-format
+msgid "Email already logged on the ticket"
+msgstr "این ایمیل قبلاً در تیکت ثبت شده است"
+
+#. module: helpdesk_mail_plugin
+#. odoo-javascript
+#: code:addons/helpdesk_mail_plugin/static/src/to_translate/translations_outlook.xml:0
+#, python-format
+msgid "Log Email Into Ticket"
+msgstr "ثبت ایمیل در تیکت"
+
+#. module: helpdesk_mail_plugin
+#. odoo-javascript
+#: code:addons/helpdesk_mail_plugin/static/src/to_translate/translations_gmail.xml:0
+#, python-format
+msgid "Log the email on the ticket"
+msgstr "ثبت ایمیل در تیکت"
+
+#. module: helpdesk_mail_plugin
+#. odoo-javascript
+#: code:addons/helpdesk_mail_plugin/static/src/to_translate/translations_outlook.xml:0
+#, python-format
+msgid "No tickets found for this contact."
+msgstr "تیکتی برای این مخاطب یافت نشد."
+
+#. module: helpdesk_mail_plugin
+#. odoo-javascript
+#: code:addons/helpdesk_mail_plugin/static/src/to_translate/translations_outlook.xml:0
+#, python-format
+msgid "Save Contact to create new Tickets."
+msgstr "برای ایجاد تیکت‌های جدید، مخاطب را ذخیره کنید."
+
+#. module: helpdesk_mail_plugin
+#. odoo-javascript
+#: code:addons/helpdesk_mail_plugin/static/src/to_translate/translations_gmail.xml:0
+#, python-format
+msgid "Save the contact to create new tickets."
+msgstr "برای ایجاد تیکت‌های جدید، مخاطب را ذخیره کنید."
+
+#. module: helpdesk_mail_plugin
+#. odoo-javascript
+#: code:addons/helpdesk_mail_plugin/static/src/to_translate/translations_gmail.xml:0
+#: code:addons/helpdesk_mail_plugin/static/src/to_translate/translations_outlook.xml:0
+#, python-format
+msgid "The Contact needs to exist to create Ticket."
+msgstr "برای ایجاد تیکت، وجود مخاطب در سیستم الزامی است."
+
+#. module: helpdesk_mail_plugin
+#: model:ir.actions.act_window,name:helpdesk_mail_plugin.helpdesk_ticket_action_form_edit
+msgid "Ticket: redirect to form in edit mode"
+msgstr "تیکت: هدایت به فرم در حالت ویرایش"
+
+#. module: helpdesk_mail_plugin
+#. odoo-javascript
+#: code:addons/helpdesk_mail_plugin/static/src/to_translate/translations_gmail.xml:0
+#: code:addons/helpdesk_mail_plugin/static/src/to_translate/translations_outlook.xml:0
+#, python-format
+msgid "Tickets"
+msgstr "تیکت‌ها"
+
+#. module: helpdesk_mail_plugin
+#. odoo-javascript
+#: code:addons/helpdesk_mail_plugin/static/src/to_translate/translations_outlook.xml:0
+#, python-format
+msgid "Tickets (%(count)s)"
+msgstr "تیکت‌ها (%(count)s)"
+
+#. module: helpdesk_mail_plugin
+#. odoo-javascript
+#: code:addons/helpdesk_mail_plugin/static/src/to_translate/translations_gmail.xml:0
+#, python-format
+msgid "Tickets (%s)"
+msgstr "تیکت‌ها (%s)"

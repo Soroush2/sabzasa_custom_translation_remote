@@ -1,0 +1,19 @@
+#. module: hr_hourly_cost
+#: model:ir.model.fields,field_description:hr_hourly_cost.field_hr_employee__display_name
+msgid "Display Name"
+msgstr "نام نمایشی"
+
+#. module: hr_hourly_cost
+#: model:ir.model,name:hr_hourly_cost.model_hr_employee
+msgid "Employee"
+msgstr "کارمند"
+
+#. module: hr_hourly_cost
+#: model:ir.model.fields,field_description:hr_hourly_cost.field_hr_employee__hourly_cost
+msgid "Hourly Cost"
+msgstr "هزینه ساعتی"
+
+#. module: hr_hourly_cost
+#: model:ir.model.fields,field_description:hr_hourly_cost.field_hr_employee__id
+msgid "ID"
+msgstr "شناسه"

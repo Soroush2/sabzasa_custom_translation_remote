@@ -1,0 +1,38 @@
+#. module: sale_external_tax
+#: model_terms:ir.ui.view,arch_db:sale_external_tax.order_form_inherit
+msgid "Compute Taxes"
+msgstr "محاسبه مالیات‌ها"
+
+#. module: sale_external_tax
+#: model:ir.model.fields,field_description:sale_external_tax.field_sale_order__display_name
+msgid "Display Name"
+msgstr "نام نمایشی"
+
+#. module: sale_external_tax
+#: model:ir.model.fields,field_description:sale_external_tax.field_sale_order__id
+msgid "ID"
+msgstr "شناسه"
+
+#. module: sale_external_tax
+#: model:ir.model.fields,field_description:sale_external_tax.field_sale_order__is_avatax
+msgid "Is Avatax"
+msgstr "آواتکس است"
+
+#. module: sale_external_tax
+#: model:ir.model.fields,field_description:sale_external_tax.field_sale_order__is_tax_computed_externally
+msgid "Is Tax Computed Externally"
+msgstr "آیا مالیات به‌صورت خارجی محاسبه می‌شود"
+
+#. module: sale_external_tax
+#: model:ir.model,name:sale_external_tax.model_sale_order
+msgid "Sales Order"
+msgstr "سفارش فروش"
+
+#. module: sale_external_tax
+#: model:ir.model.fields,help:sale_external_tax.field_sale_order__is_tax_computed_externally
+msgid ""
+"Technical field to determine if tax is calculated using an external service "
+"instead of Odoo."
+msgstr ""
+"فیلد فنی برای تعیین این‌که آیا مالیات به‌جای اودو، با استفاده از یک سرویس خارجی "
+"محاسبه می‌شود یا خیر."

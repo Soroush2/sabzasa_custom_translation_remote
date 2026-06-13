@@ -1,0 +1,823 @@
+#. module: spreadsheet_dashboard_sale_subscription
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/subscriptions_sample_dashboard.json:0
+msgid "# Orders"
+msgstr "# سفارش‌ها"
+
+#. module: spreadsheet_dashboard_sale_subscription
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/salesperson_sample_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/subscriptions_sample_dashboard.json:0
+msgid "# Subscriptions"
+msgstr "# اشتراک‌ها"
+
+#. module: spreadsheet_dashboard_sale_subscription
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/subscriptions_dashboard.osheet.json:0
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/subscriptions_sample_dashboard.json:0
+msgid "/sub."
+msgstr "/اشتراک"
+
+#. module: spreadsheet_dashboard_sale_subscription
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/mrr_evolution_dashboard.osheet.json:0
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/mrr_evolution_sample_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/subscriptions_dashboard.osheet.json:0
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/subscriptions_sample_dashboard.json:0
+msgid "ARR"
+msgstr "درآمد تکرارشونده سالانه (ARR)"
+
+#. module: spreadsheet_dashboard_sale_subscription
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/retention_dashboard.osheet.json:0
+msgid "Active sub."
+msgstr "اشتراک فعال"
+
+#. module: spreadsheet_dashboard_sale_subscription
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/retention_dashboard.osheet.json:0
+msgid "All time data"
+msgstr "داده‌های تمام دوران"
+
+#. module: spreadsheet_dashboard_sale_subscription
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/retention_dashboard.osheet.json:0
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/retention_sample_dashboard.json:0
+msgid "Average Revenue"
+msgstr "میانگین درآمد"
+
+#. module: spreadsheet_dashboard_sale_subscription
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/retention_dashboard.osheet.json:0
+msgid "Average revenue"
+msgstr "میانگین درآمد"
+
+#. module: spreadsheet_dashboard_sale_subscription
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/subscriptions_dashboard.osheet.json:0
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/subscriptions_sample_dashboard.json:0
+msgid "Avg MRR / Subscriptions"
+msgstr "میانگین MRR / اشتراک‌ها"
+
+#. module: spreadsheet_dashboard_sale_subscription
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/retention_dashboard.osheet.json:0
+msgid "Before"
+msgstr "قبل"
+
+#. module: spreadsheet_dashboard_sale_subscription
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/retention_dashboard.osheet.json:0
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/retention_sample_dashboard.json:0
+msgid "CLTV"
+msgstr "ارزش طول عمر مشتری (CLTV)"
+
+#. module: spreadsheet_dashboard_sale_subscription
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/subscriptions_sample_dashboard.json:0
+msgid "Camera Services"
+msgstr "خدمات دوربین"
+
+#. module: spreadsheet_dashboard_sale_subscription
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/subscriptions_sample_dashboard.json:0
+msgid "Car Leasing"
+msgstr "لیزینگ خودرو"
+
+#. module: spreadsheet_dashboard_sale_subscription
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/subscriptions_sample_dashboard.json:0
+msgid "China"
+msgstr "چین"
+
+#. module: spreadsheet_dashboard_sale_subscription
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/mrr_evolution_dashboard.osheet.json:0
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/mrr_evolution_sample_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/salesperson_dashboard.osheet.json:0
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/salesperson_sample_dashboard.json:0
+msgid "Churn"
+msgstr "ریزش"
+
+#. module: spreadsheet_dashboard_sale_subscription
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/salesperson_dashboard.osheet.json:0
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/salesperson_sample_dashboard.json:0
+msgid "Churn ($)"
+msgstr "ریزش ($)"
+
+#. module: spreadsheet_dashboard_sale_subscription
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/retention_dashboard.osheet.json:0
+msgid "Churn (MRR)"
+msgstr "ریزش (MRR)"
+
+#. module: spreadsheet_dashboard_sale_subscription
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/retention_dashboard.osheet.json:0
+msgid "Churn (count)"
+msgstr "ریزش (تعداد)"
+
+#. module: spreadsheet_dashboard_sale_subscription
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/mrr_evolution_dashboard.osheet.json:0
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/mrr_evolution_sample_dashboard.json:0
+msgid "Churn ARR"
+msgstr "ریزش ARR"
+
+#. module: spreadsheet_dashboard_sale_subscription
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/subscriptions_dashboard.osheet.json:0
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/subscriptions_sample_dashboard.json:0
+msgid "Churned"
+msgstr "ریزش کرده"
+
+#. module: spreadsheet_dashboard_sale_subscription
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/subscriptions_dashboard.osheet.json:0
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/subscriptions_sample_dashboard.json:0
+msgid "Churned %"
+msgstr "درصد ریزش"
+
+#. module: spreadsheet_dashboard_sale_subscription
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/retention_dashboard.osheet.json:0
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/retention_sample_dashboard.json:0
+msgid "Churns"
+msgstr "ریزش‌ها"
+
+#. module: spreadsheet_dashboard_sale_subscription
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/mrr_evolution_dashboard.osheet.json:0
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/mrr_evolution_sample_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/salesperson_dashboard.osheet.json:0
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/salesperson_sample_dashboard.json:0
+msgid "Contraction"
+msgstr "کاهش"
+
+#. module: spreadsheet_dashboard_sale_subscription
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/salesperson_dashboard.osheet.json:0
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/salesperson_sample_dashboard.json:0
+msgid "Contraction ($)"
+msgstr "کاهش ($)"
+
+#. module: spreadsheet_dashboard_sale_subscription
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/retention_dashboard.osheet.json:0
+msgid "Contraction (MRR)"
+msgstr "کاهش (MRR)"
+
+#. module: spreadsheet_dashboard_sale_subscription
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/retention_dashboard.osheet.json:0
+msgid "Contraction (count)"
+msgstr "کاهش (تعداد)"
+
+#. module: spreadsheet_dashboard_sale_subscription
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/subscriptions_sample_dashboard.json:0
+msgid "Countries"
+msgstr "کشورها"
+
+#. module: spreadsheet_dashboard_sale_subscription
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/mrr_evolution_dashboard.osheet.json:0
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/mrr_evolution_sample_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/salesperson_dashboard.osheet.json:0
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/subscriptions_dashboard.osheet.json:0
+msgid "Country"
+msgstr "کشور"
+
+#. module: spreadsheet_dashboard_sale_subscription
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/retention_dashboard.osheet.json:0
+msgid "Cumul"
+msgstr "تجمعی"
+
+#. module: spreadsheet_dashboard_sale_subscription
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/retention_dashboard.osheet.json:0
+msgid "Cumul period"
+msgstr "دوره تجمعی"
+
+#. module: spreadsheet_dashboard_sale_subscription
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/mrr_evolution_dashboard.osheet.json:0
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/mrr_evolution_sample_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/retention_dashboard.osheet.json:0
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/retention_sample_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/salesperson_dashboard.osheet.json:0
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/salesperson_sample_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/subscriptions_dashboard.osheet.json:0
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/subscriptions_sample_dashboard.json:0
+msgid "Current"
+msgstr "جاری"
+
+#. module: spreadsheet_dashboard_sale_subscription
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/retention_dashboard.osheet.json:0
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/retention_sample_dashboard.json:0
+msgid "Cust. Life Time Value"
+msgstr "ارزش طول عمر مشتری"
+
+#. module: spreadsheet_dashboard_sale_subscription
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/subscriptions_dashboard.osheet.json:0
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/subscriptions_sample_dashboard.json:0
+msgid "Cust. Lifespan"
+msgstr "طول عمر مشتری"
+
+#. module: spreadsheet_dashboard_sale_subscription
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/subscriptions_dashboard.osheet.json:0
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/subscriptions_sample_dashboard.json:0
+msgid "Cust. Lifetime Value"
+msgstr "ارزش طول عمر مشتری"
+
+#. module: spreadsheet_dashboard_sale_subscription
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/mrr_evolution_dashboard.osheet.json:0
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/mrr_evolution_sample_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/subscriptions_dashboard.osheet.json:0
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/subscriptions_sample_dashboard.json:0
+msgid "Customer"
+msgstr "مشتری"
+
+#. module: spreadsheet_dashboard_sale_subscription
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/retention_dashboard.osheet.json:0
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/retention_sample_dashboard.json:0
+msgid "Customer Churn Rate"
+msgstr "نرخ ریزش مشتری"
+
+#. module: spreadsheet_dashboard_sale_subscription
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/retention_dashboard.osheet.json:0
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/retention_sample_dashboard.json:0
+msgid "Customer Churn rate"
+msgstr "نرخ ریزش مشتری"
+
+#. module: spreadsheet_dashboard_sale_subscription
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/retention_dashboard.osheet.json:0
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/retention_sample_dashboard.json:0
+msgid "Customer Life Time Value"
+msgstr "ارزش طول عمر مشتری"
+
+#. module: spreadsheet_dashboard_sale_subscription
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/retention_dashboard.osheet.json:0
+msgid "Customer Life time value"
+msgstr "ارزش طول عمر مشتری"
+
+#. module: spreadsheet_dashboard_sale_subscription
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/retention_dashboard.osheet.json:0
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/retention_sample_dashboard.json:0
+msgid "Customer churn rate"
+msgstr "نرخ ریزش مشتری"
+
+#. module: spreadsheet_dashboard_sale_subscription
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/mrr_evolution_dashboard.osheet.json:0
+msgid "Date"
+msgstr "تاریخ"
+
+#. module: spreadsheet_dashboard_sale_subscription
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/mrr_evolution_dashboard.osheet.json:0
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/mrr_evolution_sample_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/salesperson_dashboard.osheet.json:0
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/salesperson_sample_dashboard.json:0
+msgid "Expansion"
+msgstr "افزایش"
+
+#. module: spreadsheet_dashboard_sale_subscription
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/salesperson_dashboard.osheet.json:0
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/salesperson_sample_dashboard.json:0
+msgid "Expansion ($)"
+msgstr "افزایش ($)"
+
+#. module: spreadsheet_dashboard_sale_subscription
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/retention_dashboard.osheet.json:0
+msgid "Expansion (MRR)"
+msgstr "افزایش (MRR)"
+
+#. module: spreadsheet_dashboard_sale_subscription
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/retention_dashboard.osheet.json:0
+msgid "Expansion (count)"
+msgstr "افزایش (تعداد)"
+
+#. module: spreadsheet_dashboard_sale_subscription
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/subscriptions_sample_dashboard.json:0
+msgid "France"
+msgstr "فرانسه"
+
+#. module: spreadsheet_dashboard_sale_subscription
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/subscriptions_sample_dashboard.json:0
+msgid "Inbound"
+msgstr "ورودی"
+
+#. module: spreadsheet_dashboard_sale_subscription
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/subscriptions_sample_dashboard.json:0
+msgid "Italy"
+msgstr "ایتالیا"
+
+#. module: spreadsheet_dashboard_sale_subscription
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/mrr_evolution_dashboard.osheet.json:0
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/mrr_evolution_sample_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/retention_dashboard.osheet.json:0
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/retention_sample_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/salesperson_dashboard.osheet.json:0
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/salesperson_sample_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/subscriptions_dashboard.osheet.json:0
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/subscriptions_sample_dashboard.json:0
+msgid "KPI"
+msgstr "KPI"
+
+#. module: spreadsheet_dashboard_sale_subscription
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/retention_dashboard.osheet.json:0
+msgid "Last 30 Days analysis"
+msgstr "تحلیل ۳۰ روز گذشته"
+
+#. module: spreadsheet_dashboard_sale_subscription
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/retention_dashboard.osheet.json:0
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/retention_sample_dashboard.json:0
+msgid "Last 30 days"
+msgstr "۳۰ روز گذشته"
+
+#. module: spreadsheet_dashboard_sale_subscription
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/subscriptions_dashboard.osheet.json:0
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/subscriptions_sample_dashboard.json:0
+msgid "Lifespan"
+msgstr "طول عمر"
+
+#. module: spreadsheet_dashboard_sale_subscription
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/subscriptions_dashboard.osheet.json:0
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/subscriptions_sample_dashboard.json:0
+msgid "Lifetime Value"
+msgstr "ارزش طول عمر"
+
+#. module: spreadsheet_dashboard_sale_subscription
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/mrr_evolution_dashboard.osheet.json:0
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/mrr_evolution_sample_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/retention_dashboard.osheet.json:0
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/retention_sample_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/salesperson_dashboard.osheet.json:0
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/salesperson_sample_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/subscriptions_dashboard.osheet.json:0
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/subscriptions_sample_dashboard.json:0
+msgid "MRR"
+msgstr "درآمد تکرارشونده ماهانه (MRR)"
+
+#. module: spreadsheet_dashboard_sale_subscription
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/mrr_evolution_dashboard.osheet.json:0
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/mrr_evolution_sample_dashboard.json:0
+msgid "MRR Breakdown"
+msgstr "جزئیات MRR"
+
+#. module: spreadsheet_dashboard_sale_subscription
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/salesperson_dashboard.osheet.json:0
+msgid "MRR Change"
+msgstr "تغییر MRR"
+
+#. module: spreadsheet_dashboard_sale_subscription
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/subscriptions_sample_dashboard.json:0
+msgid "MRR Change (normalized)"
+msgstr "تغییر MRR (نرمال‌شده)"
+
+#. module: spreadsheet_dashboard_sale_subscription
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/salesperson_dashboard.osheet.json:0
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/salesperson_sample_dashboard.json:0
+#: model:spreadsheet.dashboard,name:spreadsheet_dashboard_sale_subscription.spreadsheet_dashboard_mrr_evolution
+msgid "MRR Evolution"
+msgstr "روند MRR"
+
+#. module: spreadsheet_dashboard_sale_subscription
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/mrr_evolution_sample_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/subscriptions_dashboard.osheet.json:0
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/subscriptions_sample_dashboard.json:0
+msgid "MRR by Country"
+msgstr "MRR بر اساس کشور"
+
+#. module: spreadsheet_dashboard_sale_subscription
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/subscriptions_sample_dashboard.json:0
+msgid "MRR by Products"
+msgstr "MRR بر اساس محصولات"
+
+#. module: spreadsheet_dashboard_sale_subscription
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/subscriptions_dashboard.osheet.json:0
+msgid "MRR by Products Category"
+msgstr "MRR بر اساس دسته‌بندی محصولات"
+
+#. module: spreadsheet_dashboard_sale_subscription
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/mrr_evolution_dashboard.osheet.json:0
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/mrr_evolution_sample_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/subscriptions_dashboard.osheet.json:0
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/subscriptions_sample_dashboard.json:0
+msgid "MRR by Recurrence"
+msgstr "MRR بر اساس نوع تناوب"
+
+#. module: spreadsheet_dashboard_sale_subscription
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/subscriptions_dashboard.osheet.json:0
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/subscriptions_sample_dashboard.json:0
+msgid "MRR by Sales Team"
+msgstr "MRR بر اساس تیم فروش"
+
+#. module: spreadsheet_dashboard_sale_subscription
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/mrr_evolution_dashboard.osheet.json:0
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/mrr_evolution_sample_dashboard.json:0
+msgid "MRR by Team"
+msgstr "MRR بر اساس تیم"
+
+#. module: spreadsheet_dashboard_sale_subscription
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/retention_dashboard.osheet.json:0
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/retention_sample_dashboard.json:0
+msgid "MRR delta"
+msgstr "تغییر MRR"
+
+#. module: spreadsheet_dashboard_sale_subscription
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/mrr_evolution_dashboard.osheet.json:0
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/mrr_evolution_sample_dashboard.json:0
+msgid "MRR over time"
+msgstr "MRR در طول زمان"
+
+#. module: spreadsheet_dashboard_sale_subscription
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/subscriptions_dashboard.osheet.json:0
+msgid "Medium"
+msgstr "رسانه"
+
+#. module: spreadsheet_dashboard_sale_subscription
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/subscriptions_dashboard.osheet.json:0
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/subscriptions_sample_dashboard.json:0
+msgid "Month(s)"
+msgstr "ماه(ها)"
+
+#. module: spreadsheet_dashboard_sale_subscription
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/subscriptions_sample_dashboard.json:0
+msgid "Monthly"
+msgstr "ماهانه"
+
+#. module: spreadsheet_dashboard_sale_subscription
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/retention_dashboard.osheet.json:0
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/retention_sample_dashboard.json:0
+msgid "Monthly Growth"
+msgstr "رشد ماهانه"
+
+#. module: spreadsheet_dashboard_sale_subscription
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/subscriptions_dashboard.osheet.json:0
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/subscriptions_sample_dashboard.json:0
+msgid "Monthly Rec. Rev."
+msgstr "درآمد تکرارشونده ماهانه"
+
+#. module: spreadsheet_dashboard_sale_subscription
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/retention_dashboard.osheet.json:0
+msgid "Montly analysis"
+msgstr "تحلیل ماهانه"
+
+#. module: spreadsheet_dashboard_sale_subscription
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/subscriptions_sample_dashboard.json:0
+msgid "Motion Sensors"
+msgstr "حسگرهای حرکتی"
+
+#. module: spreadsheet_dashboard_sale_subscription
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/mrr_evolution_dashboard.osheet.json:0
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/mrr_evolution_sample_dashboard.json:0
+msgid "Net New"
+msgstr "خالص جدید"
+
+#. module: spreadsheet_dashboard_sale_subscription
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/mrr_evolution_dashboard.osheet.json:0
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/mrr_evolution_sample_dashboard.json:0
+msgid "Net New ARR"
+msgstr "خالص ARR جدید"
+
+#. module: spreadsheet_dashboard_sale_subscription
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/retention_dashboard.osheet.json:0
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/retention_sample_dashboard.json:0
+msgid "Net Retention"
+msgstr "نگهداشت خالص"
+
+#. module: spreadsheet_dashboard_sale_subscription
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/retention_dashboard.osheet.json:0
+msgid "Net Retention Rate"
+msgstr "نرخ نگهداشت خالص"
+
+#. module: spreadsheet_dashboard_sale_subscription
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/retention_dashboard.osheet.json:0
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/retention_sample_dashboard.json:0
+msgid "Net Retention rate"
+msgstr "نرخ نگهداشت خالص"
+
+#. module: spreadsheet_dashboard_sale_subscription
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/salesperson_sample_dashboard.json:0
+msgid "New"
+msgstr "جدید"
+
+#. module: spreadsheet_dashboard_sale_subscription
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/retention_dashboard.osheet.json:0
+msgid "New (MRR)"
+msgstr "جدید (MRR)"
+
+#. module: spreadsheet_dashboard_sale_subscription
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/retention_dashboard.osheet.json:0
+msgid "New (count)"
+msgstr "جدید (تعداد)"
+
+#. module: spreadsheet_dashboard_sale_subscription
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/mrr_evolution_dashboard.osheet.json:0
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/mrr_evolution_sample_dashboard.json:0
+msgid "New ARR"
+msgstr "ARR جدید"
+
+#. module: spreadsheet_dashboard_sale_subscription
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/mrr_evolution_dashboard.osheet.json:0
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/mrr_evolution_sample_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/subscriptions_dashboard.osheet.json:0
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/subscriptions_sample_dashboard.json:0
+msgid "New MRR"
+msgstr "MRR جدید"
+
+#. module: spreadsheet_dashboard_sale_subscription
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/salesperson_dashboard.osheet.json:0
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/salesperson_sample_dashboard.json:0
+msgid "New Subscriptions"
+msgstr "اشتراک‌های جدید"
+
+#. module: spreadsheet_dashboard_sale_subscription
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/salesperson_dashboard.osheet.json:0
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/salesperson_sample_dashboard.json:0
+msgid "New subscriptions"
+msgstr "اشتراک‌های جدید"
+
+#. module: spreadsheet_dashboard_sale_subscription
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/salesperson_dashboard.osheet.json:0
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/salesperson_sample_dashboard.json:0
+msgid "New subscriptions ($)"
+msgstr "اشتراک‌های جدید ($)"
+
+#. module: spreadsheet_dashboard_sale_subscription
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/mrr_evolution_dashboard.osheet.json:0
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/mrr_evolution_sample_dashboard.json:0
+msgid "Non Rec. Invoiced "
+msgstr "صورتحساب غیرتکرارشونده "
+
+#. module: spreadsheet_dashboard_sale_subscription
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/salesperson_dashboard.osheet.json:0
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/salesperson_sample_dashboard.json:0
+msgid "Non Rec. Rev."
+msgstr "درآمد غیرتکرارشونده"
+
+#. module: spreadsheet_dashboard_sale_subscription
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/mrr_evolution_dashboard.osheet.json:0
+#: code:addons/spreadsheet_dashboard_sale_subscription/data/files/mrr_evolution_sample_dashboard.json:0
+msgid "Non Recurring Invoiced"
+msgstr "صورتحساب غیرتکرارشونده"
+
+#. module: spreadsheet_dashboard_sale_subscription
+msgid "Non Recurring Invoiced (%)"
+msgstr "درصد فاکتورهای غیرتکرارپذیر"
+
+#. module: spreadsheet_dashboard_sale_subscription
+msgid "Non-recurring revenue"
+msgstr "درآمد غیرتکرارپذیر"
+
+#. module: spreadsheet_dashboard_sale_subscription
+msgid "Office Cleaning"
+msgstr "نظافت دفتر"
+
+#. module: spreadsheet_dashboard_sale_subscription
+msgid "Outbound"
+msgstr "برون‌گرا"
+
+#. module: spreadsheet_dashboard_sale_subscription
+msgid "Period"
+msgstr "دوره"
+
+#. module: spreadsheet_dashboard_sale_subscription
+msgid "Plans"
+msgstr "طرح‌ها"
+
+#. module: spreadsheet_dashboard_sale_subscription
+msgid "Previous"
+msgstr "قبلی"
+
+#. module: spreadsheet_dashboard_sale_subscription
+msgid "Product"
+msgstr "محصول"
+
+#. module: spreadsheet_dashboard_sale_subscription
+msgid "Recurrence"
+msgstr "تکرارپذیری"
+
+#. module: spreadsheet_dashboard_sale_subscription
+msgid "Recurring Invoiced"
+msgstr "مبلغ فاکتور تکرارپذیر"
+
+#. module: spreadsheet_dashboard_sale_subscription
+msgid "Recurring Invoiced (%)"
+msgstr "درصد فاکتور تکرارپذیر"
+
+#. module: spreadsheet_dashboard_sale_subscription
+msgid "Retention"
+msgstr "حفظ مشتری"
+
+#. module: spreadsheet_dashboard_sale_subscription
+msgid "Revenue Churn"
+msgstr "ریزش درآمد"
+
+#. module: spreadsheet_dashboard_sale_subscription
+msgid "Revenue Churn Rate"
+msgstr "نرخ ریزش درآمد"
+
+#. module: spreadsheet_dashboard_sale_subscription
+msgid "Revenue churn rate"
+msgstr "نرخ ریزش درآمد"
+
+#. module: spreadsheet_dashboard_sale_subscription
+msgid "Sales Team"
+msgstr "تیم فروش"
+
+#. module: spreadsheet_dashboard_sale_subscription
+msgid "Salesperon"
+msgstr "کارشناس فروش"
+
+#. module: spreadsheet_dashboard_sale_subscription
+msgid "Salesperson"
+msgstr "کارشناس فروش"
+
+#. module: spreadsheet_dashboard_sale_subscription
+msgid "Source"
+msgstr "منبع"
+
+#. module: spreadsheet_dashboard_sale_subscription
+msgid "Spain"
+msgstr "اسپانیا"
+
+#. module: spreadsheet_dashboard_sale_subscription
+msgid "Subscriptions"
+msgstr "اشتراک‌ها"
+
+#. module: spreadsheet_dashboard_sale_subscription
+msgid "This month"
+msgstr "این ماه"
+
+#. module: spreadsheet_dashboard_sale_subscription
+msgid "Today"
+msgstr "امروز"
+
+#. module: spreadsheet_dashboard_sale_subscription
+msgid "Top Countries"
+msgstr "برترین کشورها"
+
+#. module: spreadsheet_dashboard_sale_subscription
+msgid "Top Expansion"
+msgstr "بیشترین توسعه (Expansion)"
+
+#. module: spreadsheet_dashboard_sale_subscription
+msgid "Top New"
+msgstr "برترین‌های جدید"
+
+#. module: spreadsheet_dashboard_sale_subscription
+msgid "Top Plans"
+msgstr "برترین طرح‌ها"
+
+#. module: spreadsheet_dashboard_sale_subscription
+msgid "Top Products"
+msgstr "برترین محصولات"
+
+#. module: spreadsheet_dashboard_sale_subscription
+msgid "Top Quotations"
+msgstr "برترین پیش‌فاکتورها"
+
+#. module: spreadsheet_dashboard_sale_subscription
+msgid "Top Recurrence"
+msgstr "برترین تکرارپذیری"
+
+#. module: spreadsheet_dashboard_sale_subscription
+msgid "Top Recurrences"
+msgstr "برترین تکرارپذیری‌ها"
+
+#. module: spreadsheet_dashboard_sale_subscription
+msgid "Top Sales Team"
+msgstr "برترین تیم فروش"
+
+#. module: spreadsheet_dashboard_sale_subscription
+msgid "Top Salesman"
+msgstr "برترین کارشناس فروش"
+
+#. module: spreadsheet_dashboard_sale_subscription
+msgid "Top Salesperson"
+msgstr "برترین کارشناس فروش"
+
+#. module: spreadsheet_dashboard_sale_subscription
+msgid "Top Subscriptions"
+msgstr "برترین اشتراک‌ها"
+
+#. module: spreadsheet_dashboard_sale_subscription
+msgid "Top upgrades"
+msgstr "برترین ارتقاها"
+
+#. module: spreadsheet_dashboard_sale_subscription
+msgid "Total Subscriptions"
+msgstr "مجموع اشتراک‌ها"
+
+#. module: spreadsheet_dashboard_sale_subscription
+msgid "Total churned"
+msgstr "مجموع ریزش‌یافته"
+
+#. module: spreadsheet_dashboard_sale_subscription
+msgid "Transfer"
+msgstr "انتقال"
+
+#. module: spreadsheet_dashboard_sale_subscription
+msgid "United States"
+msgstr "ایالات متحده"
+
+#. module: spreadsheet_dashboard_sale_subscription
+msgid "Up/Down ARR"
+msgstr "تغییر (افزایش/کاهش) ARR"
+
+#. module: spreadsheet_dashboard_sale_subscription
+msgid "Up/Downgrade"
+msgstr "ارتقا/تنزل"
+
+#. module: spreadsheet_dashboard_sale_subscription
+msgid "Value"
+msgstr "مقدار"
+
+#. module: spreadsheet_dashboard_sale_subscription
+msgid "Worst Churn"
+msgstr "بیشترین ریزش"
+
+#. module: spreadsheet_dashboard_sale_subscription
+msgid "Worst Contraction"
+msgstr "بیشترین کاهش درآمد"
+
+#. module: spreadsheet_dashboard_sale_subscription
+msgid "Worst Downgrades"
+msgstr "بیشترین تنزل"
+
+#. module: spreadsheet_dashboard_sale_subscription
+msgid "Yearly"
+msgstr "سالانه"
+
+#. module: spreadsheet_dashboard_sale_subscription
+msgid "Yearly Recurring"
+msgstr "تکرارپذیر سالانه"
+
+#. module: spreadsheet_dashboard_sale_subscription
+msgid "of total invoiced"
+msgstr "از مجموع فاکتور شده"
+
+#. module: spreadsheet_dashboard_sale_subscription
+msgid "over the period"
+msgstr "در طول دوره"

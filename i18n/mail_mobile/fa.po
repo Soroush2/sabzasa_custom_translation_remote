@@ -1,0 +1,102 @@
+#. module: mail_mobile
+#: model:ir.model.fields,help:mail_mobile.field_res_config_settings__disable_redirect_firebase_dynamic_link
+msgid ""
+"Check this if dynamic mobile-app detection links cause problems for your "
+"installation. This will stop the automatic wrapping of links inside outbound "
+"emails. The links will always open in a normal browser, even for users who "
+"have the Android/iOS app installed."
+msgstr ""
+"اگر لینک‌های تشخیص خودکار اپلیکیشن موبایل (dynamic links) در نصب اودوی شما "
+"مشکل ایجاد می‌کنند، این گزینه را فعال کنید. با این کار، بسته‌بندی خودکار "
+"لینک‌ها در ایمیل‌های ارسالی متوقف می‌شود. در این صورت، لینک‌ها همیشه در "
+"مرورگر معمولی باز خواهند شد، حتی برای کاربرانی که اپلیکیشن اندروید یا iOS "
+"را نصب کرده‌اند."
+
+#. module: mail_mobile
+#: model:ir.model,name:mail_mobile.model_res_config_settings
+msgid "Config Settings"
+msgstr "تنظیمات پیکربندی"
+
+#. module: mail_mobile
+#: model:ir.model,name:mail_mobile.model_res_partner
+msgid "Contact"
+msgstr "مخاطب"
+
+#. module: mail_mobile
+#: model:ir.model,website_form_label:mail_mobile.model_res_partner
+msgid "Create a Customer"
+msgstr "ایجاد مشتری"
+
+#. module: mail_mobile
+#: model:ir.model.fields,field_description:mail_mobile.field_res_config_settings__disable_redirect_firebase_dynamic_link
+msgid "Disable link redirection to mobile app"
+msgstr "غیرفعال‌سازی تغییر مسیر لینک به اپلیکیشن موبایل"
+
+#. module: mail_mobile
+#: model:ir.model,name:mail_mobile.model_discuss_channel
+msgid "Discussion Channel"
+msgstr "کانال گفتگو"
+
+#. module: mail_mobile
+#: model:ir.model.fields,field_description:mail_mobile.field_discuss_channel__display_name
+#: model:ir.model.fields,field_description:mail_mobile.field_ir_http__display_name
+#: model:ir.model.fields,field_description:mail_mobile.field_mail_thread__display_name
+#: model:ir.model.fields,field_description:mail_mobile.field_res_config_settings__display_name
+#: model:ir.model.fields,field_description:mail_mobile.field_res_partner__display_name
+msgid "Display Name"
+msgstr "نام نمایشی"
+
+#. module: mail_mobile
+#: model:ir.model,name:mail_mobile.model_mail_thread
+msgid "Email Thread"
+msgstr "موضوع ایمیل"
+
+#. module: mail_mobile
+#: model:ir.model,name:mail_mobile.model_ir_http
+msgid "HTTP Routing"
+msgstr "مسیریابی HTTP"
+
+#. module: mail_mobile
+#: model:ir.model.fields,field_description:mail_mobile.field_discuss_channel__id
+#: model:ir.model.fields,field_description:mail_mobile.field_ir_http__id
+#: model:ir.model.fields,field_description:mail_mobile.field_mail_thread__id
+#: model:ir.model.fields,field_description:mail_mobile.field_res_config_settings__id
+#: model:ir.model.fields,field_description:mail_mobile.field_res_partner__id
+msgid "ID"
+msgstr "شناسه"
+
+#. module: mail_mobile
+#: model_terms:ir.ui.view,arch_db:mail_mobile.res_config_settings_view_form
+msgid ""
+"If disabled, you won't be able to open external URL's in the Android/iOS "
+"mobile app (e.g. \"View Task\" button in email)."
+msgstr ""
+"در صورت غیرفعال بودن، قادر نخواهید بود لینک‌های خارجی را در اپلیکیشن موبایل "
+"اندروید/iOS باز کنید (مثلاً دکمه «مشاهده وظیفه» در ایمیل)."
+
+#. module: mail_mobile
+#: model_terms:ir.ui.view,arch_db:mail_mobile.res_config_settings_view_form
+msgid "Mobile"
+msgstr "موبایل"
+
+#. module: mail_mobile
+#: model:ir.model.fields,field_description:mail_mobile.field_res_partner__ocn_token
+#: model:ir.model.fields,field_description:mail_mobile.field_res_users__ocn_token
+msgid "OCN Token"
+msgstr "توکن OCN"
+
+#. module: mail_mobile
+#: model:ir.model.fields,field_description:mail_mobile.field_res_config_settings__enable_ocn
+msgid "Push Notifications"
+msgstr "اعلان‌های فشاری (Push)"
+
+#. module: mail_mobile
+#: model_terms:ir.ui.view,arch_db:mail_mobile.res_config_settings_view_form
+msgid "Receive notifications on Android and iOS application"
+msgstr "دریافت اعلان‌ها بر روی اپلیکیشن اندروید و iOS"
+
+#. module: mail_mobile
+#: model:ir.model.fields,help:mail_mobile.field_res_partner__ocn_token
+#: model:ir.model.fields,help:mail_mobile.field_res_users__ocn_token
+msgid "Used for sending notification to registered devices"
+msgstr "برای ارسال اعلان به دستگاه‌های ثبت‌شده استفاده می‌شود"

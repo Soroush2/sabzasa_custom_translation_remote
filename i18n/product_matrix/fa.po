@@ -1,0 +1,93 @@
+#. module: product_matrix
+#: model_terms:ir.ui.view,arch_db:product_matrix.matrix
+msgid ""
+"<small>Switch to the \"else\" condition of this block to view or edit the "
+"table.</small>"
+msgstr ""
+"<small>برای مشاهده یا ویرایش جدول، به وضعیت «else» (در غیر این صورت) این بلوک "
+"تغییر حالت دهید.</small>"
+
+#. module: product_matrix
+#: model_terms:ir.ui.view,arch_db:product_matrix.matrix
+msgid "<strong>Product matrix block</strong>"
+msgstr "<strong>بلوک ماتریس محصول</strong>"
+
+#. module: product_matrix
+#: model_terms:ir.ui.view,arch_db:product_matrix.matrix
+msgid "Cell name"
+msgstr "نام سلول"
+
+#. module: product_matrix
+#. odoo-javascript
+#: code:addons/product_matrix/static/src/xml/product_matrix_dialog.xml:0
+msgid "Choose Product Variants"
+msgstr "انتخاب گونه‌های محصول"
+
+#. module: product_matrix
+#: model_terms:ir.ui.view,arch_db:product_matrix.matrix
+msgid "Column name"
+msgstr "نام ستون"
+
+#. module: product_matrix
+#. odoo-javascript
+#: code:addons/product_matrix/static/src/xml/product_matrix_dialog.xml:0
+msgid "Confirm"
+msgstr "تایید"
+
+#. module: product_matrix
+#. odoo-javascript
+#: code:addons/product_matrix/static/src/xml/product_matrix_dialog.xml:0
+msgid "Discard"
+msgstr "رها کردن"
+
+#. module: product_matrix
+#: model:ir.model.fields,field_description:product_matrix.field_product_template__display_name
+#: model:ir.model.fields,field_description:product_matrix.field_product_template_attribute_value__display_name
+msgid "Display Name"
+msgstr "نام نمایشی"
+
+#. module: product_matrix
+#: model:ir.model.fields,field_description:product_matrix.field_product_template__id
+#: model:ir.model.fields,field_description:product_matrix.field_product_template_attribute_value__id
+msgid "ID"
+msgstr "شناسه"
+
+#. module: product_matrix
+#: model:product.template,name:product_matrix.matrix_product_template_shirt
+msgid "My Company Tshirt (GRID)"
+msgstr "تی‌شرت شرکت من (ماتریس)"
+
+#. module: product_matrix
+#. odoo-javascript
+#: code:addons/product_matrix/static/src/xml/product_matrix.xml:0
+msgid "Not available"
+msgstr "موجود نیست"
+
+#. module: product_matrix
+#: model:ir.model,name:product_matrix.model_product_template
+msgid "Product"
+msgstr "محصول"
+
+#. module: product_matrix
+#: model:ir.model,name:product_matrix.model_product_template_attribute_value
+msgid "Product Template Attribute Value"
+msgstr "مقدار مشخصه قالب محصول"
+
+#. module: product_matrix
+#: model:product.template,description_sale:product_matrix.matrix_product_template_shirt
+msgid "Show your company love around you =)."
+msgstr "علاقه به شرکت خود را به اطرافیانتان نشان دهید =)."
+
+#. module: product_matrix
+#: model_terms:ir.ui.view,arch_db:product_matrix.matrix
+msgid ""
+"The matrix of product variants of this order will be displayed here, if "
+"there are any."
+msgstr ""
+"ماتریس گونه‌های محصول برای این سفارش در اینجا نمایش داده خواهد شد، اگر موجود "
+"باشد."
+
+#. module: product_matrix
+#: model_terms:ir.ui.view,arch_db:product_matrix.extra_price
+msgid "Variant price"
+msgstr "قیمت گونه"

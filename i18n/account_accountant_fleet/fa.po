@@ -1,0 +1,28 @@
+#. module: account_accountant_fleet
+#: model:ir.model,name:account_accountant_fleet.model_bank_rec_widget
+msgid "Bank reconciliation widget for a single statement line"
+msgstr "ابزارک تطبیق بانکی برای یک ردیف صورت‌حساب"
+
+#. module: account_accountant_fleet
+#: model:ir.model,name:account_accountant_fleet.model_bank_rec_widget_line
+msgid "Line of the bank reconciliation widget"
+msgstr "ردیف ابزارک تطبیق بانکی"
+
+#. module: account_accountant_fleet
+#: model:ir.model,name:account_accountant_fleet.model_account_tax
+msgid "Tax"
+msgstr "مالیات"
+
+#. module: account_accountant_fleet
+#. odoo-javascript
+#: code:addons/account_accountant_fleet/static/src/components/bank_reconciliation/bank_rec_form.xml:0
+#: code:addons/account_accountant_fleet/static/src/components/bank_reconciliation/kanban.js:0
+#: model:ir.model.fields,field_description:account_accountant_fleet.field_bank_rec_widget_line__vehicle_id
+#, python-format
+msgid "Vehicle"
+msgstr "خودرو"
+
+#. module: account_accountant_fleet
+#: model:ir.model.fields,field_description:account_accountant_fleet.field_bank_rec_widget_line__vehicle_required
+msgid "Vehicle Required"
+msgstr "خودرو الزامی است"

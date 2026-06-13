@@ -1,0 +1,161 @@
+#. module: documents_hr_payroll
+#: model:mail.template,body_html:documents_hr_payroll.mail_template_new_declaration
+msgid ""
+"<table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" style=\"width:100%; margin:0px auto;\"><tbody>\n"
+"        <tr><td valign=\"top\" style=\"text-align: left; font-size: 14px;\">\n"
+"            Dear <t t-esc=\"object.name\"></t>, a new declaration file is available for you.<br><br>\n"
+"            Please find the PDF in your employee portal.<br><br>\n"
+"            Have a nice day,<br>\n"
+"            The HR Team\n"
+"        </td></tr>\n"
+"    </tbody></table>\n"
+"                "
+msgstr ""
+"کاربر گرامی <t t-esc=\"object.name\"></t>، یک فایل اظهارنامه جدید برای شما در دسترس است.<br><br>\n"
+"لطفاً فایل پی‌دی‌اف را در پورتال کارمندی خود مشاهده کنید.<br><br>\n"
+"روز خوش،<br>\n"
+"تیم منابع انسانی"
+
+#. module: documents_hr_payroll
+#: model:ir.model,name:documents_hr_payroll.model_res_company
+msgid "Companies"
+msgstr "شرکت‌ها"
+
+#. module: documents_hr_payroll
+#: model:ir.model,name:documents_hr_payroll.model_res_config_settings
+msgid "Config Settings"
+msgstr "تنظیمات پیکربندی"
+
+#. module: documents_hr_payroll
+#: model:ir.model.fields,field_description:documents_hr_payroll.field_hr_payroll_employee_declaration__document_id
+msgid "Document"
+msgstr "سند"
+
+#. module: documents_hr_payroll
+#. odoo-python
+#: code:addons/documents_hr_payroll/models/hr_payroll_employee_declaration.py:0
+#, python-format
+msgid "Document posting is not properly set in configuration"
+msgstr "تنظیمات انتشار سند به درستی پیکربندی نشده است"
+
+#. module: documents_hr_payroll
+#. odoo-python
+#: code:addons/documents_hr_payroll/models/hr_payroll_declaration_mixin.py:0
+#, python-format
+msgid "Documents"
+msgstr "اسناد"
+
+#. module: documents_hr_payroll
+#: model:ir.model.fields,field_description:documents_hr_payroll.field_hr_payroll_declaration_mixin__documents_count
+msgid "Documents Count"
+msgstr "تعداد اسناد"
+
+#. module: documents_hr_payroll
+#: model:ir.model.fields,field_description:documents_hr_payroll.field_hr_payroll_declaration_mixin__documents_enabled
+msgid "Documents Enabled"
+msgstr "فعال‌سازی اسناد"
+
+#. module: documents_hr_payroll
+#: model:ir.model.fields,field_description:documents_hr_payroll.field_res_company__documents_hr_payslips_tags
+msgid "Documents Hr Payslips Tags"
+msgstr "برچسب‌های فیش‌های حقوقی (منابع انسانی)"
+
+#. module: documents_hr_payroll
+#: model:ir.model.fields,field_description:documents_hr_payroll.field_res_company__documents_payroll_folder_id
+#: model:ir.model.fields,field_description:documents_hr_payroll.field_res_config_settings__documents_payroll_folder_id
+msgid "Documents Payroll Folder"
+msgstr "پوشه حقوق و دستمزد"
+
+#. module: documents_hr_payroll
+#: model:ir.model.fields,field_description:documents_hr_payroll.field_hr_employee__documents_share_id
+msgid "Documents Share"
+msgstr "اشتراک‌گذاری اسناد"
+
+#. module: documents_hr_payroll
+#: model:ir.model,name:documents_hr_payroll.model_hr_employee
+msgid "Employee"
+msgstr "کارمند"
+
+#. module: documents_hr_payroll
+#: model:ir.model,name:documents_hr_payroll.model_hr_contract
+msgid "Employee Contract"
+msgstr "قرارداد کارمند"
+
+#. module: documents_hr_payroll
+#. odoo-python
+#: code:addons/documents_hr_payroll/models/hr_payroll_employee_declaration.py:0
+#, python-format
+msgid "PDFs are gonna be posted in Documents shortly"
+msgstr "فایل‌های پی‌دی‌اف به‌زودی در اسناد منتشر خواهند شد"
+
+#. module: documents_hr_payroll
+#: model:ir.model,name:documents_hr_payroll.model_hr_payslip
+msgid "Pay Slip"
+msgstr "فیش حقوقی"
+
+#. module: documents_hr_payroll
+#. odoo-python
+#: code:addons/documents_hr_payroll/models/res_company.py:0
+#, python-format
+msgid "Payroll"
+msgstr "حقوق و دستمزد"
+
+#. module: documents_hr_payroll
+#: model:ir.model,name:documents_hr_payroll.model_hr_payroll_declaration_mixin
+msgid "Payroll Declaration Mixin"
+msgstr "ترکیب‌کننده اظهارنامه حقوق و دستمزد"
+
+#. module: documents_hr_payroll
+#: model:ir.model,name:documents_hr_payroll.model_hr_payroll_employee_declaration
+msgid "Payroll Employee Declaration"
+msgstr "اظهارنامه حقوق و دستمزد کارمند"
+
+#. module: documents_hr_payroll
+#: model_terms:ir.ui.view,arch_db:documents_hr_payroll.res_config_settings_view_form
+msgid "Payroll Workspace"
+msgstr "فضای کاری حقوق و دستمزد"
+
+#. module: documents_hr_payroll
+#: model:mail.template,name:documents_hr_payroll.mail_template_new_declaration
+msgid "Payroll: New Declaration"
+msgstr "حقوق و دستمزد: اظهارنامه جدید"
+
+#. module: documents_hr_payroll
+#: model:ir.model.fields,field_description:documents_hr_payroll.field_res_config_settings__documents_hr_payslips_tags
+msgid "Payslip"
+msgstr "فیش حقوقی"
+
+#. module: documents_hr_payroll
+#: model:documents.tag,name:documents_hr_payroll.documents_hr_documents_payslips
+msgid "Payslips"
+msgstr "فیش‌های حقوقی"
+
+#. module: documents_hr_payroll
+#: model:ir.model.fields,field_description:documents_hr_payroll.field_hr_payroll_employee_declaration__pdf_to_post
+msgid "Pdf To Post"
+msgstr "پی‌دی‌اف جهت انتشار"
+
+#. module: documents_hr_payroll
+#: model_terms:ir.ui.view,arch_db:documents_hr_payroll.hr_payroll_employee_declaration_view_tree
+msgid "Post PDFs"
+msgstr "انتشار پی‌دی‌اف‌ها"
+
+#. module: documents_hr_payroll
+#: model:ir.model.fields.selection,name:documents_hr_payroll.selection__hr_payroll_employee_declaration__state__pdf_posted
+msgid "Posted PDF"
+msgstr "پی‌دی‌اف منتشرشده"
+
+#. module: documents_hr_payroll
+#: model:ir.model.fields.selection,name:documents_hr_payroll.selection__hr_payroll_employee_declaration__state__pdf_to_post
+msgid "Queued PDF posting"
+msgstr "در صف انتشار پی‌دی‌اف"
+
+#. module: documents_hr_payroll
+#: model:ir.model.fields,field_description:documents_hr_payroll.field_hr_payroll_employee_declaration__state
+msgid "State"
+msgstr "وضعیت"
+
+#. module: documents_hr_payroll
+#: model:mail.template,subject:documents_hr_payroll.mail_template_new_declaration
+msgid "{{ object.name }}, a new declaration file is available for you"
+msgstr "{{ object.name }}، یک فایل اظهارنامه جدید برای شما در دسترس است"

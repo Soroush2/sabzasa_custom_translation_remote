@@ -1,0 +1,175 @@
+#. module: account_bank_statement_import
+#. odoo-python
+#: code:addons/account_bank_statement_import/models/account_journal.py:0
+#, python-format
+msgid "%d transactions had already been imported and were ignored."
+msgstr "%d تراکنش قبلاً وارد شده و نادیده گرفته شدند."
+
+#. module: account_bank_statement_import
+#. odoo-python
+#: code:addons/account_bank_statement_import/models/account_journal.py:0
+#, python-format
+msgid "1 transaction had already been imported and was ignored."
+msgstr "۱ تراکنش قبلاً وارد شده و نادیده گرفته شد."
+
+#. module: account_bank_statement_import
+#: model:ir.model.constraint,message:account_bank_statement_import.constraint_account_bank_statement_line_unique_import_id
+msgid "A bank account transactions can be imported only once!"
+msgstr "تراکنش‌های یک حساب بانکی تنها یک‌بار قابل وارد کردن هستند!"
+
+#. module: account_bank_statement_import
+#: model:ir.model,name:account_bank_statement_import.model_account_bank_statement_line
+msgid "Bank Statement Line"
+msgstr "سطر صورت‌حساب بانکی"
+
+#. module: account_bank_statement_import
+#: model:ir.model,name:account_bank_statement_import.model_account_setup_bank_manual_config
+msgid "Bank setup manual config"
+msgstr "پیکربندی دستی بانک"
+
+#. module: account_bank_statement_import
+#. odoo-python
+#: code:addons/account_bank_statement_import/models/account_journal.py:0
+#, python-format
+msgid ""
+"Cannot find in which journal import this statement. Please manually select a"
+" journal."
+msgstr ""
+"دفتر روزنامه‌ای برای وارد کردن این صورت‌حساب پیدا نشد. لطفاً یک دفتر روزنامه را به‌صورت دستی انتخاب کنید."
+
+#. module: account_bank_statement_import
+#. odoo-python
+#: code:addons/account_bank_statement_import/models/account_journal.py:0
+#, python-format
+msgid ""
+"Could not make sense of the given file.\n"
+"Did you install the module to support this type of file?"
+msgstr ""
+"ساختار فایل ارائه شده قابل تشخیص نیست.\n"
+"آیا ماژول مربوط به پشتیبانی از این نوع فایل را نصب کرده‌اید؟"
+
+#. module: account_bank_statement_import
+#. odoo-python
+#: code:addons/account_bank_statement_import/models/account_journal.py:0
+#, python-format
+msgid "Go to Apps"
+msgstr "رفتن به برنامه‌ها"
+
+#. module: account_bank_statement_import
+#. odoo-python
+#: code:addons/account_bank_statement_import/models/account_journal.py:0
+#, python-format
+msgid ""
+"If it contains transactions for more than one account, it must be imported "
+"on each of them."
+msgstr ""
+"اگر فایل شامل تراکنش‌هایی برای بیش از یک حساب باشد، باید به‌صورت جداگانه برای هر کدام وارد شود."
+
+#. module: account_bank_statement_import
+#: model_terms:ir.ui.view,arch_db:account_bank_statement_import.journal_dashboard_view_inherit
+msgid "Import File"
+msgstr "وارد کردن فایل"
+
+#. module: account_bank_statement_import
+#: model:ir.model.fields,field_description:account_bank_statement_import.field_account_bank_statement_line__unique_import_id
+msgid "Import ID"
+msgstr "شناسه ورود"
+
+#. module: account_bank_statement_import
+#. odoo-javascript
+#: code:addons/account_bank_statement_import/static/src/account_bank_statement_import_model.js:0
+#, python-format
+msgid "Import Template for Bank Statements"
+msgstr "قالب وارد کردن صورت‌حساب‌های بانکی"
+
+#. module: account_bank_statement_import
+#: model:ir.model,name:account_bank_statement_import.model_account_journal
+msgid "Journal"
+msgstr "دفتر روزنامه"
+
+#. module: account_bank_statement_import
+#. odoo-python
+#: code:addons/account_bank_statement_import/models/account_journal.py:0
+#, python-format
+msgid "Manual (or import %(import_formats)s)"
+msgstr "دستی (یا وارد کردن %(import_formats)s)"
+
+#. module: account_bank_statement_import
+#. odoo-python
+#: code:addons/account_bank_statement_import/models/account_journal.py:0
+#, python-format
+msgid "No attachment was provided"
+msgstr "هیچ فایلی پیوست نشده است"
+
+#. module: account_bank_statement_import
+#. odoo-python
+#: code:addons/account_bank_statement_import/models/account_journal.py:0
+#, python-format
+msgid "No currency found matching '%s'."
+msgstr "هیچ واحد پولی مطابق با '%s' یافت نشد."
+
+#. module: account_bank_statement_import
+#. odoo-python
+#: code:addons/account_bank_statement_import/models/account_journal.py:0
+#, python-format
+msgid ""
+"The account of this statement (%s) is not the same as the journal (%s)."
+msgstr "حساب این صورت‌حساب (%s) با حساب دفتر روزنامه (%s) مطابقت ندارد."
+
+#. module: account_bank_statement_import
+#. odoo-python
+#: code:addons/account_bank_statement_import/models/account_journal.py:0
+#, python-format
+msgid ""
+"The currency of the bank statement (%s) is not the same as the currency of "
+"the journal (%s)."
+msgstr "واحد پول صورت‌حساب بانکی (%s) با واحد پول دفتر روزنامه (%s) یکسان نیست."
+
+#. module: account_bank_statement_import
+#. odoo-python
+#: code:addons/account_bank_statement_import/models/account_journal.py:0
+#, python-format
+msgid "The following files could not be imported:\n"
+msgstr "فایل‌های زیر قابل وارد کردن نبودند:\n"
+
+#. module: account_bank_statement_import
+#. odoo-python
+#: code:addons/account_bank_statement_import/models/account_journal.py:0
+#, python-format
+msgid "This file doesn't contain any statement for account %s."
+msgstr "این فایل شامل هیچ صورت‌حسابی برای حساب %s نیست."
+
+#. module: account_bank_statement_import
+#. odoo-python
+#: code:addons/account_bank_statement_import/models/account_journal.py:0
+#, python-format
+msgid "This file doesn't contain any transaction for account %s."
+msgstr "این فایل شامل هیچ تراکنشی برای حساب %s نیست."
+
+#. module: account_bank_statement_import
+#. odoo-python
+#: code:addons/account_bank_statement_import/models/account_journal.py:0
+#, python-format
+msgid "View successfully imported statements"
+msgstr "مشاهده صورت‌حساب‌های وارد شده"
+
+#. module: account_bank_statement_import
+#. odoo-python
+#: code:addons/account_bank_statement_import/models/account_journal.py:0
+#, python-format
+msgid "You already have imported that file."
+msgstr "این فایل قبلاً وارد شده است."
+
+#. module: account_bank_statement_import
+#. odoo-python
+#: code:addons/account_bank_statement_import/models/account_journal.py:0
+#, python-format
+msgid "You have to set a Default Account for the journal: %s"
+msgstr "شما باید یک حساب پیش‌فرض برای دفتر روزنامه تنظیم کنید: %s"
+
+#. module: account_bank_statement_import
+#. odoo-python
+#: code:addons/account_bank_statement_import/models/account_journal.py:0
+#, python-format
+msgid "You uploaded an invalid or empty file."
+msgstr "فایل بارگذاری شده نامعتبر یا خالی است."

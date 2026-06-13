@@ -1,0 +1,14 @@
+#. module: documents_spreadsheet_account
+#: model:spreadsheet.template,name:documents_spreadsheet_account.spreadsheet_template_monthly_budget
+msgid "Budget Report (Monthly)"
+msgstr "گزارش بودجه (ماهانه)"
+
+#. module: documents_spreadsheet_account
+#: model:spreadsheet.template,name:documents_spreadsheet_account.spreadsheet_template_quarterly_budget
+msgid "Budget Report (Quarterly)"
+msgstr "گزارش بودجه (سه‌ماهه)"
+
+#. module: documents_spreadsheet_account
+#: model:spreadsheet.template,name:documents_spreadsheet_account.spreadsheet_template_sales_commission
+msgid "Sales Commission"
+msgstr "کمیسیون فروش"

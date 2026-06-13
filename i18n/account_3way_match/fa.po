@@ -1,0 +1,122 @@
+#. module: account_3way_match
+#: model:ir.model.fields,help:account_3way_match.field_account_bank_statement_line__release_to_pay_manual
+#: model:ir.model.fields,help:account_3way_match.field_account_move__release_to_pay_manual
+#: model:ir.model.fields,help:account_3way_match.field_account_payment__release_to_pay_manual
+msgid ""
+"  * Yes: you should pay the bill, you have received the products\n"
+"  * No, you should not pay the bill, you have not received the products\n"
+"  * Exception, there is a difference between received and billed quantities\n"
+"This status is defined automatically, but you can force it by ticking the "
+"'Force Status' checkbox."
+msgstr ""
+"  * بله: باید صورت‌حساب را پرداخت کنید، محصولات را دریافت کرده‌اید\n"
+"  * خیر: نباید صورت‌حساب را پرداخت کنید، محصولات را دریافت نکرده‌اید\n"
+"  * استثنا: بین تعداد دریافت‌شده و تعداد صورت‌حساب شده تفاوت وجود دارد\n"
+"این وضعیت به‌طور خودکار تعیین می‌شود، اما با تیک زدن کادر «وضعیت اجباری» "
+"می‌توانید آن را تغییر دهید."
+
+#. module: account_3way_match
+#: model_terms:ir.ui.view,arch_db:account_3way_match.account_invoice_filter_inherit_account_3way_match
+msgid "Bills in Exception"
+msgstr "صورت‌حساب‌های دارای استثنا"
+
+#. module: account_3way_match
+#: model_terms:ir.ui.view,arch_db:account_3way_match.account_invoice_filter_inherit_account_3way_match
+msgid "Bills to Pay"
+msgstr "صورت‌حساب‌های قابل پرداخت"
+
+#. module: account_3way_match
+#: model_terms:ir.ui.view,arch_db:account_3way_match.account_invoice_filter_inherit_account_3way_match
+msgid "Bills to Validate"
+msgstr "صورت‌حساب‌های نیازمند تأیید"
+
+#. module: account_3way_match
+#: model:ir.model.fields.selection,name:account_3way_match.selection__account_move__release_to_pay__exception
+#: model:ir.model.fields.selection,name:account_3way_match.selection__account_move__release_to_pay_manual__exception
+#: model:ir.model.fields.selection,name:account_3way_match.selection__account_move_line__can_be_paid__exception
+msgid "Exception"
+msgstr "استثنا"
+
+#. module: account_3way_match
+#: model:ir.model.fields,field_description:account_3way_match.field_account_bank_statement_line__force_release_to_pay
+#: model:ir.model.fields,field_description:account_3way_match.field_account_move__force_release_to_pay
+#: model:ir.model.fields,field_description:account_3way_match.field_account_payment__force_release_to_pay
+msgid "Force Status"
+msgstr "وضعیت اجباری"
+
+#. module: account_3way_match
+#: model:ir.model.fields,help:account_3way_match.field_account_bank_statement_line__force_release_to_pay
+#: model:ir.model.fields,help:account_3way_match.field_account_move__force_release_to_pay
+#: model:ir.model.fields,help:account_3way_match.field_account_payment__force_release_to_pay
+msgid ""
+"Indicates whether the 'Should Be Paid' status is defined automatically or "
+"manually."
+msgstr ""
+"نشان می‌دهد که وضعیت «باید پرداخت شود» به‌صورت خودکار تعیین شده است یا دستی."
+
+#. module: account_3way_match
+#: model:ir.model,name:account_3way_match.model_account_journal
+msgid "Journal"
+msgstr "دفتر روزنامه"
+
+#. module: account_3way_match
+#: model:ir.model,name:account_3way_match.model_account_move
+msgid "Journal Entry"
+msgstr "سند حسابداری"
+
+#. module: account_3way_match
+#: model:ir.model,name:account_3way_match.model_account_move_line
+msgid "Journal Item"
+msgstr "ردیف سند حسابداری"
+
+#. module: account_3way_match
+#: model:ir.model.fields.selection,name:account_3way_match.selection__account_move__release_to_pay__no
+#: model:ir.model.fields.selection,name:account_3way_match.selection__account_move__release_to_pay_manual__no
+#: model:ir.model.fields.selection,name:account_3way_match.selection__account_move_line__can_be_paid__no
+msgid "No"
+msgstr "خیر"
+
+#. module: account_3way_match
+#: model:ir.model.fields,field_description:account_3way_match.field_account_bank_statement_line__release_to_pay
+#: model:ir.model.fields,field_description:account_3way_match.field_account_move__release_to_pay
+#: model:ir.model.fields,field_description:account_3way_match.field_account_payment__release_to_pay
+msgid "Release To Pay"
+msgstr "آماده برای پرداخت"
+
+#. module: account_3way_match
+#: model:ir.model.fields,field_description:account_3way_match.field_account_move_line__can_be_paid
+msgid "Release to Pay"
+msgstr "آماده برای پرداخت"
+
+#. module: account_3way_match
+#: model:ir.model.fields,field_description:account_3way_match.field_account_bank_statement_line__release_to_pay_manual
+#: model:ir.model.fields,field_description:account_3way_match.field_account_move__release_to_pay_manual
+#: model:ir.model.fields,field_description:account_3way_match.field_account_payment__release_to_pay_manual
+msgid "Should Be Paid"
+msgstr "باید پرداخت شود"
+
+#. module: account_3way_match
+#: model:ir.model.fields,help:account_3way_match.field_account_bank_statement_line__release_to_pay
+#: model:ir.model.fields,help:account_3way_match.field_account_move__release_to_pay
+#: model:ir.model.fields,help:account_3way_match.field_account_payment__release_to_pay
+msgid ""
+"This field can take the following values :\n"
+"  * Yes: you should pay the bill, you have received the products\n"
+"  * No, you should not pay the bill, you have not received the products\n"
+"  * Exception, there is a difference between received and billed quantities\n"
+"This status is defined automatically, but you can force it by ticking the "
+"'Force Status' checkbox."
+msgstr ""
+"این فیلد می‌تواند مقادیر زیر را بپذیرد:\n"
+"  * بله: باید صورت‌حساب را پرداخت کنید، محصولات را دریافت کرده‌اید\n"
+"  * خیر: نباید صورت‌حساب را پرداخت کنید، محصولات را دریافت نکرده‌اید\n"
+"  * استثنا: بین تعداد دریافت‌شده و تعداد صورت‌حساب شده تفاوت وجود دارد\n"
+"این وضعیت به‌طور خودکار تعیین می‌شود، اما با تیک زدن کادر «وضعیت اجباری» "
+"می‌توانید آن را تغییر دهید."
+
+#. module: account_3way_match
+#: model:ir.model.fields.selection,name:account_3way_match.selection__account_move__release_to_pay__yes
+#: model:ir.model.fields.selection,name:account_3way_match.selection__account_move__release_to_pay_manual__yes
+#: model:ir.model.fields.selection,name:account_3way_match.selection__account_move_line__can_be_paid__yes
+msgid "Yes"
+msgstr "بله"

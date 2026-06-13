@@ -1,0 +1,116 @@
+#. module: sale_purchase_stock_inter_company_rules
+#: model:ir.model,name:sale_purchase_stock_inter_company_rules.model_res_company
+msgid "Companies"
+msgstr "شرکت‌ها"
+
+#. module: sale_purchase_stock_inter_company_rules
+#: model:ir.model,name:sale_purchase_stock_inter_company_rules.model_res_config_settings
+msgid "Config Settings"
+msgstr "تنظیمات پیکربندی"
+
+#. module: sale_purchase_stock_inter_company_rules
+#. odoo-python
+#: code:addons/sale_purchase_stock_inter_company_rules/models/purchase_order.py:0
+#: code:addons/sale_purchase_stock_inter_company_rules/models/sale_order.py:0
+msgid ""
+"Configure correct warehouse for company(%s) from Menu: Settings/Users/"
+"Companies"
+msgstr ""
+"انبار صحیح را برای شرکت (%s) از طریق منوی: تنظیمات/کاربران/شرکت‌ها پیکربندی "
+"کنید."
+
+#. module: sale_purchase_stock_inter_company_rules
+#: model:ir.model.fields,help:sale_purchase_stock_inter_company_rules.field_res_company__intercompany_receipt_type_id
+#: model:ir.model.fields,help:sale_purchase_stock_inter_company_rules.field_res_config_settings__intercompany_receipt_type_id
+msgid ""
+"Default Operation type to set on Receipts that will be created for inter-"
+"company transfers"
+msgstr ""
+"نوع عملیات پیش‌فرض برای تعیین روی رسیدهایی که برای انتقال‌های بین‌شرکتی ایجاد "
+"می‌شوند."
+
+#. module: sale_purchase_stock_inter_company_rules
+#: model:ir.model.fields,help:sale_purchase_stock_inter_company_rules.field_res_company__intercompany_warehouse_id
+#: model:ir.model.fields,help:sale_purchase_stock_inter_company_rules.field_res_config_settings__intercompany_warehouse_id
+msgid ""
+"Default value to set on Purchase(Sales) Orders that will be created based on "
+"Sale(Purchase) Orders made to this company"
+msgstr ""
+"مقدار پیش‌فرض برای تعیین روی سفارش‌های خرید (فروش) که بر اساس سفارش‌های فروش "
+"(خرید) ایجادشده برای این شرکت، ایجاد می‌شوند."
+
+#. module: sale_purchase_stock_inter_company_rules
+#: model:ir.model.fields,field_description:sale_purchase_stock_inter_company_rules.field_purchase_order__display_name
+#: model:ir.model.fields,field_description:sale_purchase_stock_inter_company_rules.field_res_company__display_name
+#: model:ir.model.fields,field_description:sale_purchase_stock_inter_company_rules.field_res_config_settings__display_name
+#: model:ir.model.fields,field_description:sale_purchase_stock_inter_company_rules.field_sale_order__display_name
+#: model:ir.model.fields,field_description:sale_purchase_stock_inter_company_rules.field_sale_order_line__display_name
+#: model:ir.model.fields,field_description:sale_purchase_stock_inter_company_rules.field_stock_picking__display_name
+msgid "Display Name"
+msgstr "نام نمایشی"
+
+#. module: sale_purchase_stock_inter_company_rules
+#: model:ir.model.fields,field_description:sale_purchase_stock_inter_company_rules.field_purchase_order__id
+#: model:ir.model.fields,field_description:sale_purchase_stock_inter_company_rules.field_res_company__id
+#: model:ir.model.fields,field_description:sale_purchase_stock_inter_company_rules.field_res_config_settings__id
+#: model:ir.model.fields,field_description:sale_purchase_stock_inter_company_rules.field_sale_order__id
+#: model:ir.model.fields,field_description:sale_purchase_stock_inter_company_rules.field_sale_order_line__id
+#: model:ir.model.fields,field_description:sale_purchase_stock_inter_company_rules.field_stock_picking__id
+msgid "ID"
+msgstr "شناسه"
+
+#. module: sale_purchase_stock_inter_company_rules
+#: model:ir.model,name:sale_purchase_stock_inter_company_rules.model_purchase_order
+msgid "Purchase Order"
+msgstr "سفارش خرید"
+
+#. module: sale_purchase_stock_inter_company_rules
+#: model:ir.model.fields,field_description:sale_purchase_stock_inter_company_rules.field_res_company__intercompany_receipt_type_id
+#: model:ir.model.fields,field_description:sale_purchase_stock_inter_company_rules.field_res_config_settings__intercompany_receipt_type_id
+msgid "Receipt Operation Type"
+msgstr "نوع عملیات رسید"
+
+#. module: sale_purchase_stock_inter_company_rules
+#: model:ir.model,name:sale_purchase_stock_inter_company_rules.model_sale_order
+msgid "Sales Order"
+msgstr "سفارش فروش"
+
+#. module: sale_purchase_stock_inter_company_rules
+#: model:ir.model,name:sale_purchase_stock_inter_company_rules.model_sale_order_line
+msgid "Sales Order Line"
+msgstr "سطر سفارش فروش"
+
+#. module: sale_purchase_stock_inter_company_rules
+#: model:ir.model.fields,field_description:sale_purchase_stock_inter_company_rules.field_res_company__intercompany_sync_delivery_receipt
+msgid "Synchronize Deliveries to your Receipts"
+msgstr "همگام‌سازی تحویل‌ها با رسیدهای شما"
+
+#. module: sale_purchase_stock_inter_company_rules
+#: model:ir.model.fields,field_description:sale_purchase_stock_inter_company_rules.field_res_config_settings__intercompany_sync_delivery_receipt
+msgid "Synchronize Stock Moves"
+msgstr "همگام‌سازی جابه‌جایی‌های موجودی"
+
+#. module: sale_purchase_stock_inter_company_rules
+#: model:ir.model,name:sale_purchase_stock_inter_company_rules.model_stock_picking
+msgid "Transfer"
+msgstr "انتقال"
+
+#. module: sale_purchase_stock_inter_company_rules
+#: model_terms:ir.ui.view,arch_db:sale_purchase_stock_inter_company_rules.res_config_settings_view_form
+msgid "Use Operation"
+msgstr "استفاده از عملیات"
+
+#. module: sale_purchase_stock_inter_company_rules
+#: model_terms:ir.ui.view,arch_db:sale_purchase_stock_inter_company_rules.res_config_settings_view_form
+msgid "Use Warehouse"
+msgstr "استفاده از انبار"
+
+#. module: sale_purchase_stock_inter_company_rules
+#: model:ir.model.fields,field_description:sale_purchase_stock_inter_company_rules.field_res_company__intercompany_warehouse_id
+msgid "Warehouse"
+msgstr "انبار"
+
+#. module: sale_purchase_stock_inter_company_rules
+#: model:ir.model.fields,field_description:sale_purchase_stock_inter_company_rules.field_res_config_settings__intercompany_warehouse_id
+msgid "Warehouse For Purchase Orders"
+msgstr "انبار برای سفارش‌های خرید"
