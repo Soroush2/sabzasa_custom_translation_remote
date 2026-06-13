@@ -1,0 +1,314 @@
+#. module: mrp_account_enterprise
+#: model_terms:ir.ui.view,arch_db:mrp_account_enterprise.mrp_report_pivot_view
+msgid "Average Component Cost / Unit"
+msgstr "میانگین هزینه قطعه / واحد"
+
+#. module: mrp_account_enterprise
+#: model_terms:ir.ui.view,arch_db:mrp_account_enterprise.mrp_report_pivot_view
+msgid "Average Operation Cost / Unit"
+msgstr "میانگین هزینه عملیات / واحد"
+
+#. module: mrp_account_enterprise
+#: model_terms:ir.ui.view,arch_db:mrp_account_enterprise.mrp_report_pivot_view
+msgid "Average Total Cost / Unit"
+msgstr "میانگین کل هزینه / واحد"
+
+#. module: mrp_account_enterprise
+#: model_terms:ir.ui.view,arch_db:mrp_account_enterprise.mrp_report_form_view
+msgid "Average Workcenter Cost / Unit"
+msgstr "میانگین هزینه مرکز کار / واحد"
+
+#. module: mrp_account_enterprise
+#: model:ir.model.fields,field_description:mrp_account_enterprise.field_mrp_report__byproduct_cost
+msgid "By-Products Total Cost"
+msgstr "کل هزینه محصولات جانبی"
+
+#. module: mrp_account_enterprise
+#: model:ir.model.fields,field_description:mrp_account_enterprise.field_mrp_report__company_id
+msgid "Company"
+msgstr "شرکت"
+
+#. module: mrp_account_enterprise
+#: model:ir.model.fields,field_description:mrp_account_enterprise.field_mrp_report__unit_component_cost
+msgid "Component Cost / Unit"
+msgstr "هزینه قطعات / واحد"
+
+#. module: mrp_account_enterprise
+#: model:ir.model.fields,help:mrp_account_enterprise.field_mrp_report__unit_component_cost
+msgid ""
+"Component cost per unit produced (in product UoM) of manufacturing order"
+msgstr "هزینه قطعات به ازای هر واحد تولیدشده (بر حسب واحد اندازه‌گیری محصول) در دستور تولید"
+
+#. module: mrp_account_enterprise
+#: model:ir.model.fields,field_description:mrp_account_enterprise.field_mrp_report__unit_cost
+msgid "Cost / Unit"
+msgstr "هزینه / واحد"
+
+#. module: mrp_account_enterprise
+#: model:ir.model.fields,help:mrp_account_enterprise.field_mrp_report__unit_cost
+msgid "Cost per unit produced (in product UoM) of manufacturing order"
+msgstr "هزینه به ازای هر واحد تولیدشده (بر حسب واحد اندازه‌گیری محصول) در دستور تولید"
+
+#. module: mrp_account_enterprise
+#: model:account.analytic.account,name:mrp_account_enterprise.account_assembly_cycle
+msgid "Costing Account For Cycle of Assembly."
+msgstr "حساب هزینه‌یابی برای چرخه مونتاژ."
+
+#. module: mrp_account_enterprise
+#: model:account.analytic.account,name:mrp_account_enterprise.account_assembly_hours
+msgid "Costing Account For Hours of Assembly."
+msgstr "حساب هزینه‌یابی برای ساعات مونتاژ."
+
+#. module: mrp_account_enterprise
+#: model:ir.model.fields,field_description:mrp_account_enterprise.field_mrp_report__currency_id
+msgid "Currency"
+msgstr "ارز"
+
+#. module: mrp_account_enterprise
+#: model:ir.model.fields,field_description:mrp_account_enterprise.field_mrp_report__display_name
+msgid "Display Name"
+msgstr "عنوان نمایشی"
+
+#. module: mrp_account_enterprise
+#: model:ir.model.fields,field_description:mrp_account_enterprise.field_mrp_report__unit_duration
+msgid "Duration of Operations / Unit"
+msgstr "مدت زمان عملیات / واحد"
+
+#. module: mrp_account_enterprise
+#: model:ir.model.fields,field_description:mrp_account_enterprise.field_mrp_report__date_finished
+#: model_terms:ir.ui.view,arch_db:mrp_account_enterprise.mrp_report_search_view
+msgid "End Date"
+msgstr "تاریخ پایان"
+
+#. module: mrp_account_enterprise
+#: model:ir.model.fields,field_description:mrp_account_enterprise.field_mrp_report__expected_component_cost_unit
+msgid "Expected Component Cost / Unit"
+msgstr "هزینه قطعه مورد انتظار / واحد"
+
+#. module: mrp_account_enterprise
+#: model:ir.model.fields,field_description:mrp_account_enterprise.field_mrp_report__expected_employee_cost_unit
+msgid "Expected Employee Cost / Unit"
+msgstr "هزینه کارمند مورد انتظار / واحد"
+
+#. module: mrp_account_enterprise
+#: model:ir.model.fields,field_description:mrp_account_enterprise.field_mrp_report__expected_operation_cost_unit
+msgid "Expected Operation Cost / Unit"
+msgstr "هزینه عملیات مورد انتظار / واحد"
+
+#. module: mrp_account_enterprise
+#: model:ir.model.fields,field_description:mrp_account_enterprise.field_mrp_report__expected_total_cost_unit
+msgid "Expected Total Cost / Unit"
+msgstr "کل هزینه مورد انتظار / واحد"
+
+#. module: mrp_account_enterprise
+#: model:ir.model.fields,field_description:mrp_account_enterprise.field_mrp_report__id
+msgid "Id"
+msgstr "شناسه"
+
+#. module: mrp_account_enterprise
+#: model:ir.model.fields,field_description:mrp_account_enterprise.field_mrp_report__production_id
+#: model_terms:ir.ui.view,arch_db:mrp_account_enterprise.mrp_report_search_view
+msgid "Manufacturing Order"
+msgstr "دستور تولید"
+
+#. module: mrp_account_enterprise
+#: model:ir.model,name:mrp_account_enterprise.model_mrp_report
+msgid "Manufacturing Report"
+msgstr "گزارش تولید"
+
+#. module: mrp_account_enterprise
+#: model_terms:ir.actions.act_window,help:mrp_account_enterprise.mrp_report_dashboard_action
+msgid "No data yet!"
+msgstr "هنوز داده‌ای وجود ندارد!"
+
+#. module: mrp_account_enterprise
+#: model:ir.model.fields,help:mrp_account_enterprise.field_mrp_report__unit_operation_cost
+msgid ""
+"Operation cost per unit produced (in product UoM) of manufacturing order"
+msgstr "هزینه عملیات به ازای هر واحد تولیدشده (بر حسب واحد اندازه‌گیری محصول) در دستور تولید"
+
+#. module: mrp_account_enterprise
+#: model:ir.model.fields,help:mrp_account_enterprise.field_mrp_report__unit_duration
+msgid "Operation duration (minutes) per unit produced of manufacturing order"
+msgstr "مدت زمان عملیات (دقیقه) به ازای هر واحد تولیدشده در دستور تولید"
+
+#. module: mrp_account_enterprise
+#: model_terms:ir.ui.view,arch_db:mrp_account_enterprise.mrp_report_pivot_view
+msgid "Order Overview"
+msgstr "نمای کلی سفارش"
+
+#. module: mrp_account_enterprise
+#: model:ir.model.fields,field_description:mrp_account_enterprise.field_mrp_report__product_id
+#: model_terms:ir.ui.view,arch_db:mrp_account_enterprise.mrp_report_search_view
+msgid "Product"
+msgstr "محصول"
+
+#. module: mrp_account_enterprise
+#: model:ir.actions.act_window,name:mrp_account_enterprise.mrp_report_dashboard_action
+#: model:ir.ui.menu,name:mrp_account_enterprise.mrp_dashboard_menuitem
+msgid "Production Analysis"
+msgstr "تحلیل تولید"
+
+#. module: mrp_account_enterprise
+#: model:ir.model.fields,field_description:mrp_account_enterprise.field_mrp_report__qty_demanded
+msgid "Quantity Demanded"
+msgstr "مقدار تقاضا شده"
+
+#. module: mrp_account_enterprise
+#: model:ir.model.fields,field_description:mrp_account_enterprise.field_mrp_report__qty_produced
+#: model_terms:ir.ui.view,arch_db:mrp_account_enterprise.mrp_report_pivot_view
+msgid "Quantity Produced"
+msgstr "مقدار تولیدشده"
+
+#. module: mrp_account_enterprise
+#: model:ir.model.fields,help:mrp_account_enterprise.field_mrp_report__yield_rate
+msgid "Ratio of quantity produced over quantity demanded"
+msgstr "نسبت مقدار تولیدشده به مقدار تقاضا شده"
+
+#. module: mrp_account_enterprise
+#: model:ir.model.fields,field_description:mrp_account_enterprise.field_mrp_report__component_cost
+msgid "Total Component Cost"
+msgstr "کل هزینه قطعات"
+
+#. module: mrp_account_enterprise
+#: model:ir.model.fields,field_description:mrp_account_enterprise.field_mrp_report__total_cost
+msgid "Total Cost"
+msgstr "کل هزینه"
+
+#. module: mrp_account_enterprise
+#: model:ir.model.fields,field_description:mrp_account_enterprise.field_mrp_report__duration
+msgid "Total Duration of Operations"
+msgstr "کل مدت زمان عملیات"
+
+#. module: mrp_account_enterprise
+#: model:ir.model.fields,field_description:mrp_account_enterprise.field_mrp_report__operation_cost
+msgid "Total Operation Cost"
+msgstr "کل هزینه عملیات"
+
+#. module: mrp_account_enterprise
+#: model:ir.model.fields,field_description:mrp_account_enterprise.field_mrp_report__unit_operation_cost
+msgid "Total Operation Cost / Unit"
+msgstr "کل هزینه عملیات / واحد"
+
+#. module: mrp_account_enterprise
+#: model_terms:ir.ui.view,arch_db:mrp_account_enterprise.mrp_report_form_view
+msgid "Total Workcenter Cost"
+msgstr "کل هزینه مرکز کار"
+
+#. module: mrp_account_enterprise
+#: model:ir.model.fields,help:mrp_account_enterprise.field_mrp_report__component_cost
+msgid "Total cost of components for manufacturing order"
+msgstr "کل هزینه قطعات برای دستور تولید"
+
+#. module: mrp_account_enterprise
+#: model:ir.model.fields,help:mrp_account_enterprise.field_mrp_report__total_cost
+msgid ""
+"Total cost of manufacturing order (component + operation costs + "
+"subcontracting cost)"
+msgstr "کل هزینه دستور تولید (هزینه قطعات + عملیات + پیمانکاری)"
+
+#. module: mrp_account_enterprise
+#: model:ir.model.fields,help:mrp_account_enterprise.field_mrp_report__operation_cost
+msgid "Total cost of operations for manufacturing order"
+msgstr "کل هزینه عملیات برای دستور تولید"
+
+#. module: mrp_account_enterprise
+#: model:ir.model.fields,help:mrp_account_enterprise.field_mrp_report__duration
+msgid "Total duration (minutes) of operations for manufacturing order"
+msgstr "کل مدت زمان (دقیقه) عملیات برای دستور تولید"
+
+#. module: mrp_account_enterprise
+#: model:ir.model.fields,help:mrp_account_enterprise.field_mrp_report__qty_demanded
+msgid "Total quantity demanded in product's UoM"
+msgstr "کل مقدار تقاضا شده بر حسب واحد اندازه‌گیری محصول"
+
+#. module: mrp_account_enterprise
+#: model:ir.model.fields,help:mrp_account_enterprise.field_mrp_report__qty_produced
+msgid "Total quantity produced in product's UoM"
+msgstr "کل مقدار تولیدشده بر حسب واحد اندازه‌گیری محصول"
+
+#. module: mrp_account_enterprise
+#: model:ir.model.fields,field_description:mrp_account_enterprise.field_mrp_report__yield_rate
+msgid "Yield Percentage(%)"
+msgstr "درصد بازدهی (%)"
+
+#~ msgid "'Cost Analysis - %s ' % object.name"
+#~ msgstr "'تحلیل هزینه - %s' % object.name"
+
+#~ msgid "'Cost Structure Analysis - %s' % object.name"
+#~ msgstr "'تحلیل ساختار هزینه - %s' % object.name"
+
+#~ msgid ", from"
+#~ msgstr "، از"
+
+#~ msgid "<span>Product</span>"
+#~ msgstr "<span>محصول</span>"
+
+#~ msgid "<span>Quantity</span>"
+#~ msgstr "<span>مقدار</span>"
+
+#~ msgid "<span>Total Cost</span>"
+#~ msgstr "<span>کل هزینه</span>"
+
+#~ msgid "<strong>Total Cost of Operations</strong>"
+#~ msgstr "<strong>کل هزینه عملیات</strong>"
+
+#~ msgid "<strong>Total Cost of Scraps</strong>"
+#~ msgstr "<strong>کل هزینه ضایعات</strong>"
+
+#~ msgid "By product(s)"
+#~ msgstr "محصول(ات) جانبی"
+
+#~ msgid "Cost Analysis"
+#~ msgstr "تحلیل هزینه"
+
+#~ msgid "Cost Analysis Report"
+#~ msgstr "گزارش تحلیل هزینه"
+
+#~ msgid "Cost Breakdown of Products"
+#~ msgstr "تفکیک هزینه محصولات"
+
+#~ msgid "Cost Structure Analysis"
+#~ msgstr "تحلیل ساختار هزینه"
+
+#~ msgid "Cost of Components"
+#~ msgstr "هزینه قطعات"
+
+#~ msgid "Cost of Components per unit (in"
+#~ msgstr "هزینه قطعات به ازای هر واحد (در"
+
+#~ msgid "Cost of Operations"
+#~ msgstr "هزینه عملیات"
+
+#~ msgid "Cost of Operations per unit (in"
+#~ msgstr "هزینه عملیات به ازای هر واحد (در"
+
+#~ msgid "Cost of Scraps"
+#~ msgstr "هزینه ضایعات"
+
+#~ msgid "Group by"
+#~ msgstr "گروه‌بندی بر اساس"
+
+#~ msgid "ID"
+#~ msgstr "شناسه"
+
+#~ msgid "MRP Cost Structure Report"
+#~ msgstr "گزارش ساختار هزینه MRP"
+
+#~ msgid "Product Template Cost Structure Report"
+#~ msgstr "گزارش ساختار هزینه قالب محصول"
+
+#~ msgid "Product Variant"
+#~ msgstr "گونه محصول"
+
+#~ msgid "Some of the Manufacturing Order(s) selected are not done yet"
+#~ msgstr "برخی از دستور(های) تولید انتخاب‌شده هنوز انجام نشده‌اند"
+
+#~ msgid "Total Cost per unit (in"
+#~ msgstr "کل هزینه به ازای هر واحد (در"
+
+#~ msgid "hours"
+#~ msgstr "ساعت"
+
+#~ msgid "manufacturing order(s)."
+#~ msgstr "دستور(های) تولید."

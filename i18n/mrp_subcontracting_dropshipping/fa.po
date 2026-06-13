@@ -1,0 +1,96 @@
+#. module: mrp_subcontracting_dropshipping
+#: model:ir.model,name:mrp_subcontracting_dropshipping.model_res_company
+msgid "Companies"
+msgstr "شرکت‌ها"
+
+#. module: mrp_subcontracting_dropshipping
+#: model:ir.model.fields,field_description:mrp_subcontracting_dropshipping.field_purchase_order__default_location_dest_id_is_subcontracting_loc
+msgid "Default Location Dest Id Is Subcontracting Loc"
+msgstr "مکان مقصد پیش‌فرض، مکان پیمانکاری است"
+
+#. module: mrp_subcontracting_dropshipping
+#: model:ir.model.fields,field_description:mrp_subcontracting_dropshipping.field_purchase_order__display_name
+#: model:ir.model.fields,field_description:mrp_subcontracting_dropshipping.field_res_company__display_name
+#: model:ir.model.fields,field_description:mrp_subcontracting_dropshipping.field_stock_move__display_name
+#: model:ir.model.fields,field_description:mrp_subcontracting_dropshipping.field_stock_picking__display_name
+#: model:ir.model.fields,field_description:mrp_subcontracting_dropshipping.field_stock_replenish_mixin__display_name
+#: model:ir.model.fields,field_description:mrp_subcontracting_dropshipping.field_stock_rule__display_name
+#: model:ir.model.fields,field_description:mrp_subcontracting_dropshipping.field_stock_warehouse__display_name
+#: model:ir.model.fields,field_description:mrp_subcontracting_dropshipping.field_stock_warehouse_orderpoint__display_name
+msgid "Display Name"
+msgstr "عنوان نمایشی"
+
+#. module: mrp_subcontracting_dropshipping
+#: model:ir.model.fields,field_description:mrp_subcontracting_dropshipping.field_res_company__dropship_subcontractor_pick_type_id
+msgid "Dropship Subcontractor Pick Type"
+msgstr "نوع حواله پیمانکار دراپ‌شیپینگ"
+
+#. module: mrp_subcontracting_dropshipping
+#. odoo-python
+#: code:addons/mrp_subcontracting_dropshipping/models/stock_warehouse.py:0
+msgid "Dropship Subcontractor on Order"
+msgstr "دراپ‌شیپینگ پیمانکار بر اساس سفارش"
+
+#. module: mrp_subcontracting_dropshipping
+#: model:ir.model.fields,field_description:mrp_subcontracting_dropshipping.field_purchase_order__id
+#: model:ir.model.fields,field_description:mrp_subcontracting_dropshipping.field_res_company__id
+#: model:ir.model.fields,field_description:mrp_subcontracting_dropshipping.field_stock_move__id
+#: model:ir.model.fields,field_description:mrp_subcontracting_dropshipping.field_stock_picking__id
+#: model:ir.model.fields,field_description:mrp_subcontracting_dropshipping.field_stock_replenish_mixin__id
+#: model:ir.model.fields,field_description:mrp_subcontracting_dropshipping.field_stock_rule__id
+#: model:ir.model.fields,field_description:mrp_subcontracting_dropshipping.field_stock_warehouse__id
+#: model:ir.model.fields,field_description:mrp_subcontracting_dropshipping.field_stock_warehouse_orderpoint__id
+msgid "ID"
+msgstr "شناسه"
+
+#. module: mrp_subcontracting_dropshipping
+#: model:ir.model,name:mrp_subcontracting_dropshipping.model_stock_warehouse_orderpoint
+msgid "Minimum Inventory Rule"
+msgstr "قانون حداقل موجودی"
+
+#. module: mrp_subcontracting_dropshipping
+#. odoo-python
+#: code:addons/mrp_subcontracting_dropshipping/models/purchase.py:0
+msgid "Please note this purchase order is for subcontracting purposes."
+msgstr "لطفاً توجه داشته باشید که این سفارش خرید برای اهداف پیمانکاری است."
+
+#. module: mrp_subcontracting_dropshipping
+#: model:ir.model,name:mrp_subcontracting_dropshipping.model_stock_replenish_mixin
+msgid "Product Replenish Mixin"
+msgstr "میکسین تأمین محصول"
+
+#. module: mrp_subcontracting_dropshipping
+#: model:ir.model,name:mrp_subcontracting_dropshipping.model_purchase_order
+msgid "Purchase Order"
+msgstr "سفارش خرید"
+
+#. module: mrp_subcontracting_dropshipping
+#: model:ir.model,name:mrp_subcontracting_dropshipping.model_stock_move
+msgid "Stock Move"
+msgstr "جابجایی موجودی"
+
+#. module: mrp_subcontracting_dropshipping
+#: model:ir.model,name:mrp_subcontracting_dropshipping.model_stock_rule
+msgid "Stock Rule"
+msgstr "قانون موجودی"
+
+#. module: mrp_subcontracting_dropshipping
+#: model:ir.model.fields,field_description:mrp_subcontracting_dropshipping.field_stock_warehouse__subcontracting_dropshipping_pull_id
+msgid "Subcontracting-Dropshipping MTS Rule"
+msgstr "قانون MTS پیمانکاری-دراپ‌شیپینگ"
+
+#. module: mrp_subcontracting_dropshipping
+#: model:ir.model,name:mrp_subcontracting_dropshipping.model_stock_picking
+msgid "Transfer"
+msgstr "انتقال"
+
+#. module: mrp_subcontracting_dropshipping
+#: model:ir.model,name:mrp_subcontracting_dropshipping.model_stock_warehouse
+msgid "Warehouse"
+msgstr "انبار"
+
+#. module: mrp_subcontracting_dropshipping
+#. odoo-python
+#: code:addons/mrp_subcontracting_dropshipping/models/purchase.py:0
+msgid "Warning"
+msgstr "هشدار"

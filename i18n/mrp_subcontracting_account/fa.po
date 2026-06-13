@@ -1,0 +1,28 @@
+#. module: mrp_subcontracting_account
+#: model:ir.model.fields,field_description:mrp_subcontracting_account.field_mrp_production__display_name
+#: model:ir.model.fields,field_description:mrp_subcontracting_account.field_product_product__display_name
+#: model:ir.model.fields,field_description:mrp_subcontracting_account.field_stock_move__display_name
+msgid "Display Name"
+msgstr "عنوان نمایشی"
+
+#. module: mrp_subcontracting_account
+#: model:ir.model.fields,field_description:mrp_subcontracting_account.field_mrp_production__id
+#: model:ir.model.fields,field_description:mrp_subcontracting_account.field_product_product__id
+#: model:ir.model.fields,field_description:mrp_subcontracting_account.field_stock_move__id
+msgid "ID"
+msgstr "شناسه"
+
+#. module: mrp_subcontracting_account
+#: model:ir.model,name:mrp_subcontracting_account.model_mrp_production
+msgid "Manufacturing Order"
+msgstr "دستور تولید"
+
+#. module: mrp_subcontracting_account
+#: model:ir.model,name:mrp_subcontracting_account.model_product_product
+msgid "Product Variant"
+msgstr "گونه محصول"
+
+#. module: mrp_subcontracting_account
+#: model:ir.model,name:mrp_subcontracting_account.model_stock_move
+msgid "Stock Move"
+msgstr "جابجایی موجودی"
