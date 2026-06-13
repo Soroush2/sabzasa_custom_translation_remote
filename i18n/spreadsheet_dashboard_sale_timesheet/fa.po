@@ -1,0 +1,189 @@
+#. module: spreadsheet_dashboard_sale_timesheet
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_timesheet/data/files/timesheet_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_sale_timesheet/data/files/timesheet_sample_dashboard.json:0
+msgid "Billable Hours"
+msgstr "ساعات قابل‌صورتحساب"
+
+#. module: spreadsheet_dashboard_sale_timesheet
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_timesheet/data/files/timesheet_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_sale_timesheet/data/files/timesheet_sample_dashboard.json:0
+msgid "Billable Rate"
+msgstr "نرخ قابل‌صورتحساب"
+
+#. module: spreadsheet_dashboard_sale_timesheet
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_timesheet/data/files/timesheet_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_sale_timesheet/data/files/timesheet_sample_dashboard.json:0
+msgid "Billable hours"
+msgstr "ساعات قابل‌صورتحساب"
+
+#. module: spreadsheet_dashboard_sale_timesheet
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_timesheet/data/files/timesheet_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_sale_timesheet/data/files/timesheet_sample_dashboard.json:0
+msgid "Billable rate"
+msgstr "نرخ قابل‌صورتحساب"
+
+#. module: spreadsheet_dashboard_sale_timesheet
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_timesheet/data/files/timesheet_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_sale_timesheet/data/files/timesheet_sample_dashboard.json:0
+msgid "Billed fixed price"
+msgstr "مبلغ ثابت صورتحساب شده"
+
+#. module: spreadsheet_dashboard_sale_timesheet
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_timesheet/data/files/timesheet_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_sale_timesheet/data/files/timesheet_sample_dashboard.json:0
+msgid "Billed manually"
+msgstr "صورتحساب شده دستی"
+
+#. module: spreadsheet_dashboard_sale_timesheet
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_timesheet/data/files/timesheet_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_sale_timesheet/data/files/timesheet_sample_dashboard.json:0
+msgid "Billed timesheets"
+msgstr "برگه‌های زمان صورتحساب شده"
+
+#. module: spreadsheet_dashboard_sale_timesheet
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_timesheet/data/files/timesheet_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_sale_timesheet/data/files/timesheet_sample_dashboard.json:0
+msgid "Current"
+msgstr "جاری"
+
+#. module: spreadsheet_dashboard_sale_timesheet
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_timesheet/data/files/timesheet_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_sale_timesheet/data/files/timesheet_sample_dashboard.json:0
+msgid "Department"
+msgstr "دپارتمان"
+
+#. module: spreadsheet_dashboard_sale_timesheet
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_timesheet/data/files/timesheet_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_sale_timesheet/data/files/timesheet_sample_dashboard.json:0
+msgid "Employee"
+msgstr "کارمند"
+
+#. module: spreadsheet_dashboard_sale_timesheet
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_timesheet/data/files/timesheet_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_sale_timesheet/data/files/timesheet_sample_dashboard.json:0
+msgid "Grand total"
+msgstr "جمع کل"
+
+#. module: spreadsheet_dashboard_sale_timesheet
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_timesheet/data/files/timesheet_sample_dashboard.json:0
+msgid "Hours billed"
+msgstr "ساعات صورتحساب شده"
+
+#. module: spreadsheet_dashboard_sale_timesheet
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_timesheet/data/files/timesheet_sample_dashboard.json:0
+msgid "Hours spent"
+msgstr "ساعات صرف شده"
+
+#. module: spreadsheet_dashboard_sale_timesheet
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_timesheet/data/files/timesheet_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_sale_timesheet/data/files/timesheet_sample_dashboard.json:0
+msgid "KPI"
+msgstr "KPI"
+
+#. module: spreadsheet_dashboard_sale_timesheet
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_timesheet/data/files/timesheet_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_sale_timesheet/data/files/timesheet_sample_dashboard.json:0
+msgid "Non-billable Hours"
+msgstr "ساعات غیرقابل‌صورتحساب"
+
+#. module: spreadsheet_dashboard_sale_timesheet
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_timesheet/data/files/timesheet_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_sale_timesheet/data/files/timesheet_sample_dashboard.json:0
+msgid "Non-billable hours"
+msgstr "ساعات غیرقابل‌صورتحساب"
+
+#. module: spreadsheet_dashboard_sale_timesheet
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_timesheet/data/files/timesheet_dashboard.json:0
+msgid "Period"
+msgstr "دوره"
+
+#. module: spreadsheet_dashboard_sale_timesheet
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_timesheet/data/files/timesheet_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_sale_timesheet/data/files/timesheet_sample_dashboard.json:0
+msgid "Previous"
+msgstr "قبلی"
+
+#. module: spreadsheet_dashboard_sale_timesheet
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_timesheet/data/files/timesheet_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_sale_timesheet/data/files/timesheet_sample_dashboard.json:0
+msgid "Project"
+msgstr "پروژه"
+
+#. module: spreadsheet_dashboard_sale_timesheet
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_timesheet/data/files/timesheet_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_sale_timesheet/data/files/timesheet_sample_dashboard.json:0
+msgid "Task"
+msgstr "وظیفه"
+
+#. module: spreadsheet_dashboard_sale_timesheet
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_timesheet/data/files/timesheet_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_sale_timesheet/data/files/timesheet_sample_dashboard.json:0
+msgid "Time Billed by Week"
+msgstr "زمان صورتحساب شده به تفکیک هفته"
+
+#. module: spreadsheet_dashboard_sale_timesheet
+#: model:spreadsheet.dashboard,name:spreadsheet_dashboard_sale_timesheet.spreadsheet_dashboard_timesheet
+msgid "Timesheets"
+msgstr "برگه‌های زمان"
+
+#. module: spreadsheet_dashboard_sale_timesheet
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_timesheet/data/files/timesheet_sample_dashboard.json:0
+msgid "Top Departments"
+msgstr "دپارتمان‌های برتر"
+
+#. module: spreadsheet_dashboard_sale_timesheet
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_timesheet/data/files/timesheet_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_sale_timesheet/data/files/timesheet_sample_dashboard.json:0
+msgid "Top Employees"
+msgstr "کارمندان برتر"
+
+#. module: spreadsheet_dashboard_sale_timesheet
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_timesheet/data/files/timesheet_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_sale_timesheet/data/files/timesheet_sample_dashboard.json:0
+msgid "Top Projects"
+msgstr "پروژه‌های برتر"
+
+#. module: spreadsheet_dashboard_sale_timesheet
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_timesheet/data/files/timesheet_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_sale_timesheet/data/files/timesheet_sample_dashboard.json:0
+msgid "Top Tasks"
+msgstr "وظایف برتر"
+
+#. module: spreadsheet_dashboard_sale_timesheet
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_timesheet/data/files/timesheet_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_sale_timesheet/data/files/timesheet_sample_dashboard.json:0
+msgid "last period"
+msgstr "دوره قبل"
+
+#. module: spreadsheet_dashboard_sale_timesheet
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_sale_timesheet/data/files/timesheet_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_sale_timesheet/data/files/timesheet_sample_dashboard.json:0
+msgid "since last period"
+msgstr "نسبت به دوره قبل"

@@ -1,0 +1,14 @@
+#. module: sale_subscription_external_tax
+#: model:ir.model.fields,field_description:sale_subscription_external_tax.field_sale_order__display_name
+msgid "Display Name"
+msgstr "نام نمایشی"
+
+#. module: sale_subscription_external_tax
+#: model:ir.model.fields,field_description:sale_subscription_external_tax.field_sale_order__id
+msgid "ID"
+msgstr "شناسه"
+
+#. module: sale_subscription_external_tax
+#: model:ir.model,name:sale_subscription_external_tax.model_sale_order
+msgid "Sales Order"
+msgstr "سفارش فروش"

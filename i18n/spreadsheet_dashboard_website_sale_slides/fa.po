@@ -1,0 +1,159 @@
+#. module: spreadsheet_dashboard_website_sale_slides
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_website_sale_slides/data/files/elearning_sample_dashboard.json:0
+msgid "AWS Cloud Essentials"
+msgstr "مبانی AWS Cloud"
+
+#. module: spreadsheet_dashboard_website_sale_slides
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_website_sale_slides/data/files/elearning_sample_dashboard.json:0
+msgid "Article"
+msgstr "مقاله"
+
+#. module: spreadsheet_dashboard_website_sale_slides
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_website_sale_slides/data/files/elearning_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_website_sale_slides/data/files/elearning_sample_dashboard.json:0
+msgid "Attendees"
+msgstr "شرکت‌کنندگان"
+
+#. module: spreadsheet_dashboard_website_sale_slides
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_website_sale_slides/data/files/elearning_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_website_sale_slides/data/files/elearning_sample_dashboard.json:0
+msgid "Attendees by Course"
+msgstr "شرکت‌کنندگان به تفکیک دوره"
+
+#. module: spreadsheet_dashboard_website_sale_slides
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_website_sale_slides/data/files/elearning_sample_dashboard.json:0
+msgid "Attendees by course"
+msgstr "شرکت‌کنندگان به تفکیک دوره"
+
+#. module: spreadsheet_dashboard_website_sale_slides
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_website_sale_slides/data/files/elearning_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_website_sale_slides/data/files/elearning_sample_dashboard.json:0
+msgid "Content"
+msgstr "محتوا"
+
+#. module: spreadsheet_dashboard_website_sale_slides
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_website_sale_slides/data/files/elearning_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_website_sale_slides/data/files/elearning_sample_dashboard.json:0
+msgid "Courses"
+msgstr "دوره‌ها"
+
+#. module: spreadsheet_dashboard_website_sale_slides
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_website_sale_slides/data/files/elearning_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_website_sale_slides/data/files/elearning_sample_dashboard.json:0
+msgid "Current"
+msgstr "جاری"
+
+#. module: spreadsheet_dashboard_website_sale_slides
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_website_sale_slides/data/files/elearning_sample_dashboard.json:0
+msgid "Data Science 101"
+msgstr "مبانی علم داده"
+
+#. module: spreadsheet_dashboard_website_sale_slides
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_website_sale_slides/data/files/elearning_sample_dashboard.json:0
+msgid "Document"
+msgstr "سند"
+
+#. module: spreadsheet_dashboard_website_sale_slides
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_website_sale_slides/data/files/elearning_sample_dashboard.json:0
+msgid "Image"
+msgstr "تصویر"
+
+#. module: spreadsheet_dashboard_website_sale_slides
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_website_sale_slides/data/files/elearning_sample_dashboard.json:0
+msgid "Introduction to AI"
+msgstr "مقدمه‌ای بر هوش مصنوعی"
+
+#. module: spreadsheet_dashboard_website_sale_slides
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_website_sale_slides/data/files/elearning_sample_dashboard.json:0
+msgid "Machine Learning Basics"
+msgstr "مبانی یادگیری ماشین"
+
+#. module: spreadsheet_dashboard_website_sale_slides
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_website_sale_slides/data/files/elearning_dashboard.json:0
+msgid "Period"
+msgstr "دوره"
+
+#. module: spreadsheet_dashboard_website_sale_slides
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_website_sale_slides/data/files/elearning_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_website_sale_slides/data/files/elearning_sample_dashboard.json:0
+msgid "Previous"
+msgstr "قبلی"
+
+#. module: spreadsheet_dashboard_website_sale_slides
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_website_sale_slides/data/files/elearning_sample_dashboard.json:0
+msgid "Python for Beginners"
+msgstr "پایتون برای مبتدیان"
+
+#. module: spreadsheet_dashboard_website_sale_slides
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_website_sale_slides/data/files/elearning_sample_dashboard.json:0
+msgid "Quiz"
+msgstr "آزمون"
+
+#. module: spreadsheet_dashboard_website_sale_slides
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_website_sale_slides/data/files/elearning_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_website_sale_slides/data/files/elearning_sample_dashboard.json:0
+msgid "Rating"
+msgstr "امتیاز"
+
+#. module: spreadsheet_dashboard_website_sale_slides
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_website_sale_slides/data/files/elearning_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_website_sale_slides/data/files/elearning_sample_dashboard.json:0
+msgid "Revenue"
+msgstr "درآمد"
+
+#. module: spreadsheet_dashboard_website_sale_slides
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_website_sale_slides/data/files/elearning_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_website_sale_slides/data/files/elearning_sample_dashboard.json:0
+msgid "Revenues"
+msgstr "درآمدها"
+
+#. module: spreadsheet_dashboard_website_sale_slides
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_website_sale_slides/data/files/elearning_sample_dashboard.json:0
+msgid "Video"
+msgstr "ویدئو"
+
+#. module: spreadsheet_dashboard_website_sale_slides
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_website_sale_slides/data/files/elearning_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_website_sale_slides/data/files/elearning_sample_dashboard.json:0
+msgid "Views by Course"
+msgstr "بازدیدها به تفکیک دوره"
+
+#. module: spreadsheet_dashboard_website_sale_slides
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_website_sale_slides/data/files/elearning_sample_dashboard.json:0
+msgid "Views by course"
+msgstr "بازدیدها به تفکیک دوره"
+
+#. module: spreadsheet_dashboard_website_sale_slides
+#: model:spreadsheet.dashboard,name:spreadsheet_dashboard_website_sale_slides.spreadsheet_dashboard_elearning
+msgid "eLearning"
+msgstr "آموزش الکترونیک"
+
+#. module: spreadsheet_dashboard_website_sale_slides
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_website_sale_slides/data/files/elearning_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_website_sale_slides/data/files/elearning_sample_dashboard.json:0
+msgid "since last period"
+msgstr "نسبت به دوره قبل"

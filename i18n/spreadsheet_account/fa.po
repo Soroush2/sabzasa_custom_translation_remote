@@ -1,0 +1,317 @@
+#. module: spreadsheet_account
+#. odoo-javascript
+#: code:addons/spreadsheet_account/static/src/plugins/accounting_plugin.js:0
+msgid "%s is not a valid year."
+msgstr "%s یک سال معتبر نیست."
+
+#. module: spreadsheet_account
+#. odoo-javascript
+#: code:addons/spreadsheet_account/static/src/accounting_functions.js:0
+msgid ""
+"'%s' is not a valid period. Supported formats are \"21/12/2022\", "
+"\"Q1/2022\", \"12/2022\", and \"2022\"."
+msgstr ""
+"'%s' یک دوره معتبر نیست. قالب‌های پشتیبانی‌شده عبارتند از \"21/12/2022\"، "
+"\"Q1/2022\"، \"12/2022\" و \"2022\"."
+
+#. module: spreadsheet_account
+#: model:ir.model,name:spreadsheet_account.model_account_account
+msgid "Account"
+msgstr "حساب"
+
+#. module: spreadsheet_account
+#. odoo-javascript
+#: code:addons/spreadsheet_account/static/src/account_group_auto_complete.js:0
+msgid "Bank and Cash"
+msgstr "بانک و صندوق"
+
+#. module: spreadsheet_account
+#. odoo-python
+#: code:addons/spreadsheet_account/models/account.py:0
+msgid "Cell Audit"
+msgstr "ممیزی سلول"
+
+#. module: spreadsheet_account
+#: model:ir.model,name:spreadsheet_account.model_res_company
+msgid "Companies"
+msgstr "شرکت‌ها"
+
+#. module: spreadsheet_account
+#. odoo-javascript
+#: code:addons/spreadsheet_account/static/src/account_group_auto_complete.js:0
+msgid "Cost of Revenue"
+msgstr "بهای تمام‌شده درآمد"
+
+#. module: spreadsheet_account
+#. odoo-javascript
+#: code:addons/spreadsheet_account/static/src/account_group_auto_complete.js:0
+msgid "Credit Card"
+msgstr "کارت اعتباری"
+
+#. module: spreadsheet_account
+#. odoo-javascript
+#: code:addons/spreadsheet_account/static/src/account_group_auto_complete.js:0
+msgid "Current Assets"
+msgstr "دارایی‌های جاری"
+
+#. module: spreadsheet_account
+#. odoo-javascript
+#: code:addons/spreadsheet_account/static/src/account_group_auto_complete.js:0
+msgid "Current Liabilities"
+msgstr "بدهی‌های جاری"
+
+#. module: spreadsheet_account
+#. odoo-javascript
+#: code:addons/spreadsheet_account/static/src/account_group_auto_complete.js:0
+msgid "Current Year Earnings"
+msgstr "سود (زیان) سال جاری"
+
+#. module: spreadsheet_account
+#. odoo-javascript
+#: code:addons/spreadsheet_account/static/src/account_group_auto_complete.js:0
+msgid "Depreciation"
+msgstr "استهلاک"
+
+#. module: spreadsheet_account
+#: model:ir.model.fields,field_description:spreadsheet_account.field_account_account__display_name
+#: model:ir.model.fields,field_description:spreadsheet_account.field_res_company__display_name
+msgid "Display Name"
+msgstr "نام نمایشی"
+
+#. module: spreadsheet_account
+#. odoo-javascript
+#: code:addons/spreadsheet_account/static/src/account_group_auto_complete.js:0
+msgid "Equity"
+msgstr "حقوق صاحبان سهام"
+
+#. module: spreadsheet_account
+#. odoo-javascript
+#: code:addons/spreadsheet_account/static/src/account_group_auto_complete.js:0
+msgid "Expenses"
+msgstr "هزینه‌ها"
+
+#. module: spreadsheet_account
+#. odoo-javascript
+#: code:addons/spreadsheet_account/static/src/account_group_auto_complete.js:0
+msgid "Fixed Assets"
+msgstr "دارایی‌های ثابت"
+
+#. module: spreadsheet_account
+#. odoo-javascript
+#: code:addons/spreadsheet_account/static/src/accounting_functions.js:0
+msgid "Get the total balance for the specified account(s) and period."
+msgstr "دریافت مانده کل برای حساب(های) مشخص‌شده و دوره."
+
+#. module: spreadsheet_account
+#. odoo-javascript
+#: code:addons/spreadsheet_account/static/src/accounting_functions.js:0
+msgid "Get the total credit for the specified account(s) and period."
+msgstr "دریافت جمع بستانکار برای حساب(های) مشخص‌شده و دوره."
+
+#. module: spreadsheet_account
+#. odoo-javascript
+#: code:addons/spreadsheet_account/static/src/accounting_functions.js:0
+msgid "Get the total debit for the specified account(s) and period."
+msgstr "دریافت جمع بدهکار برای حساب(های) مشخص‌شده و دوره."
+
+#. module: spreadsheet_account
+#: model:ir.model.fields,field_description:spreadsheet_account.field_account_account__id
+#: model:ir.model.fields,field_description:spreadsheet_account.field_res_company__id
+msgid "ID"
+msgstr "شناسه"
+
+#. module: spreadsheet_account
+#. odoo-javascript
+#: code:addons/spreadsheet_account/static/src/account_group_auto_complete.js:0
+msgid "Income"
+msgstr "درآمد"
+
+#. module: spreadsheet_account
+#. odoo-javascript
+#: code:addons/spreadsheet_account/static/src/account_group_auto_complete.js:0
+msgid "Non-current Assets"
+msgstr "دارایی‌های غیرجاری"
+
+#. module: spreadsheet_account
+#. odoo-javascript
+#: code:addons/spreadsheet_account/static/src/account_group_auto_complete.js:0
+msgid "Non-current Liabilities"
+msgstr "بدهی‌های غیرجاری"
+
+#. module: spreadsheet_account
+#. odoo-javascript
+#: code:addons/spreadsheet_account/static/src/account_group_auto_complete.js:0
+msgid "Off-Balance Sheet"
+msgstr "اقلام خارج از ترازنامه"
+
+#. module: spreadsheet_account
+#. odoo-javascript
+#: code:addons/spreadsheet_account/static/src/accounting_functions.js:0
+msgid "Offset applied to the years."
+msgstr "افست اعمال‌شده روی سال‌ها."
+
+#. module: spreadsheet_account
+#. odoo-javascript
+#: code:addons/spreadsheet_account/static/src/account_group_auto_complete.js:0
+msgid "Other Income"
+msgstr "سایر درآمدها"
+
+#. module: spreadsheet_account
+#. odoo-javascript
+#: code:addons/spreadsheet_account/static/src/account_group_auto_complete.js:0
+msgid "Payable"
+msgstr "پرداختنی"
+
+#. module: spreadsheet_account
+#. odoo-javascript
+#: code:addons/spreadsheet_account/static/src/account_group_auto_complete.js:0
+msgid "Prepayments"
+msgstr "پیش‌پرداخت‌ها"
+
+#. module: spreadsheet_account
+#. odoo-javascript
+#: code:addons/spreadsheet_account/static/src/account_group_auto_complete.js:0
+msgid "Receivable"
+msgstr "دریافتنی"
+
+#. module: spreadsheet_account
+#. odoo-javascript
+#: code:addons/spreadsheet_account/static/src/accounting_functions.js:0
+msgid "Return the balance of accounts for the specified tag(s) and period"
+msgstr "برگرداندن مانده حساب‌ها برای برچسب(های) مشخص‌شده و دوره"
+
+#. module: spreadsheet_account
+#. odoo-javascript
+#: code:addons/spreadsheet_account/static/src/accounting_functions.js:0
+msgid "Return the partner balance for the specified account(s) and period"
+msgstr "برگرداندن مانده طرف حساب برای حساب(های) مشخص‌شده و دوره"
+
+#. module: spreadsheet_account
+#. odoo-javascript
+#: code:addons/spreadsheet_account/static/src/accounting_functions.js:0
+msgid "Return the residual amount for the specified account(s) and period"
+msgstr "برگرداندن مقدار باقی‌مانده برای حساب(های) مشخص‌شده و دوره"
+
+#. module: spreadsheet_account
+#. odoo-javascript
+#: code:addons/spreadsheet_account/static/src/accounting_functions.js:0
+msgid "Returns the account codes of a given group."
+msgstr "کد حساب‌های یک گروه مشخص را برمی‌گرداند."
+
+#. module: spreadsheet_account
+#. odoo-javascript
+#: code:addons/spreadsheet_account/static/src/accounting_functions.js:0
+msgid ""
+"Returns the ending date of the fiscal year encompassing the provided date."
+msgstr "تاریخ پایان سال مالی شامل تاریخ ارائه‌شده را برمی‌گرداند."
+
+#. module: spreadsheet_account
+#. odoo-javascript
+#: code:addons/spreadsheet_account/static/src/accounting_functions.js:0
+msgid ""
+"Returns the starting date of the fiscal year encompassing the provided date."
+msgstr "تاریخ شروع سال مالی شامل تاریخ ارائه‌شده را برمی‌گرداند."
+
+#. module: spreadsheet_account
+#. odoo-javascript
+#: code:addons/spreadsheet_account/static/src/index.js:0
+msgid "See records"
+msgstr "مشاهده رکوردها"
+
+#. module: spreadsheet_account
+#. odoo-javascript
+#: code:addons/spreadsheet_account/static/src/accounting_functions.js:0
+msgid "Set to TRUE to include unposted entries."
+msgstr "برای لحاظ کردن ثبت‌های ثبت‌نشده، TRUE تنظیم شود."
+
+#. module: spreadsheet_account
+#. odoo-javascript
+#: code:addons/spreadsheet_account/static/src/plugins/accounting_plugin.js:0
+msgid "The balance for given account tag could not be computed."
+msgstr "مانده برای برچسب حساب داده‌شده قابل محاسبه نیست."
+
+#. module: spreadsheet_account
+#. odoo-javascript
+#: code:addons/spreadsheet_account/static/src/plugins/accounting_plugin.js:0
+msgid "The balance for given partners could not be computed."
+msgstr "مانده برای طرف‌های حساب داده‌شده قابل محاسبه نیست."
+
+#. module: spreadsheet_account
+#. odoo-javascript
+#: code:addons/spreadsheet_account/static/src/plugins/accounting_plugin.js:0
+msgid "The company fiscal year could not be found."
+msgstr "سال مالی شرکت یافت نشد."
+
+#. module: spreadsheet_account
+#. odoo-javascript
+#: code:addons/spreadsheet_account/static/src/accounting_functions.js:0
+msgid "The company to target (Advanced)."
+msgstr "شرکت مورد نظر (پیشرفته)."
+
+#. module: spreadsheet_account
+#. odoo-javascript
+#: code:addons/spreadsheet_account/static/src/accounting_functions.js:0
+msgid "The company."
+msgstr "شرکت."
+
+#. module: spreadsheet_account
+#. odoo-javascript
+#: code:addons/spreadsheet_account/static/src/accounting_functions.js:0
+msgid ""
+"The date range. Supported formats are \"21/12/2022\", \"Q1/2022\", "
+"\"12/2022\", and \"2022\"."
+msgstr ""
+"بازه تاریخ. قالب‌های پشتیبانی‌شده عبارتند از \"21/12/2022\"، \"Q1/2022\"، "
+"\"12/2022\" و \"2022\"."
+
+#. module: spreadsheet_account
+#. odoo-javascript
+#: code:addons/spreadsheet_account/static/src/accounting_functions.js:0
+msgid "The day from which to extract the fiscal year end."
+msgstr "روزی که پایان سال مالی از آن استخراج می‌شود."
+
+#. module: spreadsheet_account
+#. odoo-javascript
+#: code:addons/spreadsheet_account/static/src/accounting_functions.js:0
+msgid "The day from which to extract the fiscal year start."
+msgstr "روزی که شروع سال مالی از آن استخراج می‌شود."
+
+#. module: spreadsheet_account
+#. odoo-javascript
+#: code:addons/spreadsheet_account/static/src/accounting_functions.js:0
+msgid "The partner ids (separated by a comma)."
+msgstr "شناسه‌های طرف حساب (جدا شده با ویرگول)."
+
+#. module: spreadsheet_account
+#. odoo-javascript
+#: code:addons/spreadsheet_account/static/src/accounting_functions.js:0
+msgid "The prefix of the accounts."
+msgstr "پیشوند حساب‌ها."
+
+#. module: spreadsheet_account
+#. odoo-javascript
+#: code:addons/spreadsheet_account/static/src/accounting_functions.js:0
+msgid ""
+"The prefix of the accounts. If none provided, all receivable and payable "
+"accounts will be used."
+msgstr ""
+"پیشوند حساب‌ها. اگر ارائه نشود، تمام حساب‌های دریافتنی و پرداختنی استفاده "
+"خواهند شد."
+
+#. module: spreadsheet_account
+#. odoo-javascript
+#: code:addons/spreadsheet_account/static/src/plugins/accounting_plugin.js:0
+msgid "The residual amount for given accounts could not be computed."
+msgstr "مقدار باقی‌مانده برای حساب‌های داده‌شده قابل محاسبه نیست."
+
+#. module: spreadsheet_account
+#. odoo-javascript
+#: code:addons/spreadsheet_account/static/src/accounting_functions.js:0
+msgid "The tag ids (separated by a comma)."
+msgstr "شناسه‌های برچسب (جدا شده با ویرگول)."
+
+#. module: spreadsheet_account
+#. odoo-javascript
+#: code:addons/spreadsheet_account/static/src/accounting_functions.js:0
+msgid "The technical account type (possible values are: %s)."
+msgstr "نوع فنی حساب (مقادیر ممکن عبارتند از: %s)."

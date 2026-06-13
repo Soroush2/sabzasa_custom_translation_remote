@@ -1,0 +1,722 @@
+#. module: mail_plugin
+#. odoo-javascript
+#: code:addons/mail_plugin/static/src/to_translate/translations_gmail.xml:0
+msgid "%s employees"
+msgstr "%s کارمند"
+
+#. module: mail_plugin
+#. odoo-python
+#: code:addons/mail_plugin/controllers/authenticate.py:0
+msgid ""
+"Access Error: Only Internal Users can link their inboxes to this database."
+msgstr ""
+"خطای دسترسی: فقط کاربران داخلی می‌توانند صندوق‌های ورودی خود را به این پایگاه داده متصل کنند."
+
+#. module: mail_plugin
+#. odoo-javascript
+#: code:addons/mail_plugin/static/src/to_translate/translations_outlook.xml:0
+msgid "Add Contact To Database"
+msgstr "افزودن مخاطب به پایگاه داده"
+
+#. module: mail_plugin
+#. odoo-javascript
+#: code:addons/mail_plugin/static/src/to_translate/translations_gmail.xml:0
+#: code:addons/mail_plugin/static/src/to_translate/translations_outlook.xml:0
+msgid "Address"
+msgstr "آدرس"
+
+#. module: mail_plugin
+#: model_terms:ir.ui.view,arch_db:mail_plugin.app_auth
+msgid "Allow"
+msgstr "اجازه دادن"
+
+#. module: mail_plugin
+#. odoo-javascript
+#: code:addons/mail_plugin/static/src/to_translate/translations_outlook.xml:0
+msgid "An error has occurred when trying to fetch translations."
+msgstr "هنگام تلاش برای دریافت ترجمه‌ها خطایی رخ داد."
+
+#. module: mail_plugin
+#. odoo-javascript
+#: code:addons/mail_plugin/static/src/to_translate/translations_gmail.xml:0
+msgid "Annual Revenue"
+msgstr "درآمد سالانه"
+
+#. module: mail_plugin
+#. odoo-javascript
+#: code:addons/mail_plugin/static/src/to_translate/translations_gmail.xml:0
+msgid ""
+"Attachments could not be logged in Odoo because their total size exceeded "
+"the allowed maximum."
+msgstr ""
+"پیوست‌ها در اودو ثبت نشدند زیرا مجموع حجم آن‌ها از حد مجاز بیشتر است."
+
+#. module: mail_plugin
+#. odoo-python
+#: code:addons/mail_plugin/controllers/mail_plugin.py:0
+msgid "Bad Email."
+msgstr "ایمیل نامعتبر."
+
+#. module: mail_plugin
+#. odoo-javascript
+#: code:addons/mail_plugin/static/src/to_translate/translations_outlook.xml:0
+msgid "Buy More"
+msgstr "خرید اعتبار بیشتر"
+
+#. module: mail_plugin
+#. odoo-javascript
+#: code:addons/mail_plugin/static/src/to_translate/translations_gmail.xml:0
+msgid "Buy new credits"
+msgstr "خرید اعتبار جدید"
+
+#. module: mail_plugin
+#. odoo-javascript
+#: code:addons/mail_plugin/static/src/to_translate/translations_gmail.xml:0
+msgid "Can not save the contact"
+msgstr "امکان ذخیره مخاطب وجود ندارد"
+
+#. module: mail_plugin
+#. odoo-javascript
+#: code:addons/mail_plugin/static/src/to_translate/translations_gmail.xml:0
+msgid "Clear Translations Cache"
+msgstr "پاکسازی حافظه پنهان ترجمه‌ها"
+
+#. module: mail_plugin
+#. odoo-javascript
+#: code:addons/mail_plugin/static/src/to_translate/translations_gmail.xml:0
+msgid "Close"
+msgstr "بستن"
+
+#. module: mail_plugin
+#. odoo-javascript
+#: code:addons/mail_plugin/static/src/to_translate/translations_gmail.xml:0
+msgid "Company"
+msgstr "شرکت"
+
+#. module: mail_plugin
+#. odoo-javascript
+#: code:addons/mail_plugin/static/src/to_translate/translations_gmail.xml:0
+msgid "Company Created."
+msgstr "شرکت ایجاد شد."
+
+#. module: mail_plugin
+#. odoo-javascript
+#: code:addons/mail_plugin/static/src/to_translate/translations_gmail.xml:0
+#: code:addons/mail_plugin/static/src/to_translate/translations_outlook.xml:0
+msgid "Company Insights"
+msgstr "بینش‌های شرکت"
+
+#. module: mail_plugin
+#. odoo-javascript
+#: code:addons/mail_plugin/static/src/to_translate/translations_gmail.xml:0
+#: code:addons/mail_plugin/static/src/to_translate/translations_outlook.xml:0
+msgid "Company Type"
+msgstr "نوع شرکت"
+
+#. module: mail_plugin
+#. odoo-javascript
+#: code:addons/mail_plugin/static/src/to_translate/translations_outlook.xml:0
+msgid "Company created"
+msgstr "شرکت ایجاد شد"
+
+#. module: mail_plugin
+#. odoo-javascript
+#: code:addons/mail_plugin/static/src/to_translate/translations_outlook.xml:0
+msgid "Company updated"
+msgstr "شرکت به‌روزرسانی شد"
+
+#. module: mail_plugin
+#. odoo-javascript
+#: code:addons/mail_plugin/static/src/to_translate/translations_gmail.xml:0
+#: model:ir.model,name:mail_plugin.model_res_partner
+msgid "Contact"
+msgstr "مخاطب"
+
+#. module: mail_plugin
+#. odoo-javascript
+#: code:addons/mail_plugin/static/src/to_translate/translations_outlook.xml:0
+msgid "Contact Details"
+msgstr "جزئیات مخاطب"
+
+#. module: mail_plugin
+#. odoo-javascript
+#: code:addons/mail_plugin/static/src/to_translate/translations_outlook.xml:0
+msgid "Contact created"
+msgstr "مخاطب ایجاد شد"
+
+#. module: mail_plugin
+#. odoo-javascript
+#: code:addons/mail_plugin/static/src/to_translate/translations_outlook.xml:0
+msgid "Contacts Found (%(count)s)"
+msgstr "مخاطبین یافت‌شده (%(count)s)"
+
+#. module: mail_plugin
+#. odoo-javascript
+#: code:addons/mail_plugin/static/src/to_translate/translations_outlook.xml:0
+msgid "Could not autocomplete the company. Internal error. Try again later..."
+msgstr "تکمیل خودکار شرکت انجام نشد. خطای داخلی. بعداً دوباره تلاش کنید..."
+
+#. module: mail_plugin
+#. odoo-javascript
+#: code:addons/mail_plugin/static/src/to_translate/translations_gmail.xml:0
+msgid "Could not connect to database. Try to log out and in."
+msgstr "اتصال به پایگاه داده برقرار نشد. سعی کنید خارج و دوباره وارد شوید."
+
+#. module: mail_plugin
+#. odoo-javascript
+#: code:addons/mail_plugin/static/src/to_translate/translations_outlook.xml:0
+msgid "Could not connect to your database. Please try again."
+msgstr "اتصال به پایگاه داده شما برقرار نشد. لطفاً دوباره تلاش کنید."
+
+#. module: mail_plugin
+#. odoo-javascript
+#: code:addons/mail_plugin/static/src/to_translate/translations_outlook.xml:0
+msgid "Could not display image %(attachmentName)s, size is over limit."
+msgstr "امکان نمایش تصویر %(attachmentName)s وجود ندارد، حجم آن بیش از حد مجاز است."
+
+#. module: mail_plugin
+#. odoo-javascript
+#: code:addons/mail_plugin/static/src/to_translate/translations_gmail.xml:0
+msgid "Create"
+msgstr "ایجاد"
+
+#. module: mail_plugin
+#. odoo-javascript
+#: code:addons/mail_plugin/static/src/to_translate/translations_outlook.xml:0
+msgid "Create a Company"
+msgstr "ایجاد یک شرکت"
+
+#. module: mail_plugin
+#: model:ir.model,website_form_label:mail_plugin.model_res_partner
+msgid "Create a Customer"
+msgstr "ایجاد مشتری"
+
+#. module: mail_plugin
+#. odoo-javascript
+#: code:addons/mail_plugin/static/src/to_translate/translations_gmail.xml:0
+msgid "Create a company"
+msgstr "ایجاد شرکت"
+
+#. module: mail_plugin
+#: model:ir.model.fields,field_description:mail_plugin.field_res_partner_iap__create_uid
+msgid "Created by"
+msgstr "ایجادشده توسط"
+
+#. module: mail_plugin
+#: model:ir.model.fields,field_description:mail_plugin.field_res_partner_iap__create_date
+msgid "Created on"
+msgstr "ایجادشده در"
+
+#. module: mail_plugin
+#. odoo-javascript
+#: code:addons/mail_plugin/static/src/to_translate/translations_gmail.xml:0
+msgid "Debug"
+msgstr "دی‌باگ"
+
+#. module: mail_plugin
+#. odoo-javascript
+#: code:addons/mail_plugin/static/src/to_translate/translations_gmail.xml:0
+msgid "Debug Zone"
+msgstr "منطقه دی‌باگ"
+
+#. module: mail_plugin
+#. odoo-javascript
+#: code:addons/mail_plugin/static/src/to_translate/translations_gmail.xml:0
+msgid "Debug zone for development purpose."
+msgstr "منطقه دی‌باگ برای مقاصد توسعه."
+
+#. module: mail_plugin
+#: model_terms:ir.ui.view,arch_db:mail_plugin.app_auth
+msgid "Deny"
+msgstr "رد کردن"
+
+#. module: mail_plugin
+#. odoo-javascript
+#: code:addons/mail_plugin/static/src/to_translate/translations_gmail.xml:0
+msgid "Description"
+msgstr "توضیحات"
+
+#. module: mail_plugin
+#: model:ir.model.fields,field_description:mail_plugin.field_ir_http__display_name
+#: model:ir.model.fields,field_description:mail_plugin.field_res_partner__display_name
+#: model:ir.model.fields,field_description:mail_plugin.field_res_partner_iap__display_name
+msgid "Display Name"
+msgstr "نام نمایشی"
+
+#. module: mail_plugin
+#: model:ir.model.fields,help:mail_plugin.field_res_partner_iap__iap_search_domain
+msgid "Domain used to find the company"
+msgstr "دامنه مورداستفاده برای یافتن شرکت"
+
+#. module: mail_plugin
+#. odoo-javascript
+#: code:addons/mail_plugin/static/src/to_translate/translations_gmail.xml:0
+msgid "Email already logged on the contact"
+msgstr "ایمیل قبلاً برای این مخاطب ثبت شده است"
+
+#. module: mail_plugin
+#. odoo-javascript
+#: code:addons/mail_plugin/static/src/to_translate/translations_gmail.xml:0
+#: code:addons/mail_plugin/static/src/to_translate/translations_outlook.xml:0
+msgid "Employees"
+msgstr "کارمندان"
+
+#. module: mail_plugin
+#. odoo-javascript
+#: code:addons/mail_plugin/static/src/to_translate/translations_gmail.xml:0
+#: code:addons/mail_plugin/static/src/to_translate/translations_outlook.xml:0
+msgid "Enrich Company"
+msgstr "غنی‌سازی شرکت"
+
+#. module: mail_plugin
+#. odoo-javascript
+#: code:addons/mail_plugin/static/src/to_translate/translations_gmail.xml:0
+msgid "Error during enrichment"
+msgstr "خطا در حین غنی‌سازی"
+
+#. module: mail_plugin
+#. odoo-javascript
+#: code:addons/mail_plugin/static/src/to_translate/translations_gmail.xml:0
+msgid "Founded Year"
+msgstr "سال تأسیس"
+
+#. module: mail_plugin
+#. odoo-javascript
+#: code:addons/mail_plugin/static/src/to_translate/translations_outlook.xml:0
+msgid "From : %(email)s"
+msgstr "از : %(email)s"
+
+#. module: mail_plugin
+#. odoo-javascript
+#: code:addons/mail_plugin/static/src/to_translate/translations_gmail.xml:0
+msgid "From:"
+msgstr "از:"
+
+#. module: mail_plugin
+#. odoo-javascript
+#: code:addons/mail_plugin/static/src/to_translate/translations_gmail.xml:0
+msgid "Gmail Inbox"
+msgstr "صندوق ورودی جیمیل"
+
+#. module: mail_plugin
+#: model:ir.model,name:mail_plugin.model_ir_http
+msgid "HTTP Routing"
+msgstr "مسیریابی HTTP"
+
+#. module: mail_plugin
+#: model:ir.model.fields,field_description:mail_plugin.field_res_partner__iap_enrich_info
+#: model:ir.model.fields,field_description:mail_plugin.field_res_partner_iap__iap_enrich_info
+#: model:ir.model.fields,field_description:mail_plugin.field_res_users__iap_enrich_info
+msgid "IAP Enrich Info"
+msgstr "اطلاعات غنی‌سازی IAP"
+
+#. module: mail_plugin
+#: model:ir.actions.act_window,name:mail_plugin.res_partner_iap_action
+#: model_terms:ir.ui.view,arch_db:mail_plugin.res_partner_iap_view_form
+#: model_terms:ir.ui.view,arch_db:mail_plugin.res_partner_iap_view_tree
+msgid "IAP Partner"
+msgstr "شریک IAP"
+
+#. module: mail_plugin
+#: model:ir.ui.menu,name:mail_plugin.res_partner_iap_menu
+msgid "IAP Partners"
+msgstr "شرکای IAP"
+
+#. module: mail_plugin
+#: model:ir.model.fields,help:mail_plugin.field_res_partner__iap_enrich_info
+#: model:ir.model.fields,help:mail_plugin.field_res_partner_iap__iap_enrich_info
+#: model:ir.model.fields,help:mail_plugin.field_res_users__iap_enrich_info
+msgid "IAP response stored as a JSON string"
+msgstr "پاسخ IAP به عنوان یک رشته JSON ذخیره شد"
+
+#. module: mail_plugin
+#: model:ir.model.fields,field_description:mail_plugin.field_ir_http__id
+#: model:ir.model.fields,field_description:mail_plugin.field_res_partner__id
+#: model:ir.model.fields,field_description:mail_plugin.field_res_partner_iap__id
+msgid "ID"
+msgstr "شناسه"
+
+#. module: mail_plugin
+#. odoo-javascript
+#: code:addons/mail_plugin/static/src/to_translate/translations_gmail.xml:0
+#: code:addons/mail_plugin/static/src/to_translate/translations_outlook.xml:0
+msgid "Industry"
+msgstr "صنعت"
+
+#. module: mail_plugin
+#. odoo-javascript
+#: code:addons/mail_plugin/static/src/to_translate/translations_gmail.xml:0
+msgid "Invalid URL"
+msgstr "URL نامعتبر"
+
+#. module: mail_plugin
+#. odoo-javascript
+#: code:addons/mail_plugin/static/src/to_translate/translations_gmail.xml:0
+#: code:addons/mail_plugin/static/src/to_translate/translations_outlook.xml:0
+msgid "Keywords"
+msgstr "کلمات کلیدی"
+
+#. module: mail_plugin
+#: model:ir.model.fields,field_description:mail_plugin.field_res_partner_iap__write_uid
+msgid "Last Updated by"
+msgstr "آخرین به‌روزرسانی توسط"
+
+#. module: mail_plugin
+#: model:ir.model.fields,field_description:mail_plugin.field_res_partner_iap__write_date
+msgid "Last Updated on"
+msgstr "آخرین به‌روزرسانی در"
+
+#. module: mail_plugin
+#: model_terms:ir.ui.view,arch_db:mail_plugin.app_auth
+msgid "Let"
+msgstr "اجازه دهید"
+
+#. module: mail_plugin
+#. odoo-javascript
+#: code:addons/mail_plugin/static/src/to_translate/translations_outlook.xml:0
+msgid "Log Email Into Contact"
+msgstr "ثبت ایمیل در مخاطب"
+
+#. module: mail_plugin
+#. odoo-javascript
+#: code:addons/mail_plugin/static/src/to_translate/translations_gmail.xml:0
+msgid "Log email"
+msgstr "ثبت ایمیل"
+
+#. module: mail_plugin
+#. odoo-javascript
+#: code:addons/mail_plugin/static/src/to_translate/translations_gmail.xml:0
+#: code:addons/mail_plugin/static/src/to_translate/translations_outlook.xml:0
+msgid "Logged from"
+msgstr "ثبت‌شده از"
+
+#. module: mail_plugin
+#. odoo-javascript
+#: code:addons/mail_plugin/static/src/to_translate/translations_gmail.xml:0
+#: code:addons/mail_plugin/static/src/to_translate/translations_outlook.xml:0
+msgid "Login"
+msgstr "ورود"
+
+#. module: mail_plugin
+#. odoo-javascript
+#: code:addons/mail_plugin/static/src/to_translate/translations_gmail.xml:0
+#: code:addons/mail_plugin/static/src/to_translate/translations_outlook.xml:0
+msgid "Logout"
+msgstr "خروج"
+
+#. module: mail_plugin
+#. odoo-python
+#: code:addons/mail_plugin/controllers/mail_plugin.py:0
+msgid "No Access"
+msgstr "عدم دسترسی"
+
+#. module: mail_plugin
+#. odoo-javascript
+#: code:addons/mail_plugin/static/src/to_translate/translations_outlook.xml:0
+msgid "No additional insights were found for this company"
+msgstr "هیچ بینش اضافی برای این شرکت یافت نشد"
+
+#. module: mail_plugin
+#. odoo-javascript
+#: code:addons/mail_plugin/static/src/to_translate/translations_outlook.xml:0
+msgid "No company attached to this contact"
+msgstr "هیچ شرکتی به این مخاطب متصل نیست"
+
+#. module: mail_plugin
+#. odoo-javascript
+#: code:addons/mail_plugin/static/src/to_translate/translations_gmail.xml:0
+msgid "No company attached to this contact."
+msgstr "هیچ شرکتی به این مخاطب متصل نیست."
+
+#. module: mail_plugin
+#. odoo-javascript
+#: code:addons/mail_plugin/static/src/to_translate/translations_outlook.xml:0
+msgid "No company linked to this contact could be enriched"
+msgstr "هیچ شرکتی که به این مخاطب لینک شده باشد، قابل غنی‌سازی نیست"
+
+#. module: mail_plugin
+#. odoo-javascript
+#: code:addons/mail_plugin/static/src/to_translate/translations_outlook.xml:0
+msgid "No company linked to this contact could be enriched or found in Odoo"
+msgstr "هیچ شرکتی که به این مخاطب لینک شده باشد در اودو یافت یا غنی‌سازی نشد"
+
+#. module: mail_plugin
+#. odoo-javascript
+#: code:addons/mail_plugin/static/src/to_translate/translations_gmail.xml:0
+msgid "No contact found."
+msgstr "مخاطبی یافت نشد."
+
+#. module: mail_plugin
+#. odoo-javascript
+#: code:addons/mail_plugin/static/src/to_translate/translations_outlook.xml:0
+msgid "No data found for this email address."
+msgstr "هیچ داده‌ای برای این آدرس ایمیل یافت نشد."
+
+#. module: mail_plugin
+#. odoo-javascript
+#: code:addons/mail_plugin/static/src/to_translate/translations_outlook.xml:0
+msgid "No extra information found"
+msgstr "هیچ اطلاعات اضافی یافت نشد"
+
+#. module: mail_plugin
+#. odoo-javascript
+#: code:addons/mail_plugin/static/src/to_translate/translations_gmail.xml:0
+msgid "No insights for this company."
+msgstr "هیچ بینشی برای این شرکت وجود ندارد."
+
+#. module: mail_plugin
+#. odoo-javascript
+#: code:addons/mail_plugin/static/src/to_translate/translations_gmail.xml:0
+msgid "No insights found for this address."
+msgstr "هیچ بینشی برای این آدرس یافت نشد."
+
+#. module: mail_plugin
+#. odoo-javascript
+#: code:addons/mail_plugin/static/src/to_translate/translations_gmail.xml:0
+msgid "Not enough credits to enrich."
+msgstr "اعتبار کافی برای غنی‌سازی وجود ندارد."
+
+#. module: mail_plugin
+#. odoo-python
+#: code:addons/mail_plugin/controllers/mail_plugin.py:0
+msgid "Notification"
+msgstr "اعلان"
+
+#. module: mail_plugin
+#. odoo-javascript
+#: code:addons/mail_plugin/static/src/to_translate/translations_gmail.xml:0
+msgid "Odoo Access Token"
+msgstr "توکن دسترسی اودو"
+
+#. module: mail_plugin
+#. odoo-javascript
+#: code:addons/mail_plugin/static/src/to_translate/translations_gmail.xml:0
+msgid "Odoo Server URL"
+msgstr "آدرس سرور اودو"
+
+#. module: mail_plugin
+#: model:ir.model.constraint,message:mail_plugin.constraint_res_partner_iap_unique_partner_id
+msgid "Only one partner IAP is allowed for one partner"
+msgstr "فقط یک شریک IAP برای هر شریک مجاز است"
+
+#. module: mail_plugin
+#. odoo-javascript
+#: code:addons/mail_plugin/static/src/to_translate/translations_gmail.xml:0
+msgid ""
+"Oops, looks like you have exhausted your free enrichment requests. Please "
+"log in to try again."
+msgstr ""
+"اوه، به نظر می‌رسد درخواست‌های رایگان غنی‌سازی شما به پایان رسیده است. لطفاً وارد شوید و دوباره تلاش کنید."
+
+#. module: mail_plugin
+#. odoo-javascript
+#: code:addons/mail_plugin/static/src/to_translate/translations_gmail.xml:0
+msgid "Our IAP server is down, please come back later."
+msgstr "سرور IAP ما در حال حاضر در دسترس نیست، لطفاً بعداً مراجعه کنید."
+
+#. module: mail_plugin
+#. odoo-javascript
+#: code:addons/mail_plugin/static/src/to_translate/translations_outlook.xml:0
+msgid "Outlook Inbox"
+msgstr "صندوق ورودی اوت‌لوک"
+
+#. module: mail_plugin
+#: model:ir.model.fields,field_description:mail_plugin.field_res_partner_iap__partner_id
+msgid "Partner"
+msgstr "شریک تجاری"
+
+#. module: mail_plugin
+#: model:ir.model,name:mail_plugin.model_res_partner_iap
+msgid "Partner IAP"
+msgstr "شریک IAP"
+
+#. module: mail_plugin
+#. odoo-javascript
+#: code:addons/mail_plugin/static/src/to_translate/translations_outlook.xml:0
+msgid "Phone"
+msgstr "تلفن"
+
+#. module: mail_plugin
+#. odoo-javascript
+#: code:addons/mail_plugin/static/src/to_translate/translations_gmail.xml:0
+msgid "Phones"
+msgstr "تلفن‌ها"
+
+#. module: mail_plugin
+#. odoo-javascript
+#: code:addons/mail_plugin/static/src/to_translate/translations_gmail.xml:0
+msgid "Read more"
+msgstr "بیشتر بخوانید"
+
+#. module: mail_plugin
+#. odoo-javascript
+#: code:addons/mail_plugin/static/src/to_translate/translations_gmail.xml:0
+msgid "Refresh"
+msgstr "تازه‌سازی"
+
+#. module: mail_plugin
+#. odoo-javascript
+#: code:addons/mail_plugin/static/src/to_translate/translations_outlook.xml:0
+msgid "Refresh Contact"
+msgstr "تازه‌سازی مخاطب"
+
+#. module: mail_plugin
+#. odoo-javascript
+#: code:addons/mail_plugin/static/src/to_translate/translations_outlook.xml:0
+msgid "Revenues"
+msgstr "درآمدها"
+
+#. module: mail_plugin
+#. odoo-javascript
+#: code:addons/mail_plugin/static/src/to_translate/translations_gmail.xml:0
+msgid "Save in Odoo"
+msgstr "ذخیره در اودو"
+
+#. module: mail_plugin
+#. odoo-javascript
+#: code:addons/mail_plugin/static/src/to_translate/translations_outlook.xml:0
+msgid "Save the contact to create the company"
+msgstr "مخاطب را ذخیره کنید تا شرکت ایجاد شود"
+
+#. module: mail_plugin
+#. odoo-javascript
+#: code:addons/mail_plugin/static/src/to_translate/translations_gmail.xml:0
+msgid "Search"
+msgstr "جستجو"
+
+#. module: mail_plugin
+#: model:ir.model.fields,field_description:mail_plugin.field_res_partner__iap_search_domain
+#: model:ir.model.fields,field_description:mail_plugin.field_res_partner_iap__iap_search_domain
+#: model:ir.model.fields,field_description:mail_plugin.field_res_users__iap_search_domain
+msgid "Search Domain / Email"
+msgstr "جستجوی دامنه / ایمیل"
+
+#. module: mail_plugin
+#. odoo-javascript
+#: code:addons/mail_plugin/static/src/to_translate/translations_outlook.xml:0
+msgid "Search In Database"
+msgstr "جستجو در پایگاه داده"
+
+#. module: mail_plugin
+#. odoo-javascript
+#: code:addons/mail_plugin/static/src/to_translate/translations_outlook.xml:0
+msgid "Search In Odoo"
+msgstr "جستجو در اودو"
+
+#. module: mail_plugin
+#. odoo-javascript
+#: code:addons/mail_plugin/static/src/to_translate/translations_gmail.xml:0
+msgid "Search contact"
+msgstr "جستجوی مخاطب"
+
+#. module: mail_plugin
+#. odoo-javascript
+#: code:addons/mail_plugin/static/src/to_translate/translations_outlook.xml:0
+msgid "Search contact in Odoo..."
+msgstr "جستجوی مخاطب در اودو..."
+
+#. module: mail_plugin
+#. odoo-javascript
+#: code:addons/mail_plugin/static/src/to_translate/translations_gmail.xml:0
+#: code:addons/mail_plugin/static/src/to_translate/translations_outlook.xml:0
+msgid "Something bad happened. Please, try again later."
+msgstr "خطایی رخ داده است. لطفاً بعداً دوباره تلاش کنید."
+
+#. module: mail_plugin
+#. odoo-python
+#: code:addons/mail_plugin/controllers/mail_plugin.py:0
+msgid "The email of this contact is not valid and we can not enrich it"
+msgstr "ایمیل این مخاطب معتبر نیست و نمی‌توانیم آن را غنی‌سازی کنیم"
+
+#. module: mail_plugin
+#. odoo-python
+#: code:addons/mail_plugin/controllers/mail_plugin.py:0
+msgid "The partner already has a company related to him"
+msgstr "شریک تجاری قبلاً یک شرکت مرتبط با خود دارد"
+
+#. module: mail_plugin
+#. odoo-javascript
+#: code:addons/mail_plugin/static/src/to_translate/translations_outlook.xml:0
+msgid "This company has no email address and could not be enriched."
+msgstr "این شرکت آدرس ایمیل ندارد و قابل غنی‌سازی نیست."
+
+#. module: mail_plugin
+#. odoo-javascript
+#: code:addons/mail_plugin/static/src/to_translate/translations_gmail.xml:0
+msgid "This contact does not exist in the Odoo database."
+msgstr "این مخاطب در پایگاه داده اودو وجود ندارد."
+
+#. module: mail_plugin
+#. odoo-javascript
+#: code:addons/mail_plugin/static/src/to_translate/translations_outlook.xml:0
+msgid "This contact has no email address, no company could be enriched."
+msgstr "این مخاطب آدرس ایمیل ندارد، هیچ شرکتی قابل غنی‌سازی نیست."
+
+#. module: mail_plugin
+#. odoo-python
+#: code:addons/mail_plugin/controllers/mail_plugin.py:0
+msgid ""
+"This is your notification address. Search the Contact manually to link this "
+"email to a record."
+msgstr ""
+"این آدرس اعلان شماست. برای لینک کردن این ایمیل به یک رکورد، مخاطب را به‌صورت دستی جستجو کنید."
+
+#. module: mail_plugin
+#. odoo-python
+#: code:addons/mail_plugin/controllers/mail_plugin.py:0
+msgid "This partner does not exist"
+msgstr "این شریک تجاری وجود ندارد"
+
+#. module: mail_plugin
+#. odoo-javascript
+#: code:addons/mail_plugin/static/src/to_translate/translations_outlook.xml:0
+msgid ""
+"Warning: Attachments could not be logged in Odoo because their total size "
+"exceeded the allowed maximum."
+msgstr ""
+"هشدار: پیوست‌ها در اودو ثبت نشدند زیرا مجموع حجم آن‌ها از حد مجاز فراتر رفت."
+
+#. module: mail_plugin
+#. odoo-javascript
+#: code:addons/mail_plugin/static/src/to_translate/translations_outlook.xml:0
+msgid ""
+"Warning: Could not fetch the attachments %(attachments)s as their sizes are "
+"bigger then the maximum size of %(size)sMB per each attachment."
+msgstr ""
+"هشدار: امکان دریافت پیوست‌های %(attachments)s وجود ندارد زیرا حجم آن‌ها بیش از حداکثر اندازه %(size)s مگابایت برای هر پیوست است."
+
+#. module: mail_plugin
+#. odoo-javascript
+#: code:addons/mail_plugin/static/src/to_translate/translations_gmail.xml:0
+#: code:addons/mail_plugin/static/src/to_translate/translations_outlook.xml:0
+msgid "Website"
+msgstr "وب‌سایت"
+
+#. module: mail_plugin
+#. odoo-javascript
+#: code:addons/mail_plugin/static/src/to_translate/translations_outlook.xml:0
+msgid "Year founded"
+msgstr "سال تأسیس"
+
+#. module: mail_plugin
+#. odoo-javascript
+#: code:addons/mail_plugin/static/src/to_translate/translations_outlook.xml:0
+msgid "You don't have enough credit to enrich."
+msgstr "شما اعتبار کافی برای غنی‌سازی ندارید."
+
+#. module: mail_plugin
+#. odoo-python
+#: code:addons/mail_plugin/controllers/mail_plugin.py:0
+msgid "You need to specify at least the partner_id or the name and the email"
+msgstr "شما باید حداقل partner_id یا نام و ایمیل را مشخص کنید"
+
+#. module: mail_plugin
+#: model_terms:ir.ui.view,arch_db:mail_plugin.app_auth
+msgid "access your Odoo database?"
+msgstr "به پایگاه داده اودوی شما دسترسی پیدا کند؟"
+
+#. module: mail_plugin
+#. odoo-javascript
+#: code:addons/mail_plugin/static/src/to_translate/translations_gmail.xml:0
+msgid "employees"
+msgstr "کارمندان"

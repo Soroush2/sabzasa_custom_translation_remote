@@ -1,0 +1,40 @@
+#. module: quality_mrp_workorder_iot
+#: model:ir.model.fields,field_description:quality_mrp_workorder_iot.field_iot_trigger__action
+msgid "Action"
+msgstr "اقدام"
+
+#. module: quality_mrp_workorder_iot
+#: model:ir.model.fields,field_description:quality_mrp_workorder_iot.field_iot_trigger__display_name
+msgid "Display Name"
+msgstr "نام نمایشی"
+
+#. module: quality_mrp_workorder_iot
+#: model:ir.model.fields.selection,name:quality_mrp_workorder_iot.selection__iot_trigger__action__fail
+msgid "Fail"
+msgstr "مردود"
+
+#. module: quality_mrp_workorder_iot
+#. odoo-javascript
+#: code:addons/quality_mrp_workorder_iot/static/src/mrp_display/quality_check.js:0
+msgid "Getting measurement..."
+msgstr "در حال دریافت اندازه‌گیری..."
+
+#. module: quality_mrp_workorder_iot
+#: model:ir.model.fields,field_description:quality_mrp_workorder_iot.field_iot_trigger__id
+msgid "ID"
+msgstr "شناسه"
+
+#. module: quality_mrp_workorder_iot
+#: model:ir.model,name:quality_mrp_workorder_iot.model_iot_trigger
+msgid "IOT Trigger"
+msgstr "ماشه IoT"
+
+#. module: quality_mrp_workorder_iot
+#: model:ir.model.fields.selection,name:quality_mrp_workorder_iot.selection__iot_trigger__action__pass
+msgid "Pass"
+msgstr "قبول"
+
+#. module: quality_mrp_workorder_iot
+#: model:ir.model.fields.selection,name:quality_mrp_workorder_iot.selection__iot_trigger__action__measure
+msgid "Take Measure"
+msgstr "اندازه‌گیری"

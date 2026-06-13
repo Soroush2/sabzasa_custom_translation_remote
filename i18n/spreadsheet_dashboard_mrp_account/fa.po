@@ -1,0 +1,244 @@
+#. module: spreadsheet_dashboard_mrp_account
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_mrp_account/data/files/manufacturing_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_mrp_account/data/files/manufacturing_sample_dashboard.json:0
+msgid "Available time (min)"
+msgstr "زمان در دسترس (دقیقه)"
+
+#. module: spreadsheet_dashboard_mrp_account
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_mrp_account/data/files/manufacturing_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_mrp_account/data/files/manufacturing_sample_dashboard.json:0
+msgid "Average Cost / Unit"
+msgstr "میانگین هزینه / واحد"
+
+#. module: spreadsheet_dashboard_mrp_account
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_mrp_account/data/files/manufacturing_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_mrp_account/data/files/manufacturing_sample_dashboard.json:0
+msgid "Average cost / unit"
+msgstr "میانگین هزینه / واحد"
+
+#. module: spreadsheet_dashboard_mrp_account
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_mrp_account/data/files/manufacturing_sample_dashboard.json:0
+msgid "Bamboo Toothbrush"
+msgstr "مسواک بامبو"
+
+#. module: spreadsheet_dashboard_mrp_account
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_mrp_account/data/files/manufacturing_sample_dashboard.json:0
+msgid "Carbon-Fiber Tripod"
+msgstr "سه‌پایه فیبر کربنی"
+
+#. module: spreadsheet_dashboard_mrp_account
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_mrp_account/data/files/manufacturing_sample_dashboard.json:0
+msgid "Confirmed"
+msgstr "تأیید شده"
+
+#. module: spreadsheet_dashboard_mrp_account
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_mrp_account/data/files/manufacturing_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_mrp_account/data/files/manufacturing_sample_dashboard.json:0
+msgid "Current"
+msgstr "جاری"
+
+#. module: spreadsheet_dashboard_mrp_account
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_mrp_account/data/files/manufacturing_sample_dashboard.json:0
+msgid "Done"
+msgstr "انجام شده"
+
+#. module: spreadsheet_dashboard_mrp_account
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_mrp_account/data/files/manufacturing_sample_dashboard.json:0
+msgid "EcoSmart LED Bulb"
+msgstr "لامپ LED اکواسمارت"
+
+#. module: spreadsheet_dashboard_mrp_account
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_mrp_account/data/files/manufacturing_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_mrp_account/data/files/manufacturing_sample_dashboard.json:0
+msgid "KPI"
+msgstr "KPI"
+
+#. module: spreadsheet_dashboard_mrp_account
+#: model:spreadsheet.dashboard,name:spreadsheet_dashboard_mrp_account.spreadsheet_dashboard_manufacturing
+msgid "Manufacturing"
+msgstr "تولید"
+
+#. module: spreadsheet_dashboard_mrp_account
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_mrp_account/data/files/manufacturing_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_mrp_account/data/files/manufacturing_sample_dashboard.json:0
+msgid "Manufacturing Orders"
+msgstr "سفارش‌های تولید"
+
+#. module: spreadsheet_dashboard_mrp_account
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_mrp_account/data/files/manufacturing_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_mrp_account/data/files/manufacturing_sample_dashboard.json:0
+msgid "Manufacturing orders"
+msgstr "سفارش‌های تولید"
+
+#. module: spreadsheet_dashboard_mrp_account
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_mrp_account/data/files/manufacturing_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_mrp_account/data/files/manufacturing_sample_dashboard.json:0
+msgid "Most Produced Products"
+msgstr "محصولات با بیشترین تولید"
+
+#. module: spreadsheet_dashboard_mrp_account
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_mrp_account/data/files/manufacturing_sample_dashboard.json:0
+msgid "Noise-Canceling Headphones"
+msgstr "هدفون حذف نویز"
+
+#. module: spreadsheet_dashboard_mrp_account
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_mrp_account/data/files/manufacturing_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_mrp_account/data/files/manufacturing_sample_dashboard.json:0
+msgid "OEE"
+msgstr "OEE (اثربخشی کلی تجهیزات)"
+
+#. module: spreadsheet_dashboard_mrp_account
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_mrp_account/data/files/manufacturing_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_mrp_account/data/files/manufacturing_sample_dashboard.json:0
+msgid "Operation Type"
+msgstr "نوع عملیات"
+
+#. module: spreadsheet_dashboard_mrp_account
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_mrp_account/data/files/manufacturing_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_mrp_account/data/files/manufacturing_sample_dashboard.json:0
+msgid "Orders"
+msgstr "سفارش‌ها"
+
+#. module: spreadsheet_dashboard_mrp_account
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_mrp_account/data/files/manufacturing_sample_dashboard.json:0
+msgid "Organic Green Tea"
+msgstr "چای سبز ارگانیک"
+
+#. module: spreadsheet_dashboard_mrp_account
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_mrp_account/data/files/manufacturing_dashboard.json:0
+msgid "Period"
+msgstr "دوره"
+
+#. module: spreadsheet_dashboard_mrp_account
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_mrp_account/data/files/manufacturing_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_mrp_account/data/files/manufacturing_sample_dashboard.json:0
+msgid "Previous"
+msgstr "قبلی"
+
+#. module: spreadsheet_dashboard_mrp_account
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_mrp_account/data/files/manufacturing_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_mrp_account/data/files/manufacturing_sample_dashboard.json:0
+msgid "Product"
+msgstr "محصول"
+
+#. module: spreadsheet_dashboard_mrp_account
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_mrp_account/data/files/manufacturing_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_mrp_account/data/files/manufacturing_sample_dashboard.json:0
+msgid "Productive time (min)"
+msgstr "زمان مولد (دقیقه)"
+
+#. module: spreadsheet_dashboard_mrp_account
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_mrp_account/data/files/manufacturing_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_mrp_account/data/files/manufacturing_sample_dashboard.json:0
+msgid "Qty Produced"
+msgstr "مقدار تولید شده"
+
+#. module: spreadsheet_dashboard_mrp_account
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_mrp_account/data/files/manufacturing_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_mrp_account/data/files/manufacturing_sample_dashboard.json:0
+msgid "Quantity Produced"
+msgstr "مقدار تولید شده"
+
+#. module: spreadsheet_dashboard_mrp_account
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_mrp_account/data/files/manufacturing_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_mrp_account/data/files/manufacturing_sample_dashboard.json:0
+msgid "Responsible"
+msgstr "مسئول"
+
+#. module: spreadsheet_dashboard_mrp_account
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_mrp_account/data/files/manufacturing_sample_dashboard.json:0
+msgid "Reusable Water Bottle"
+msgstr "بطری آب قابل استفاده مجدد"
+
+#. module: spreadsheet_dashboard_mrp_account
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_mrp_account/data/files/manufacturing_sample_dashboard.json:0
+msgid "Smart Thermostat"
+msgstr "ترموستات هوشمند"
+
+#. module: spreadsheet_dashboard_mrp_account
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_mrp_account/data/files/manufacturing_sample_dashboard.json:0
+msgid "To Close"
+msgstr "برای بسته شدن"
+
+#. module: spreadsheet_dashboard_mrp_account
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_mrp_account/data/files/manufacturing_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_mrp_account/data/files/manufacturing_sample_dashboard.json:0
+msgid "Top Operation Types"
+msgstr "انواع عملیات برتر"
+
+#. module: spreadsheet_dashboard_mrp_account
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_mrp_account/data/files/manufacturing_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_mrp_account/data/files/manufacturing_sample_dashboard.json:0
+msgid "Top Products"
+msgstr "محصولات برتر"
+
+#. module: spreadsheet_dashboard_mrp_account
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_mrp_account/data/files/manufacturing_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_mrp_account/data/files/manufacturing_sample_dashboard.json:0
+msgid "Top Responsibles"
+msgstr "مسئولین برتر"
+
+#. module: spreadsheet_dashboard_mrp_account
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_mrp_account/data/files/manufacturing_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_mrp_account/data/files/manufacturing_sample_dashboard.json:0
+msgid "Total quantity"
+msgstr "مقدار کل"
+
+#. module: spreadsheet_dashboard_mrp_account
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_mrp_account/data/files/manufacturing_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_mrp_account/data/files/manufacturing_sample_dashboard.json:0
+msgid "Total time (min)"
+msgstr "زمان کل (دقیقه)"
+
+#. module: spreadsheet_dashboard_mrp_account
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_mrp_account/data/files/manufacturing_sample_dashboard.json:0
+msgid "Vegan Leather Wallet"
+msgstr "کیف پول چرم وگان"
+
+#. module: spreadsheet_dashboard_mrp_account
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_mrp_account/data/files/manufacturing_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_mrp_account/data/files/manufacturing_sample_dashboard.json:0
+msgid "Weekly Production"
+msgstr "تولید هفتگی"
+
+#. module: spreadsheet_dashboard_mrp_account
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_mrp_account/data/files/manufacturing_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_mrp_account/data/files/manufacturing_sample_dashboard.json:0
+msgid "since last period"
+msgstr "نسبت به دوره قبل"

@@ -1,0 +1,14 @@
+#. module: sale_timesheet_margin
+#: model:ir.model.fields,field_description:sale_timesheet_margin.field_sale_order_line__display_name
+msgid "Display Name"
+msgstr "نام نمایشی"
+
+#. module: sale_timesheet_margin
+#: model:ir.model.fields,field_description:sale_timesheet_margin.field_sale_order_line__id
+msgid "ID"
+msgstr "شناسه"
+
+#. module: sale_timesheet_margin
+#: model:ir.model,name:sale_timesheet_margin.model_sale_order_line
+msgid "Sales Order Line"
+msgstr "سطر سفارش فروش"

@@ -1,0 +1,209 @@
+#. module: spreadsheet_dashboard_hr_payroll
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_hr_payroll/data/files/payroll_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_hr_payroll/data/files/payroll_sample_dashboard.json:0
+msgid "#Payslips"
+msgstr "#فیش‌های حقوقی"
+
+#. module: spreadsheet_dashboard_hr_payroll
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_hr_payroll/data/files/payroll_sample_dashboard.json:0
+msgid "Absenteeism Rate"
+msgstr "نرخ غیبت"
+
+#. module: spreadsheet_dashboard_hr_payroll
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_hr_payroll/data/files/payroll_sample_dashboard.json:0
+msgid "Attendance Rate"
+msgstr "نرخ حضور"
+
+#. module: spreadsheet_dashboard_hr_payroll
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_hr_payroll/data/files/payroll_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_hr_payroll/data/files/payroll_sample_dashboard.json:0
+msgid "Average Basic Wage"
+msgstr "میانگین دستمزد پایه"
+
+#. module: spreadsheet_dashboard_hr_payroll
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_hr_payroll/data/files/payroll_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_hr_payroll/data/files/payroll_sample_dashboard.json:0
+msgid "Average Gross Wage"
+msgstr "میانگین دستمزد ناخالص"
+
+#. module: spreadsheet_dashboard_hr_payroll
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_hr_payroll/data/files/payroll_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_hr_payroll/data/files/payroll_sample_dashboard.json:0
+msgid "Average Hours per Days of Work"
+msgstr "میانگین ساعات به ازای روزهای کاری"
+
+#. module: spreadsheet_dashboard_hr_payroll
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_hr_payroll/data/files/payroll_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_hr_payroll/data/files/payroll_sample_dashboard.json:0
+msgid "Average Net Wage"
+msgstr "میانگین دستمزد خالص"
+
+#. module: spreadsheet_dashboard_hr_payroll
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_hr_payroll/data/files/payroll_dashboard.json:0
+msgid "Avg Basic Wage"
+msgstr "میانگین دستمزد پایه"
+
+#. module: spreadsheet_dashboard_hr_payroll
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_hr_payroll/data/files/payroll_dashboard.json:0
+msgid "Avg Hours/Day"
+msgstr "میانگین ساعات/روز"
+
+#. module: spreadsheet_dashboard_hr_payroll
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_hr_payroll/data/files/payroll_sample_dashboard.json:0
+msgid "Avg Hours/Days"
+msgstr "میانگین ساعات/روزها"
+
+#. module: spreadsheet_dashboard_hr_payroll
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_hr_payroll/data/files/payroll_dashboard.json:0
+msgid "Avg Net Wage"
+msgstr "میانگین دستمزد خالص"
+
+#. module: spreadsheet_dashboard_hr_payroll
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_hr_payroll/data/files/payroll_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_hr_payroll/data/files/payroll_sample_dashboard.json:0
+msgid "Current"
+msgstr "جاری"
+
+#. module: spreadsheet_dashboard_hr_payroll
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_hr_payroll/data/files/payroll_sample_dashboard.json:0
+msgid "Days"
+msgstr "روزها"
+
+#. module: spreadsheet_dashboard_hr_payroll
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_hr_payroll/data/files/payroll_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_hr_payroll/data/files/payroll_sample_dashboard.json:0
+msgid "Employees"
+msgstr "کارمندان"
+
+#. module: spreadsheet_dashboard_hr_payroll
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_hr_payroll/data/files/payroll_sample_dashboard.json:0
+msgid "Employees (%)"
+msgstr "کارمندان (٪)"
+
+#. module: spreadsheet_dashboard_hr_payroll
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_hr_payroll/data/files/payroll_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_hr_payroll/data/files/payroll_sample_dashboard.json:0
+msgid "FTE"
+msgstr "تمام‌وقت معادل"
+
+#. module: spreadsheet_dashboard_hr_payroll
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_hr_payroll/data/files/payroll_sample_dashboard.json:0
+msgid "FTE (%)"
+msgstr "تمام‌وقت معادل (٪)"
+
+#. module: spreadsheet_dashboard_hr_payroll
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_hr_payroll/data/files/payroll_sample_dashboard.json:0
+msgid "Paid Time Off"
+msgstr "مرخصی استحقاقی"
+
+#. module: spreadsheet_dashboard_hr_payroll
+#: model:spreadsheet.dashboard,name:spreadsheet_dashboard_hr_payroll.spreadsheet_dashboard_payroll
+msgid "Payroll"
+msgstr "حقوق و دستمزد"
+
+#. module: spreadsheet_dashboard_hr_payroll
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_hr_payroll/data/files/payroll_sample_dashboard.json:0
+msgid "Payroll Analysis"
+msgstr "تحلیل حقوق و دستمزد"
+
+#. module: spreadsheet_dashboard_hr_payroll
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_hr_payroll/data/files/payroll_dashboard.json:0
+msgid "Payslip Lines"
+msgstr "ردیف‌های فیش حقوقی"
+
+#. module: spreadsheet_dashboard_hr_payroll
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_hr_payroll/data/files/payroll_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_hr_payroll/data/files/payroll_sample_dashboard.json:0
+msgid "Previous"
+msgstr "قبلی"
+
+#. module: spreadsheet_dashboard_hr_payroll
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_hr_payroll/data/files/payroll_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_hr_payroll/data/files/payroll_sample_dashboard.json:0
+msgid "Total Basic Wage"
+msgstr "کل دستمزد پایه"
+
+#. module: spreadsheet_dashboard_hr_payroll
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_hr_payroll/data/files/payroll_dashboard.json:0
+msgid "Total Days of Work"
+msgstr "کل روزهای کاری"
+
+#. module: spreadsheet_dashboard_hr_payroll
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_hr_payroll/data/files/payroll_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_hr_payroll/data/files/payroll_sample_dashboard.json:0
+msgid "Total Gross Wage"
+msgstr "کل دستمزد ناخالص"
+
+#. module: spreadsheet_dashboard_hr_payroll
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_hr_payroll/data/files/payroll_dashboard.json:0
+msgid "Total Hours of Work"
+msgstr "کل ساعات کاری"
+
+#. module: spreadsheet_dashboard_hr_payroll
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_hr_payroll/data/files/payroll_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_hr_payroll/data/files/payroll_sample_dashboard.json:0
+msgid "Total Net Wage"
+msgstr "کل دستمزد خالص"
+
+#. module: spreadsheet_dashboard_hr_payroll
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_hr_payroll/data/files/payroll_sample_dashboard.json:0
+msgid "Unpaid TIme Off"
+msgstr "مرخصی بدون حقوق"
+
+#. module: spreadsheet_dashboard_hr_payroll
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_hr_payroll/data/files/payroll_sample_dashboard.json:0
+msgid "Work Days"
+msgstr "روزهای کاری"
+
+#. module: spreadsheet_dashboard_hr_payroll
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_hr_payroll/data/files/payroll_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_hr_payroll/data/files/payroll_sample_dashboard.json:0
+msgid "Work Entries Analysis"
+msgstr "تحلیل ورودی‌های کاری"
+
+#. module: spreadsheet_dashboard_hr_payroll
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_hr_payroll/data/files/payroll_sample_dashboard.json:0
+msgid "Work Hours"
+msgstr "ساعات کاری"
+
+#. module: spreadsheet_dashboard_hr_payroll
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_hr_payroll/data/files/payroll_sample_dashboard.json:0
+msgid "Work type"
+msgstr "نوع کار"
+
+#. module: spreadsheet_dashboard_hr_payroll
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_hr_payroll/data/files/payroll_dashboard.json:0
+msgid "last 12 month"
+msgstr "۱۲ ماه گذشته"

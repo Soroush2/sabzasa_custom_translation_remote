@@ -1,0 +1,78 @@
+#. module: ai_crm
+#: model:ir.actions.server,ai_tool_description:ai_crm.ir_actions_server_ai_create_lead
+msgid ""
+"## Tool: Create a Lead\n"
+"Use when the customer has provided the required information and you are "
+"ready to register the lead."
+msgstr ""
+"## ابزار: ایجاد یک سرنخ\n"
+"زمانی استفاده کنید که مشتری اطلاعات لازم را ارائه داده و شما آماده ثبت سرنخ "
+"هستید."
+
+#. module: ai_crm
+#: model:ir.actions.server,ai_tool_description:ai_crm.ir_actions_server_ai_get_lead_create_available_params
+msgid ""
+"## Tool: Get Lead Creation Parameters\n"
+"Retrieves available teams and tags for lead creation.\n"
+"Use this tool only immediately before calling the lead creation tool (never "
+"at other times).\n"
+"When the customer provides their country (or if it can be clearly inferred "
+"from the conversation),\n"
+"use the country’s code as parameter to retrieve the country and its states "
+"IDs."
+msgstr ""
+"## ابزار: دریافت پارامترهای ایجاد سرنخ\n"
+"تیم‌ها و برچسب‌های موجود برای ایجاد سرنخ را بازیابی می‌کند.\n"
+"این ابزار را فقط بلافاصله قبل از فراخوانی ابزار ایجاد سرنخ استفاده کنید (هرگز "
+"در زمان‌های دیگر).\n"
+"وقتی مشتری کشور خود را ارائه می‌دهد (یا اگر بتوان به وضوح از مکالمه استنباط "
+"کرد)،\n"
+"از کد کشور به عنوان پارامتر برای بازیابی شناسه‌های کشور و استان‌های آن استفاده "
+"کنید."
+
+#. module: ai_crm
+#: model:ir.model,name:ai_crm.model_ai_agent
+msgid "AI Agent"
+msgstr "نماینده AI"
+
+#. module: ai_crm
+#: model:ir.actions.server,name:ai_crm.ir_actions_server_ai_create_lead
+msgid "AI CRM: Create Lead"
+msgstr "AI CRM: ایجاد سرنخ"
+
+#. module: ai_crm
+#: model:ir.actions.server,name:ai_crm.ir_actions_server_ai_get_lead_create_available_params
+msgid "AI CRM: Get Lead creation available parameters"
+msgstr "AI CRM: دریافت پارامترهای موجود برای ایجاد سرنخ"
+
+#. module: ai_crm
+#: model:ir.model.fields,field_description:ai_crm.field_ai_agent__name
+msgid "Agent Name"
+msgstr "نام نماینده"
+
+#. module: ai_crm
+#: model:ir.model,website_form_label:ai_crm.model_crm_lead
+msgid "Create an Opportunity"
+msgstr "ایجاد یک فرصت"
+
+#. module: ai_crm
+#: model:ir.model.fields,field_description:ai_crm.field_ai_agent__display_name
+#: model:ir.model.fields,field_description:ai_crm.field_crm_lead__display_name
+msgid "Display Name"
+msgstr "نام نمایشی"
+
+#. module: ai_crm
+#: model:ir.model.fields,field_description:ai_crm.field_ai_agent__id
+#: model:ir.model.fields,field_description:ai_crm.field_crm_lead__id
+msgid "ID"
+msgstr "شناسه"
+
+#. module: ai_crm
+#: model:ir.model,name:ai_crm.model_crm_lead
+msgid "Lead"
+msgstr "سرنخ"
+
+#. module: ai_crm
+#: model:ir.model.fields,field_description:ai_crm.field_ai_agent__source_id
+msgid "Source"
+msgstr "منبع"

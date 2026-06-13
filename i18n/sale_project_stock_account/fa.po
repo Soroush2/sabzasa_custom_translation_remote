@@ -1,0 +1,14 @@
+#. module: sale_project_stock_account
+#: model:ir.model.fields,field_description:sale_project_stock_account.field_stock_move__display_name
+msgid "Display Name"
+msgstr "نام نمایشی"
+
+#. module: sale_project_stock_account
+#: model:ir.model.fields,field_description:sale_project_stock_account.field_stock_move__id
+msgid "ID"
+msgstr "شناسه"
+
+#. module: sale_project_stock_account
+#: model:ir.model,name:sale_project_stock_account.model_stock_move
+msgid "Stock Move"
+msgstr "انتقال موجودی"

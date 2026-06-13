@@ -1,0 +1,177 @@
+#. module: ai_website_livechat
+#: model_terms:ir.ui.view,arch_db:ai_website_livechat.s_ai_livechat
+msgid "<span class=\"text-muted flex-grow-1\">Ask AI</span>"
+msgstr "<span class=\"text-muted flex-grow-1\">پرسش از AI</span>"
+
+#. module: ai_website_livechat
+#: model_terms:ir.ui.view,arch_db:ai_website_livechat.snippets
+msgid "AI"
+msgstr "AI"
+
+#. module: ai_website_livechat
+#. odoo-javascript
+#: code:addons/ai_website_livechat/static/src/website/plugins/ai_livechat_option.xml:0
+#: model:ir.model,name:ai_website_livechat.model_ai_agent
+msgid "AI Agent"
+msgstr "نماینده AI"
+
+#. module: ai_website_livechat
+#: model_terms:ir.ui.view,arch_db:ai_website_livechat.snippets
+msgid "AI,chat,livechat"
+msgstr "AI، چت، گفتگوی زنده"
+
+#. module: ai_website_livechat
+#. odoo-javascript
+#: code:addons/ai_website_livechat/static/src/website/interactions/ai_livechat.js:0
+#: code:addons/ai_website_livechat/static/src/website/interactions/edit/ai_livechat.edit.js:0
+msgid "Ask AI"
+msgstr "پرسش از AI"
+
+#. module: ai_website_livechat
+#. odoo-javascript
+#: code:addons/ai_website_livechat/static/src/website/components/ai_livechat_component/ai_livechat.xml:0
+#: code:addons/ai_website_livechat/static/src/website/interactions/edit/ai_livechat.edit.xml:0
+msgid "Ask a Human"
+msgstr "درخواست یک انسان"
+
+#. module: ai_website_livechat
+#. odoo-javascript
+#: code:addons/ai_website_livechat/static/src/website/plugins/ai_livechat_option.xml:0
+msgid "Chat Style"
+msgstr "سبک چت"
+
+#. module: ai_website_livechat
+#. odoo-javascript
+#: code:addons/ai_website_livechat/static/src/website/components/ai_livechat_component/ai_livechat.xml:0
+msgid "Close"
+msgstr "بستن"
+
+#. module: ai_website_livechat
+#. odoo-javascript
+#: code:addons/ai_website_livechat/static/src/website/interactions/ai_livechat.js:0
+#: code:addons/ai_website_livechat/static/src/website/interactions/edit/ai_livechat.edit.js:0
+msgid "Contact Us"
+msgstr "تماس با ما"
+
+#. module: ai_website_livechat
+#: model:ir.model.fields,field_description:ai_website_livechat.field_ai_agent__display_name
+msgid "Display Name"
+msgstr "نام نمایشی"
+
+#. module: ai_website_livechat
+#. odoo-javascript
+#: code:addons/ai_website_livechat/static/src/website/plugins/ai_livechat_option.xml:0
+msgid "Fallback Button"
+msgstr "دکمه بازگشت"
+
+#. module: ai_website_livechat
+#. odoo-javascript
+#: code:addons/ai_website_livechat/static/src/website/plugins/ai_livechat_option.xml:0
+msgid "Fullscreen"
+msgstr "تمام‌صفحه"
+
+#. module: ai_website_livechat
+#: model:ir.model.fields,field_description:ai_website_livechat.field_ai_agent__id
+msgid "ID"
+msgstr "شناسه"
+
+#. module: ai_website_livechat
+#. odoo-javascript
+#: code:addons/ai_website_livechat/static/src/website/plugins/ai_livechat_option.xml:0
+msgid "Livechat Channel"
+msgstr "کانال گفتگوی زنده"
+
+#. module: ai_website_livechat
+#. odoo-javascript
+#: code:addons/ai_website_livechat/static/src/website/components/ai_livechat_component/ai_livechat.xml:0
+msgid "Loading..."
+msgstr "در حال بارگذاری..."
+
+#. module: ai_website_livechat
+#: model_terms:ir.ui.view,arch_db:ai_website_livechat.s_ai_livechat
+msgid "Need help?<br/>"
+msgstr "نیاز به کمک دارید؟<br/>"
+
+#. module: ai_website_livechat
+#. odoo-javascript
+#: code:addons/ai_website_livechat/static/src/website/components/ai_livechat_component/ai_livechat.js:0
+msgid "Oops, the Agent linked to this block is archived!"
+msgstr "اوه، نماینده مرتبط با این بلوک بایگانی شده است!"
+
+#. module: ai_website_livechat
+#. odoo-javascript
+#: code:addons/ai_website_livechat/static/src/website/components/ai_livechat_component/ai_livechat.js:0
+msgid "Oops, there is no Agent linked to this block!"
+msgstr "اوه، هیچ نماینده‌ای به این بلوک متصل نیست!"
+
+#. module: ai_website_livechat
+#. odoo-javascript
+#: code:addons/ai_website_livechat/static/src/website/plugins/ai_livechat_option.xml:0
+msgid "Popup Window"
+msgstr "پنجره بازشو"
+
+#. module: ai_website_livechat
+#. odoo-javascript
+#: code:addons/ai_website_livechat/static/src/website/plugins/ai_livechat_option.xml:0
+msgid "Prompt Placeholder"
+msgstr "متن راهنمای پرامپت"
+
+#. module: ai_website_livechat
+#. odoo-javascript
+#: code:addons/ai_website_livechat/static/src/website/components/ai_livechat_component/ai_livechat.xml:0
+msgid "Submit"
+msgstr "ارسال"
+
+#. module: ai_website_livechat
+#. odoo-javascript
+#: code:addons/ai_website_livechat/static/src/website/plugins/ai_livechat_option.xml:0
+msgid "Text"
+msgstr "متن"
+
+#. module: ai_website_livechat
+#. odoo-javascript
+#: code:addons/ai_website_livechat/static/src/website/components/ai_livechat_component/ai_livechat.xml:0
+msgid "Thinking..."
+msgstr "در حال فکر کردن..."
+
+#. module: ai_website_livechat
+#. odoo-javascript
+#: code:addons/ai_website_livechat/static/src/website/plugins/ai_livechat_option.xml:0
+msgid "URL"
+msgstr "آدرس"
+
+#. module: ai_website_livechat
+#: model:ir.model.fields,field_description:ai_website_livechat.field_ai_agent__used_on_website_snippet
+msgid "Used On Website Snippet"
+msgstr "استفاده‌شده در قطعه وب‌سایت"
+
+#. module: ai_website_livechat
+#. odoo-python
+#: code:addons/ai_website_livechat/controllers/main.py:0
+msgid "Visitor"
+msgstr "بازدیدکننده"
+
+#. module: ai_website_livechat
+#. odoo-javascript
+#: code:addons/ai_website_livechat/static/src/website/plugins/ai_livechat_option.xml:0
+msgid "e.g. /contactus"
+msgstr "مثلاً /تماس-با-ما"
+
+#. module: ai_website_livechat
+#. odoo-javascript
+#: code:addons/ai_website_livechat/static/src/website/plugins/ai_livechat_option.xml:0
+msgid "e.g. Ask AI"
+msgstr "مثلاً پرسش از AI"
+
+#. module: ai_website_livechat
+#. odoo-javascript
+#: code:addons/ai_website_livechat/static/src/website/plugins/ai_livechat_option.xml:0
+msgid "e.g. Contact Us"
+msgstr "مثلاً تماس با ما"
+
+#. module: ai_website_livechat
+#. odoo-javascript
+#: code:addons/ai_website_livechat/static/src/website/components/ai_livechat_component/ai_livechat.xml:0
+#: code:addons/ai_website_livechat/static/src/website/interactions/edit/ai_livechat.edit.xml:0
+msgid "or"
+msgstr "یا"

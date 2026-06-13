@@ -1,0 +1,31 @@
+#. module: sale_commission_margin
+#: model:ir.model,name:sale_commission_margin.model_sale_commission_plan_achievement
+msgid "Commission Plan Achievement"
+msgstr "دستیابی به برنامه کمیسیون"
+
+#. module: sale_commission_margin
+#: model:ir.model.fields,field_description:sale_commission_margin.field_sale_commission_achievement_report__display_name
+#: model:ir.model.fields,field_description:sale_commission_margin.field_sale_commission_plan_achievement__display_name
+msgid "Display Name"
+msgstr "نام نمایشی"
+
+#. module: sale_commission_margin
+#: model:ir.model.fields,field_description:sale_commission_margin.field_sale_commission_achievement_report__id
+#: model:ir.model.fields,field_description:sale_commission_margin.field_sale_commission_plan_achievement__id
+msgid "ID"
+msgstr "شناسه"
+
+#. module: sale_commission_margin
+#: model:ir.model.fields.selection,name:sale_commission_margin.selection__sale_commission_plan_achievement__type__margin
+msgid "Margin"
+msgstr "حاشیه سود"
+
+#. module: sale_commission_margin
+#: model:ir.model,name:sale_commission_margin.model_sale_commission_achievement_report
+msgid "Sales Achievement Report"
+msgstr "گزارش دست‌آورد فروش"
+
+#. module: sale_commission_margin
+#: model:ir.model.fields,field_description:sale_commission_margin.field_sale_commission_plan_achievement__type
+msgid "Type"
+msgstr "نوع"

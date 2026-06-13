@@ -1,0 +1,48 @@
+#. module: sale_commission_subscription
+#: model:ir.model,name:sale_commission_subscription.model_sale_commission_plan_achievement
+msgid "Commission Plan Achievement"
+msgstr "دستیابی به طرح کمیسیون"
+
+#. module: sale_commission_subscription
+#: model:ir.model.fields,field_description:sale_commission_subscription.field_sale_commission_achievement_report__display_name
+#: model:ir.model.fields,field_description:sale_commission_subscription.field_sale_commission_plan_achievement__display_name
+msgid "Display Name"
+msgstr "نام نمایشی"
+
+#. module: sale_commission_subscription
+#: model:ir.model.fields,field_description:sale_commission_subscription.field_sale_commission_achievement_report__id
+#: model:ir.model.fields,field_description:sale_commission_subscription.field_sale_commission_plan_achievement__id
+msgid "ID"
+msgstr "شناسه"
+
+#. module: sale_commission_subscription
+#: model:ir.model.fields.selection,name:sale_commission_subscription.selection__sale_commission_plan_achievement__type__mrr
+msgid "MRR"
+msgstr "MRR"
+
+#. module: sale_commission_subscription
+#: model:ir.model.fields,field_description:sale_commission_subscription.field_sale_commission_plan_achievement__recurring_plan_id
+msgid "Recurring Plan"
+msgstr "طرح تکرارشونده"
+
+#. module: sale_commission_subscription
+#: model:ir.model,name:sale_commission_subscription.model_sale_commission_achievement_report
+msgid "Sales Achievement Report"
+msgstr "گزارش دست‌آورد فروش"
+
+#. module: sale_commission_subscription
+#: model:ir.model.fields,field_description:sale_commission_subscription.field_sale_commission_plan_achievement__type
+msgid "Type"
+msgstr "نوع"
+
+#. module: sale_commission_subscription
+#. odoo-python
+#: code:addons/sale_commission_subscription/model/commission_plan_achievement.py:0
+msgid "You cannot have Product or Category constraints on MRR achievements."
+msgstr "شما نمی‌توانید برای دستاوردهای MRR محدودیت «محصول» یا «دسته‌بندی» تعیین کنید."
+
+#. module: sale_commission_subscription
+#. odoo-python
+#: code:addons/sale_commission_subscription/model/commission_plan_achievement.py:0
+msgid "You cannot have Recurring Plan constraint on SO achievements."
+msgstr "شما نمی‌توانید برای دستاوردهای «سفارش فروش» (SO) محدودیت «طرح تکرارشونده» تعیین کنید."

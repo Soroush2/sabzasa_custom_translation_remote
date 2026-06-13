@@ -1,0 +1,155 @@
+#. module: spreadsheet_dashboard_event_sale
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_event_sale/data/files/events_sample_dashboard.json:0
+msgid "Attended"
+msgstr "حضور یافته"
+
+#. module: spreadsheet_dashboard_event_sale
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_event_sale/data/files/events_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_event_sale/data/files/events_sample_dashboard.json:0
+msgid "Attendees"
+msgstr "شرکت‌کنندگان"
+
+#. module: spreadsheet_dashboard_event_sale
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_event_sale/data/files/events_sample_dashboard.json:0
+msgid "Booked"
+msgstr "رزرو شده"
+
+#. module: spreadsheet_dashboard_event_sale
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_event_sale/data/files/events_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_event_sale/data/files/events_sample_dashboard.json:0
+msgid "Current"
+msgstr "جاری"
+
+#. module: spreadsheet_dashboard_event_sale
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_event_sale/data/files/events_dashboard.json:0
+msgid "Date"
+msgstr "تاریخ"
+
+#. module: spreadsheet_dashboard_event_sale
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_event_sale/data/files/events_sample_dashboard.json:0
+msgid "Ended"
+msgstr "پایان یافته"
+
+#. module: spreadsheet_dashboard_event_sale
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_event_sale/data/files/events_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_event_sale/data/files/events_sample_dashboard.json:0
+#: model:spreadsheet.dashboard,name:spreadsheet_dashboard_event_sale.spreadsheet_dashboard_events
+msgid "Events"
+msgstr "رویدادها"
+
+#. module: spreadsheet_dashboard_event_sale
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_event_sale/data/files/events_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_event_sale/data/files/events_sample_dashboard.json:0
+msgid "Events Status"
+msgstr "وضعیت رویدادها"
+
+#. module: spreadsheet_dashboard_event_sale
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_event_sale/data/files/events_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_event_sale/data/files/events_sample_dashboard.json:0
+msgid "KPI"
+msgstr "KPI"
+
+#. module: spreadsheet_dashboard_event_sale
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_event_sale/data/files/events_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_event_sale/data/files/events_sample_dashboard.json:0
+msgid "Organizer"
+msgstr "برگزارکننده"
+
+#. module: spreadsheet_dashboard_event_sale
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_event_sale/data/files/events_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_event_sale/data/files/events_sample_dashboard.json:0
+msgid "Previous"
+msgstr "قبلی"
+
+#. module: spreadsheet_dashboard_event_sale
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_event_sale/data/files/events_sample_dashboard.json:0
+msgid "Registered"
+msgstr "ثبت‌نام شده"
+
+#. module: spreadsheet_dashboard_event_sale
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_event_sale/data/files/events_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_event_sale/data/files/events_sample_dashboard.json:0
+msgid "Registration Status"
+msgstr "وضعیت ثبت‌نام"
+
+#. module: spreadsheet_dashboard_event_sale
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_event_sale/data/files/events_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_event_sale/data/files/events_sample_dashboard.json:0
+msgid "Revenue"
+msgstr "درآمد"
+
+#. module: spreadsheet_dashboard_event_sale
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_event_sale/data/files/events_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_event_sale/data/files/events_sample_dashboard.json:0
+msgid "Tag"
+msgstr "برچسب"
+
+#. module: spreadsheet_dashboard_event_sale
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_event_sale/data/files/events_dashboard.json:0
+msgid "Tags"
+msgstr "برچسب‌ها"
+
+#. module: spreadsheet_dashboard_event_sale
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_event_sale/data/files/events_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_event_sale/data/files/events_sample_dashboard.json:0
+msgid "Template"
+msgstr "قالب"
+
+#. module: spreadsheet_dashboard_event_sale
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_event_sale/data/files/events_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_event_sale/data/files/events_sample_dashboard.json:0
+msgid "Top Organizers"
+msgstr "برگزارکنندگان برتر"
+
+#. module: spreadsheet_dashboard_event_sale
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_event_sale/data/files/events_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_event_sale/data/files/events_sample_dashboard.json:0
+msgid "Top Tags"
+msgstr "برچسب‌های برتر"
+
+#. module: spreadsheet_dashboard_event_sale
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_event_sale/data/files/events_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_event_sale/data/files/events_sample_dashboard.json:0
+msgid "Top Templates"
+msgstr "قالب‌های برتر"
+
+#. module: spreadsheet_dashboard_event_sale
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_event_sale/data/files/events_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_event_sale/data/files/events_sample_dashboard.json:0
+msgid "Top Venues"
+msgstr "مکان‌های برتر"
+
+#. module: spreadsheet_dashboard_event_sale
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_event_sale/data/files/events_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_event_sale/data/files/events_sample_dashboard.json:0
+msgid "Venue"
+msgstr "مکان"
+
+#. module: spreadsheet_dashboard_event_sale
+#. odoo-javascript
+#: code:addons/spreadsheet_dashboard_event_sale/data/files/events_dashboard.json:0
+#: code:addons/spreadsheet_dashboard_event_sale/data/files/events_sample_dashboard.json:0
+msgid "since last period"
+msgstr "نسبت به دوره قبل"

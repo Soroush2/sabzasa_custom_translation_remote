@@ -73,8 +73,8 @@ msgstr "تعداد تجهیزات"
 
 #. module: hr_maintenance
 #: model:ir.model.fields,field_description:hr_maintenance.field_hr_departure_wizard__unassign_equipment
-msgid "Free Equiments"
-msgstr "تجهیزات آزاد"   # توجه: تایپ املایی "Equiments" در فایل اصلی اشتباه است (Equipment)
+msgid "Free Equipment"
+msgstr "تجهیزات رایگان"
 
 #. module: hr_maintenance
 #: model:ir.model.fields,field_description:hr_maintenance.field_hr_departure_wizard__id

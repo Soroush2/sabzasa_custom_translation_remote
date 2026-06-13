@@ -1,0 +1,14 @@
+#. module: sale_purchase_project
+#: model:ir.model.fields,field_description:sale_purchase_project.field_sale_order_line__display_name
+msgid "Display Name"
+msgstr "نام نمایشی"
+
+#. module: sale_purchase_project
+#: model:ir.model.fields,field_description:sale_purchase_project.field_sale_order_line__id
+msgid "ID"
+msgstr "شناسه"
+
+#. module: sale_purchase_project
+#: model:ir.model,name:sale_purchase_project.model_sale_order_line
+msgid "Sales Order Line"
+msgstr "سطر سفارش‌فروش"

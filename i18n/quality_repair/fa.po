@@ -1,0 +1,112 @@
+#. module: quality_repair
+#. odoo-python
+#: code:addons/quality_repair/models/quality.py:0
+msgid "%(product_name)s is not in Repair Order %(repair_name)s"
+msgstr "%(product_name)s در سفارش تعمیر %(repair_name)s موجود نیست"
+
+#. module: quality_repair
+#: model_terms:ir.ui.view,arch_db:quality_repair.view_repair_order_form_inherit_quality
+msgid "--&gt;"
+msgstr "--&gt;"
+
+#. module: quality_repair
+#: model_terms:ir.ui.view,arch_db:quality_repair.view_repair_order_form_inherit_quality
+msgid "<span class=\"o_stat_text text-danger\">Quality Checks</span>"
+msgstr "<span class=\"o_stat_text text-danger\">کنترل‌های کیفیت</span>"
+
+#. module: quality_repair
+#: model_terms:ir.ui.view,arch_db:quality_repair.view_repair_order_form_inherit_quality
+msgid "<span class=\"o_stat_text text-success\">Quality Checks</span>"
+msgstr "<span class=\"o_stat_text text-success\">کنترل‌های کیفیت</span>"
+
+#. module: quality_repair
+#: model_terms:ir.ui.view,arch_db:quality_repair.view_repair_order_form_inherit_quality
+msgid "<span class=\"o_stat_text\">Quality Alerts</span>"
+msgstr "<span class=\"o_stat_text\">هشدارهای کیفیت</span>"
+
+#. module: quality_repair
+#: model_terms:ir.ui.view,arch_db:quality_repair.view_repair_order_form_inherit_quality
+msgid "<span class=\"o_stat_text\">Quality Checks</span>"
+msgstr "<span class=\"o_stat_text\">کنترل‌های کیفیت</span>"
+
+#. module: quality_repair
+#: model:ir.model.fields,field_description:quality_repair.field_repair_order__quality_alert_ids
+msgid "Alerts"
+msgstr "هشدارها"
+
+#. module: quality_repair
+#: model:ir.model.fields,field_description:quality_repair.field_repair_order__quality_check_ids
+msgid "Checks"
+msgstr "کنترل‌ها"
+
+#. module: quality_repair
+#: model:ir.model.fields,field_description:quality_repair.field_quality_alert__display_name
+#: model:ir.model.fields,field_description:quality_repair.field_quality_check__display_name
+#: model:ir.model.fields,field_description:quality_repair.field_quality_point__display_name
+#: model:ir.model.fields,field_description:quality_repair.field_repair_order__display_name
+msgid "Display Name"
+msgstr "نام نمایشی"
+
+#. module: quality_repair
+#: model:ir.model.fields,field_description:quality_repair.field_quality_alert__id
+#: model:ir.model.fields,field_description:quality_repair.field_quality_check__id
+#: model:ir.model.fields,field_description:quality_repair.field_quality_point__id
+#: model:ir.model.fields,field_description:quality_repair.field_repair_order__id
+msgid "ID"
+msgstr "شناسه"
+
+#. module: quality_repair
+#: model:ir.model,name:quality_repair.model_quality_alert
+#: model_terms:ir.ui.view,arch_db:quality_repair.view_repair_order_form_inherit_quality
+msgid "Quality Alert"
+msgstr "هشدار کیفیت"
+
+#. module: quality_repair
+#: model:ir.model.fields,field_description:quality_repair.field_repair_order__quality_alert_count
+msgid "Quality Alert Count"
+msgstr "تعداد هشدار کیفیت"
+
+#. module: quality_repair
+#: model:ir.model,name:quality_repair.model_quality_check
+msgid "Quality Check"
+msgstr "کنترل کیفیت"
+
+#. module: quality_repair
+#: model:ir.model.fields,field_description:quality_repair.field_repair_order__quality_check_fail
+msgid "Quality Check Fail"
+msgstr "شکست کنترل کیفیت"
+
+#. module: quality_repair
+#: model:ir.model.fields,field_description:quality_repair.field_repair_order__quality_check_todo
+msgid "Quality Check Todo"
+msgstr "کنترل‌های کیفیت انجام‌نشده"
+
+#. module: quality_repair
+#: model_terms:ir.ui.view,arch_db:quality_repair.view_repair_order_form_inherit_quality
+msgid "Quality Checks"
+msgstr "کنترل‌های کیفیت"
+
+#. module: quality_repair
+#: model:ir.model,name:quality_repair.model_quality_point
+msgid "Quality Control Point"
+msgstr "نقطه کنترل کیفیت"
+
+#. module: quality_repair
+#: model:ir.model,name:quality_repair.model_repair_order
+#: model:ir.model.fields,field_description:quality_repair.field_quality_alert__repair_id
+#: model:ir.model.fields,field_description:quality_repair.field_quality_check__repair_id
+msgid "Repair Order"
+msgstr "سفارش تعمیر"
+
+#. module: quality_repair
+#. odoo-python
+#: code:addons/quality_repair/models/quality.py:0
+msgid ""
+"The Quantity quality check type is not possible with repair operation types."
+msgstr "نوع کنترل کیفیت مقداری با انواع عملیات تعمیر امکان‌پذیر نیست."
+
+#. module: quality_repair
+#. odoo-python
+#: code:addons/quality_repair/models/repair.py:0
+msgid "You still need to do the quality checks!"
+msgstr "شما همچنان نیاز است کنترل‌های کیفیت را انجام دهید!"

@@ -1,0 +1,14 @@
+#. module: quality_mrp_workorder_worksheet
+#: model:ir.model.fields,field_description:quality_mrp_workorder_worksheet.field_quality_check__display_name
+msgid "Display Name"
+msgstr "نام نمایشی"
+
+#. module: quality_mrp_workorder_worksheet
+#: model:ir.model.fields,field_description:quality_mrp_workorder_worksheet.field_quality_check__id
+msgid "ID"
+msgstr "شناسه"
+
+#. module: quality_mrp_workorder_worksheet
+#: model:ir.model,name:quality_mrp_workorder_worksheet.model_quality_check
+msgid "Quality Check"
+msgstr "کنترل کیفیت"

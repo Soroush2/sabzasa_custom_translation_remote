@@ -1,0 +1,46 @@
+#. module: sale_margin
+#: model:ir.model.fields,field_description:sale_margin.field_sale_order_line__purchase_price
+msgid "Cost"
+msgstr "هزینه"
+
+#. module: sale_margin
+#: model:ir.model.fields,field_description:sale_margin.field_sale_order__display_name
+#: model:ir.model.fields,field_description:sale_margin.field_sale_order_line__display_name
+#: model:ir.model.fields,field_description:sale_margin.field_sale_report__display_name
+msgid "Display Name"
+msgstr "نام نمایشی"
+
+#. module: sale_margin
+#: model:ir.model.fields,field_description:sale_margin.field_sale_order__id
+#: model:ir.model.fields,field_description:sale_margin.field_sale_order_line__id
+#: model:ir.model.fields,field_description:sale_margin.field_sale_report__id
+msgid "ID"
+msgstr "شناسه"
+
+#. module: sale_margin
+#: model:ir.model.fields,field_description:sale_margin.field_sale_order__margin
+#: model:ir.model.fields,field_description:sale_margin.field_sale_order_line__margin
+#: model:ir.model.fields,field_description:sale_margin.field_sale_report__margin
+msgid "Margin"
+msgstr "حاشیه سود"
+
+#. module: sale_margin
+#: model:ir.model.fields,field_description:sale_margin.field_sale_order__margin_percent
+#: model:ir.model.fields,field_description:sale_margin.field_sale_order_line__margin_percent
+msgid "Margin (%)"
+msgstr "حاشیه سود (%)"
+
+#. module: sale_margin
+#: model:ir.model,name:sale_margin.model_sale_report
+msgid "Sales Analysis Report"
+msgstr "گزارش تحلیل فروش"
+
+#. module: sale_margin
+#: model:ir.model,name:sale_margin.model_sale_order
+msgid "Sales Order"
+msgstr "سفارش فروش"
+
+#. module: sale_margin
+#: model:ir.model,name:sale_margin.model_sale_order_line
+msgid "Sales Order Line"
+msgstr "سطر سفارش‌فروش"

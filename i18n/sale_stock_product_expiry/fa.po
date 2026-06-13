@@ -1,0 +1,47 @@
+#. module: sale_stock_product_expiry
+#: model:ir.model.fields,field_description:sale_stock_product_expiry.field_sale_order_line__display_name
+msgid "Display Name"
+msgstr "نام نمایشی"
+
+#. module: sale_stock_product_expiry
+#. odoo-javascript
+#: code:addons/sale_stock_product_expiry/static/src/widgets/qty_at_date_widget.js:0
+msgid "Fresh Available"
+msgstr "موجودی تازه قابل دسترس"
+
+#. module: sale_stock_product_expiry
+#. odoo-javascript
+#: code:addons/sale_stock_product_expiry/static/src/widgets/qty_at_date_widget.js:0
+msgid "Fresh Forecasted Stock"
+msgstr "موجودی تازه پیش‌بینی‌شده"
+
+#. module: sale_stock_product_expiry
+#: model:ir.model.fields,field_description:sale_stock_product_expiry.field_sale_order_line__id
+msgid "ID"
+msgstr "شناسه"
+
+#. module: sale_stock_product_expiry
+#: model:ir.model,name:sale_stock_product_expiry.model_sale_order_line
+msgid "Sales Order Line"
+msgstr "سطر سفارش فروش"
+
+#. module: sale_stock_product_expiry
+#. odoo-javascript
+#: code:addons/sale_stock_product_expiry/static/src/widgets/qty_at_date_widget.xml:0
+msgid "Today"
+msgstr "امروز"
+
+#. module: sale_stock_product_expiry
+#: model:ir.model.fields,field_description:sale_stock_product_expiry.field_sale_order_line__use_expiration_date
+msgid "Use Expiration Date"
+msgstr "استفاده از تاریخ انقضا"
+
+#. module: sale_stock_product_expiry
+#: model:ir.model.fields,help:sale_stock_product_expiry.field_sale_order_line__use_expiration_date
+msgid ""
+"When this box is ticked, you have the possibility to specify dates to manage "
+"product expiration, on the product and on the corresponding lot/serial "
+"numbers"
+msgstr ""
+"وقتی این کادر تیک خورده باشد، شما امکان تعیین تاریخ‌هایی برای مدیریت انقضای "
+"محصول، هم روی خود محصول و هم روی شماره‌های سری/لات مربوطه را خواهید داشت."
