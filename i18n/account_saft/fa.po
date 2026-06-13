@@ -1,0 +1,96 @@
+#. module: account_saft
+#. odoo-python
+#: code:addons/account_saft/models/account_general_ledger.py:0
+#, python-format
+msgid "Define Contact(s)"
+msgstr "تعریف مخاطب(ها)"
+
+#. module: account_saft
+#: model:ir.model,name:account_saft.model_account_general_ledger_report_handler
+msgid "General Ledger Custom Handler"
+msgstr "کنترل‌کننده اختصاصی دفتر کل"
+
+#. module: account_saft
+#: model:ir.model,name:account_saft.model_account_report_file_download_error_wizard
+msgid "Manage the file generation errors from report exports."
+msgstr "مدیریت خطاهای ایجاد فایل در زمان خروجی گرفتن از گزارش‌ها."
+
+#. module: account_saft
+#. odoo-python
+#: code:addons/account_saft/models/account_general_ledger.py:0
+#, python-format
+msgid "Missing company details."
+msgstr "جزئیات شرکت ناقص است."
+
+#. module: account_saft
+#: model_terms:ir.ui.view,arch_db:account_saft.saft_template
+msgid "Odoo"
+msgstr "اودو"
+
+#. module: account_saft
+#: model_terms:ir.ui.view,arch_db:account_saft.saft_template
+msgid "Odoo SA"
+msgstr "شرکت اودو"
+
+#. module: account_saft
+#. odoo-python
+#: code:addons/account_saft/models/account_general_ledger.py:0
+#, python-format
+msgid "Please define one or more Contacts belonging to your company."
+msgstr "لطفاً یک یا چند مخاطبِ متعلق به شرکت خود را تعریف کنید."
+
+#. module: account_saft
+#. odoo-javascript
+#: code:addons/account_saft/static/src/components/general_ledger/filters/warnings.xml:0
+#, python-format
+msgid "Please define the following for"
+msgstr "لطفاً موارد زیر را برای ... تعریف کنید"
+
+#. module: account_saft
+#. odoo-python
+#: code:addons/account_saft/models/account_general_ledger.py:0
+#, python-format
+msgid "SAF-T is only compatible with one column group."
+msgstr "فرمت SAF-T تنها با یک گروه ستون سازگار است."
+
+#. module: account_saft
+#. odoo-python
+#: code:addons/account_saft/models/account_general_ledger.py:0
+#, python-format
+msgid "Some partners are missing at least one address (Zip/City)."
+msgstr "اطلاعات نشانی (کدپستی/شهر) برخی از شرکا ناقص است."
+
+#. module: account_saft
+#. odoo-python
+#: code:addons/account_saft/models/account_general_ledger.py:0
+#, python-format
+msgid "View Partners"
+msgstr "مشاهده شرکا"
+
+#. module: account_saft
+#. odoo-python
+#: code:addons/account_saft/models/account_general_ledger.py:0
+#, python-format
+msgid "the Company ID"
+msgstr "شناسه شرکت"
+
+#. module: account_saft
+#. odoo-python
+#: code:addons/account_saft/models/account_general_ledger.py:0
+#, python-format
+msgid "the city or zip code"
+msgstr "شهر یا کدپستی"
+
+#. module: account_saft
+#. odoo-python
+#: code:addons/account_saft/models/account_general_ledger.py:0
+#, python-format
+msgid "the phone or mobile number"
+msgstr "شماره تلفن ثابت یا همراه"
+
+#. module: account_saft
+#. odoo-javascript
+#: code:addons/account_saft/static/src/components/general_ledger/filters/warnings.xml:0
+#, python-format
+msgid "your company"
+msgstr "شرکت شما"

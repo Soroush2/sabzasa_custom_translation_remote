@@ -1,0 +1,27 @@
+#. module: account_asset_fleet
+#. odoo-python
+#: code:addons/account_asset_fleet/models/account_asset.py:0
+#, python-format
+msgid "All the lines should be from the same vehicle"
+msgstr "تمام سطرها باید مربوط به یک خودروی واحد باشند."
+
+#. module: account_asset_fleet
+#: model:ir.model,name:account_asset_fleet.model_account_asset
+msgid "Asset/Revenue Recognition"
+msgstr "شناسایی دارایی/درآمد"
+
+#. module: account_asset_fleet
+#: model:ir.model,name:account_asset_fleet.model_account_move
+msgid "Journal Entry"
+msgstr "سند حسابداری"
+
+#. module: account_asset_fleet
+#: model:ir.model,name:account_asset_fleet.model_account_move_line
+msgid "Journal Item"
+msgstr "سطر سند حسابداری"
+
+#. module: account_asset_fleet
+#: model:ir.model.fields,field_description:account_asset_fleet.field_account_asset__vehicle_id
+#: model_terms:ir.ui.view,arch_db:account_asset_fleet.view_account_asset_fleet_form
+msgid "Vehicle"
+msgstr "خودرو"

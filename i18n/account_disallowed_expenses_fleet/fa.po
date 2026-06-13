@@ -1,0 +1,126 @@
+#. module: account_disallowed_expenses_fleet
+#. odoo-python
+#: code:addons/account_disallowed_expenses_fleet/report/account_disallowed_expenses_report.py:0
+#, python-format
+msgid "Accounts missing a disallowed expense category"
+msgstr "حساب‌های فاقد دسته هزینه‌های مردودشده"
+
+#. module: account_disallowed_expenses_fleet
+#: model:ir.model.fields,field_description:account_disallowed_expenses_fleet.field_fleet_disallowed_expenses_rate__company_id
+msgid "Company"
+msgstr "شرکت"
+
+#. module: account_disallowed_expenses_fleet
+#: model:ir.model.fields,field_description:account_disallowed_expenses_fleet.field_fleet_disallowed_expenses_rate__create_uid
+msgid "Created by"
+msgstr "ایجاد شده توسط"
+
+#. module: account_disallowed_expenses_fleet
+#: model:ir.model.fields,field_description:account_disallowed_expenses_fleet.field_fleet_disallowed_expenses_rate__create_date
+msgid "Created on"
+msgstr "ایجادشده در"
+
+#. module: account_disallowed_expenses_fleet
+#: model:ir.model,name:account_disallowed_expenses_fleet.model_account_deferred_report_handler
+msgid "Deferred Expense Report Custom Handler"
+msgstr "کنترل‌کننده اختصاصی گزارش هزینه‌های معوق"
+
+#. module: account_disallowed_expenses_fleet
+#: model:ir.model,name:account_disallowed_expenses_fleet.model_account_disallowed_expenses_category
+msgid "Disallowed Expenses Category"
+msgstr "دسته هزینه‌های مردودشده"
+
+#. module: account_disallowed_expenses_fleet
+#: model:ir.model,name:account_disallowed_expenses_fleet.model_account_disallowed_expenses_fleet_report_handler
+msgid "Disallowed Expenses Fleet Custom Handler"
+msgstr "کنترل‌کننده اختصاصی هزینه‌های مردودشده ناوگان"
+
+#. module: account_disallowed_expenses_fleet
+#: model:ir.model.fields,field_description:account_disallowed_expenses_fleet.field_fleet_vehicle__rate_ids
+#: model_terms:ir.ui.view,arch_db:account_disallowed_expenses_fleet.fleet_vehicle_view_form
+msgid "Disallowed Expenses Rate"
+msgstr "نرخ هزینه‌های مردودشده"
+
+#. module: account_disallowed_expenses_fleet
+#: model:ir.model.fields,field_description:account_disallowed_expenses_fleet.field_fleet_disallowed_expenses_rate__display_name
+msgid "Display Name"
+msgstr "نام نمایش داده شده"
+
+#. module: account_disallowed_expenses_fleet
+#: model:ir.model.fields,field_description:account_disallowed_expenses_fleet.field_fleet_disallowed_expenses_rate__id
+msgid "ID"
+msgstr "شناسه"
+
+#. module: account_disallowed_expenses_fleet
+#. odoo-javascript
+#: code:addons/account_disallowed_expenses_fleet/static/src/components/disallowed_expenses_report/warnings.xml:0
+#, python-format
+msgid "It looks like Journal Items concerning vehicles are missing. Please check if"
+msgstr "به نظر می‌رسد آیتم‌های دفتر روزنامه مرتبط با وسایل نقلیه یافت نشدند. لطفاً بررسی کنید که آیا"
+
+#. module: account_disallowed_expenses_fleet
+#: model:ir.model,name:account_disallowed_expenses_fleet.model_account_move_line
+msgid "Journal Item"
+msgstr "آیتم دفتر روزنامه"
+
+#. module: account_disallowed_expenses_fleet
+#: model:ir.model.fields,field_description:account_disallowed_expenses_fleet.field_fleet_disallowed_expenses_rate__write_uid
+msgid "Last Updated by"
+msgstr "آخرین بروزرسانی توسط"
+
+#. module: account_disallowed_expenses_fleet
+#: model:ir.model.fields,field_description:account_disallowed_expenses_fleet.field_fleet_disallowed_expenses_rate__write_date
+msgid "Last Updated on"
+msgstr "آخرین بروزرسانی در"
+
+#. module: account_disallowed_expenses_fleet
+#: model:ir.model,name:account_disallowed_expenses_fleet.model_bank_rec_widget_line
+msgid "Line of the bank reconciliation widget"
+msgstr "سطر ابزارک تطبیق بانکی"
+
+#. module: account_disallowed_expenses_fleet
+#: model:ir.model.fields,field_description:account_disallowed_expenses_fleet.field_account_disallowed_expenses_category__car_category
+msgid "Make Vehicle Required"
+msgstr "اجباری کردن وسیله نقلیه"
+
+#. module: account_disallowed_expenses_fleet
+#: model:ir.model.fields,field_description:account_disallowed_expenses_fleet.field_fleet_disallowed_expenses_rate__date_from
+msgid "Start Date"
+msgstr "تاریخ آغاز"
+
+#. module: account_disallowed_expenses_fleet
+#: model:ir.model.fields,help:account_disallowed_expenses_fleet.field_account_disallowed_expenses_category__car_category
+msgid "The vehicle becomes mandatory while booking any account move."
+msgstr "هنگام ثبت هر سند حسابداری، انتخاب وسیله نقلیه اجباری است."
+
+#. module: account_disallowed_expenses_fleet
+#: model:ir.model,name:account_disallowed_expenses_fleet.model_fleet_vehicle
+#: model:ir.model.fields,field_description:account_disallowed_expenses_fleet.field_fleet_disallowed_expenses_rate__vehicle_id
+msgid "Vehicle"
+msgstr "وسیله نقلیه"
+
+#. module: account_disallowed_expenses_fleet
+#: model:ir.model,name:account_disallowed_expenses_fleet.model_fleet_disallowed_expenses_rate
+msgid "Vehicle Disallowed Expenses Rate"
+msgstr "نرخ هزینه‌های مردودشده وسیله نقلیه"
+
+#. module: account_disallowed_expenses_fleet
+#. odoo-javascript
+#: code:addons/account_disallowed_expenses_fleet/static/src/components/disallowed_expenses_report/filter_extra_options.xml:0
+#, python-format
+msgid "Vehicle Split"
+msgstr "تقسیم‌بندی وسایل نقلیه"
+
+#. module: account_disallowed_expenses_fleet
+#. odoo-javascript
+#: code:addons/account_disallowed_expenses_fleet/static/src/components/disallowed_expenses_report/warnings.xml:0
+#, python-format
+msgid "need a Disallowed Expense Category."
+msgstr "به یک دسته هزینه‌های مردودشده نیاز دارند."
+
+#. module: account_disallowed_expenses_fleet
+#. odoo-javascript
+#: code:addons/account_disallowed_expenses_fleet/static/src/components/disallowed_expenses_report/warnings.xml:0
+#, python-format
+msgid "these accounts"
+msgstr "این حساب‌ها"

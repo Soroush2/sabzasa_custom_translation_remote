@@ -1,0 +1,101 @@
+#. module: account_peppol_advanced_fields
+#: model:ir.model.fields,help:account_peppol_advanced_fields.field_account_bank_statement_line__peppol_additional_document_reference
+#: model:ir.model.fields,help:account_peppol_advanced_fields.field_account_move__peppol_additional_document_reference
+msgid ""
+"A reference to an additional supporting document. Only one document can be "
+"referenced."
+msgstr ""
+"ارجاعی به یک سند پشتیبان اضافی. تنها یک سند می‌تواند به‌عنوان مرجع ثبت شود."
+
+#. module: account_peppol_advanced_fields
+#: model:ir.model.fields,help:account_peppol_advanced_fields.field_account_bank_statement_line__peppol_contract_document_reference
+#: model:ir.model.fields,help:account_peppol_advanced_fields.field_account_move__peppol_contract_document_reference
+msgid "A reference to the contract document."
+msgstr "ارجاعی به سند قرارداد."
+
+#. module: account_peppol_advanced_fields
+#: model:ir.model.fields,help:account_peppol_advanced_fields.field_account_bank_statement_line__peppol_despatch_document_reference
+#: model:ir.model.fields,help:account_peppol_advanced_fields.field_account_move__peppol_despatch_document_reference
+msgid "A reference to the despatch document."
+msgstr "ارجاعی به سند ارسال کالا."
+
+#. module: account_peppol_advanced_fields
+#: model:ir.model.fields,help:account_peppol_advanced_fields.field_account_bank_statement_line__peppol_originator_document_reference
+#: model:ir.model.fields,help:account_peppol_advanced_fields.field_account_move__peppol_originator_document_reference
+msgid "A reference to the document that originated the order."
+msgstr "ارجاعی به سندی که سفارش از آن ایجاد شده است."
+
+#. module: account_peppol_advanced_fields
+#: model:ir.model.fields,help:account_peppol_advanced_fields.field_account_bank_statement_line__peppol_project_reference
+#: model:ir.model.fields,help:account_peppol_advanced_fields.field_account_move__peppol_project_reference
+msgid "A reference to the project."
+msgstr "ارجاعی به پروژه."
+
+#. module: account_peppol_advanced_fields
+#: model:ir.model.fields,help:account_peppol_advanced_fields.field_account_bank_statement_line__peppol_accounting_cost
+#: model:ir.model.fields,help:account_peppol_advanced_fields.field_account_move__peppol_accounting_cost
+msgid "A textual description or a code to identify the accounting cost."
+msgstr "یک توضیح متنی یا کد برای شناسایی هزینه حسابداری."
+
+#. module: account_peppol_advanced_fields
+#: model:ir.model.fields,field_description:account_peppol_advanced_fields.field_account_move__display_name
+msgid "Display Name"
+msgstr "نام نمایشی"
+
+#. module: account_peppol_advanced_fields
+#: model:ir.model.fields,field_description:account_peppol_advanced_fields.field_account_move__id
+msgid "ID"
+msgstr "شناسه"
+
+#. module: account_peppol_advanced_fields
+#: model:ir.model,name:account_peppol_advanced_fields.model_account_move
+msgid "Journal Entry"
+msgstr "سند حسابداری"
+
+#. module: account_peppol_advanced_fields
+#: model:ir.model.fields,help:account_peppol_advanced_fields.field_account_bank_statement_line__peppol_delivery_location_id
+#: model:ir.model.fields,help:account_peppol_advanced_fields.field_account_move__peppol_delivery_location_id
+msgid "The Global Location Number (GLN) of the delivery location."
+msgstr "شماره جهانی موقعیت مکانی (GLN) محل تحویل."
+
+#. module: account_peppol_advanced_fields
+#: model:ir.model.fields,field_description:account_peppol_advanced_fields.field_account_bank_statement_line__peppol_accounting_cost
+#: model:ir.model.fields,field_description:account_peppol_advanced_fields.field_account_move__peppol_accounting_cost
+msgid "[DEPRECATED] Accounting Cost"
+msgstr "[منسوخ] هزینه حسابداری"
+
+#. module: account_peppol_advanced_fields
+#: model:ir.model.fields,field_description:account_peppol_advanced_fields.field_account_bank_statement_line__peppol_additional_document_reference
+#: model:ir.model.fields,field_description:account_peppol_advanced_fields.field_account_move__peppol_additional_document_reference
+msgid "[DEPRECATED] Additional Document Reference"
+msgstr "[منسوخ] مرجع سند اضافی"
+
+#. module: account_peppol_advanced_fields
+#: model:ir.model.fields,field_description:account_peppol_advanced_fields.field_account_bank_statement_line__peppol_contract_document_reference
+#: model:ir.model.fields,field_description:account_peppol_advanced_fields.field_account_move__peppol_contract_document_reference
+msgid "[DEPRECATED] Contract Document Reference"
+msgstr "[منسوخ] مرجع سند قرارداد"
+
+#. module: account_peppol_advanced_fields
+#: model:ir.model.fields,field_description:account_peppol_advanced_fields.field_account_bank_statement_line__peppol_delivery_location_id
+#: model:ir.model.fields,field_description:account_peppol_advanced_fields.field_account_move__peppol_delivery_location_id
+msgid "[DEPRECATED] Delivery Location GLN"
+msgstr "[منسوخ] شماره GLN محل تحویل"
+
+#. module: account_peppol_advanced_fields
+#: model:ir.model.fields,field_description:account_peppol_advanced_fields.field_account_bank_statement_line__peppol_despatch_document_reference
+#: model:ir.model.fields,field_description:account_peppol_advanced_fields.field_account_move__peppol_despatch_document_reference
+msgid "[DEPRECATED] Despatch Document Reference"
+msgstr "[منسوخ] مرجع سند ارسال"
+
+#. module: account_peppol_advanced_fields
+#: model:ir.model.fields,field_description:account_peppol_advanced_fields.field_account_bank_statement_line__peppol_originator_document_reference
+#: model:ir.model.fields,field_description:account_peppol_advanced_fields.field_account_move__peppol_originator_document_reference
+msgid "[DEPRECATED] Originator Document Reference"
+msgstr "[منسوخ] مرجع سند ایجادکننده"
+
+#. module: account_peppol_advanced_fields
+#: model:ir.model.fields,field_description:account_peppol_advanced_fields.field_account_bank_statement_line__peppol_project_reference
+#: model:ir.model.fields,field_description:account_peppol_advanced_fields.field_account_move__peppol_project_reference
+msgid "[DEPRECATED] Project Reference"
+msgstr "[منسوخ] مرجع پروژه"

@@ -1,0 +1,652 @@
+#. module: account_intrastat
+#: model:ir.model.fields.selection,name:account_intrastat.selection__account_intrastat_code__supplementary_unit__1_000_kwh
+#: model:ir.model.fields.selection,name:account_intrastat.selection__product_template__intrastat_supplementary_unit__1_000_kwh
+msgid "1 000 kWh"
+msgstr "۱ ۰۰۰ کیلووات‌ساعت"
+
+#. module: account_intrastat
+#: model:ir.model.fields.selection,name:account_intrastat.selection__account_intrastat_code__supplementary_unit__1_000_m3
+#: model:ir.model.fields.selection,name:account_intrastat.selection__product_template__intrastat_supplementary_unit__1_000_m3
+msgid "1 000 m3"
+msgstr "۱ ۰۰۰ مترمکعب"
+
+#. module: account_intrastat
+#: model:ir.model.fields.selection,name:account_intrastat.selection__account_intrastat_code__supplementary_unit__1_000_p/st
+#: model:ir.model.fields.selection,name:account_intrastat.selection__product_template__intrastat_supplementary_unit__1_000_p/st
+msgid "1 000 p/st"
+msgstr "۱ ۰۰۰ عدد"
+
+#. module: account_intrastat
+#: model:ir.model.fields.selection,name:account_intrastat.selection__account_intrastat_code__supplementary_unit__100_p/st
+#: model:ir.model.fields.selection,name:account_intrastat.selection__product_template__intrastat_supplementary_unit__100_p/st
+msgid "100 p/st"
+msgstr "۱۰۰ عدد"
+
+#. module: account_intrastat
+#: model_terms:ir.ui.view,arch_db:account_intrastat.account_move_line_tree_view_account_intrastat_transaction_codes
+msgid "Account move line"
+msgstr "ردیف سند حسابداری"
+
+#. module: account_intrastat
+#: model_terms:ir.ui.view,arch_db:account_intrastat.view_intrastat_code_search
+msgid "Active"
+msgstr "فعال"
+
+#. module: account_intrastat
+#. odoo-python
+#: code:addons/account_intrastat/models/account_intrastat_report.py:0
+#, python-format
+msgid "Arrival"
+msgstr "ورود"
+
+#. module: account_intrastat
+#: model_terms:ir.ui.view,arch_db:account_intrastat.invoice_form_inherit_account_intrastat
+msgid "Arrival country"
+msgstr "کشور ورود"
+
+#. module: account_intrastat
+#: model_terms:ir.ui.view,arch_db:account_intrastat.view_intrastat_code_search
+msgid "By country"
+msgstr "بر اساس کشور"
+
+#. module: account_intrastat
+#: model_terms:ir.ui.view,arch_db:account_intrastat.view_intrastat_code_search
+msgid "By type"
+msgstr "بر اساس نوع"
+
+#. module: account_intrastat
+#. odoo-javascript
+#: code:addons/account_intrastat/static/src/components/intrastat_report/warnings.xml:0
+#, python-format
+msgid "Check the expired"
+msgstr "بررسی موارد منقضی شده"
+
+#. module: account_intrastat
+#. odoo-javascript
+#: code:addons/account_intrastat/static/src/components/intrastat_report/warnings.xml:0
+#, python-format
+msgid "Check the premature"
+msgstr "بررسی موارد زودهنگام"
+
+#. module: account_intrastat
+#: model:account.report.column,name:account_intrastat.intrastat_report_column_commodity_code
+#: model:ir.model.fields.selection,name:account_intrastat.selection__account_intrastat_code__type__commodity
+#: model_terms:ir.ui.view,arch_db:account_intrastat.view_intrastat_code_search
+msgid "Commodity"
+msgstr "کالا"
+
+#. module: account_intrastat
+#: model:ir.model.fields,field_description:account_intrastat.field_product_template__intrastat_code_id
+#: model_terms:ir.ui.view,arch_db:account_intrastat.product_product_tree_view_account_intrastat_supplementary_unit
+#: model_terms:ir.ui.view,arch_db:account_intrastat.product_product_tree_view_account_intrastat_weight
+msgid "Commodity Code"
+msgstr "کد کالا"
+
+#. module: account_intrastat
+#: model:ir.model,name:account_intrastat.model_res_company
+msgid "Companies"
+msgstr "شرکت‌ها"
+
+#. module: account_intrastat
+#: model:ir.model.fields,field_description:account_intrastat.field_res_config_settings__company_country_id
+msgid "Company country"
+msgstr "کشور شرکت"
+
+#. module: account_intrastat
+#: model:ir.model,name:account_intrastat.model_res_config_settings
+msgid "Config Settings"
+msgstr "تنظیمات پیکربندی"
+
+#. module: account_intrastat
+#: model:account.report.column,name:account_intrastat.intrastat_report_column_country_code
+#: model:ir.model,name:account_intrastat.model_res_country
+msgid "Country"
+msgstr "کشور"
+
+#. module: account_intrastat
+#: model:ir.model.fields,field_description:account_intrastat.field_product_product__intrastat_origin_country_id
+#: model:ir.model.fields,field_description:account_intrastat.field_product_template__intrastat_origin_country_id
+msgid "Country of Origin"
+msgstr "کشور مبدأ"
+
+#. module: account_intrastat
+#: model:ir.model.fields,field_description:account_intrastat.field_res_company__intrastat_default_invoice_transaction_code_id
+#: model:ir.model.fields,field_description:account_intrastat.field_res_config_settings__intrastat_default_invoice_transaction_code_id
+msgid "Default invoice transaction code"
+msgstr "کد تراکنش پیش‌فرض فاکتور"
+
+#. module: account_intrastat
+#: model:ir.model.fields,field_description:account_intrastat.field_res_company__intrastat_default_refund_transaction_code_id
+#: model:ir.model.fields,field_description:account_intrastat.field_res_config_settings__intrastat_default_refund_transaction_code_id
+msgid "Default refund transaction code"
+msgstr "کد تراکنش پیش‌فرض بازپرداخت"
+
+#. module: account_intrastat
+#: model:ir.model.fields,field_description:account_intrastat.field_res_company__intrastat_transport_mode_id
+msgid "Default transport mode"
+msgstr "روش حمل و نقل پیش‌فرض"
+
+#. module: account_intrastat
+#. odoo-python
+#: code:addons/account_intrastat/models/account_intrastat_report.py:0
+#, python-format
+msgid "Dispatch"
+msgstr "ارسال"
+
+#. module: account_intrastat
+#. odoo-javascript
+#: code:addons/account_intrastat/static/src/components/intrastat_report/filters/filter_intrastat_options.xml:0
+#, python-format
+msgid "Extended Mode"
+msgstr "حالت پیشرفته"
+
+#. module: account_intrastat
+#. odoo-javascript
+#: code:addons/account_intrastat/static/src/components/intrastat_report/filters/filter_intrastat_options.xml:0
+#, python-format
+msgid "Grouped"
+msgstr "گروه‌بندی شده"
+
+#. module: account_intrastat
+#: model:account.report.column,name:account_intrastat.intrastat_report_column_services_value
+msgid "In Currency"
+msgstr "به ارز"
+
+#. module: account_intrastat
+#: model:account.report.column,name:account_intrastat.intrastat_report_column_incoterm_code
+msgid "Incoterm"
+msgstr "اینکوترمز"
+
+#. module: account_intrastat
+#: model:ir.model.fields,field_description:account_intrastat.field_account_move_line__intrastat_transaction_id
+#: model_terms:ir.ui.view,arch_db:account_intrastat.invoice_form_inherit_account_intrastat
+#: model_terms:ir.ui.view,arch_db:account_intrastat.product_product_form_view_inherit_account_intrastat
+#: model_terms:ir.ui.view,arch_db:account_intrastat.product_template_form_view_inherit_account_intrastat
+msgid "Intrastat"
+msgstr "اینتراستات"
+
+#. module: account_intrastat
+#: model:account.report,name:account_intrastat.intrastat_report
+msgid "Intrastat (Goods)"
+msgstr "اینتراستات (کالاها)"
+
+#. module: account_intrastat
+#: model:ir.actions.act_window,name:account_intrastat.action_report_intrastat_code_tree
+#: model:ir.model,name:account_intrastat.model_account_intrastat_code
+#: model:ir.model.fields,field_description:account_intrastat.field_product_product__intrastat_code_id
+#: model:ir.ui.menu,name:account_intrastat.menu_report_intrastat_code
+#: model_terms:ir.ui.view,arch_db:account_intrastat.view_report_intrastat_code_form
+msgid "Intrastat Code"
+msgstr "کد اینتراستات"
+
+#. module: account_intrastat
+#: model:ir.model.fields,field_description:account_intrastat.field_product_product__intrastat_code_domain
+#: model:ir.model.fields,field_description:account_intrastat.field_product_template__intrastat_code_domain
+msgid "Intrastat Code Domain"
+msgstr "دامنه کد اینتراستات"
+
+#. module: account_intrastat
+#: model:ir.model.fields,field_description:account_intrastat.field_account_bank_statement_line__intrastat_country_id
+#: model:ir.model.fields,field_description:account_intrastat.field_account_move__intrastat_country_id
+#: model:ir.model.fields,field_description:account_intrastat.field_account_payment__intrastat_country_id
+msgid "Intrastat Country"
+msgstr "کشور اینتراستات"
+
+#. module: account_intrastat
+#: model:ir.actions.client,name:account_intrastat.action_account_report_intrastat
+#: model:ir.ui.menu,name:account_intrastat.menu_action_account_report_intrastat
+msgid "Intrastat Report"
+msgstr "گزارش اینتراستات"
+
+#. module: account_intrastat
+#: model:ir.model,name:account_intrastat.model_account_intrastat_report_handler
+msgid "Intrastat Report Custom Handler"
+msgstr "پردازنده سفارشی گزارش اینتراستات"
+
+#. module: account_intrastat
+#: model:ir.model.fields,field_description:account_intrastat.field_product_template__intrastat_supplementary_unit
+msgid "Intrastat Supplementary Unit"
+msgstr "واحد تکمیلی اینتراستات"
+
+#. module: account_intrastat
+#: model:ir.model.fields,field_description:account_intrastat.field_product_template__intrastat_supplementary_unit_amount
+msgid "Intrastat Supplementary Unit Amount"
+msgstr "مقدار واحد تکمیلی اینتراستات"
+
+#. module: account_intrastat
+#: model:ir.model.fields,field_description:account_intrastat.field_account_bank_statement_line__intrastat_transport_mode_id
+#: model:ir.model.fields,field_description:account_intrastat.field_account_move__intrastat_transport_mode_id
+#: model:ir.model.fields,field_description:account_intrastat.field_account_payment__intrastat_transport_mode_id
+msgid "Intrastat Transport Mode"
+msgstr "روش حمل و نقل اینتراستات"
+
+#. module: account_intrastat
+#: model_terms:ir.ui.view,arch_db:account_intrastat.view_report_intrastat_code_tree
+msgid "Intrastat code"
+msgstr "کد اینتراستات"
+
+#. module: account_intrastat
+#: model:ir.model.fields,help:account_intrastat.field_account_bank_statement_line__intrastat_country_id
+#: model:ir.model.fields,help:account_intrastat.field_account_move__intrastat_country_id
+#: model:ir.model.fields,help:account_intrastat.field_account_payment__intrastat_country_id
+msgid "Intrastat country, arrival for sales, dispatch for purchases"
+msgstr "کشور اینتراستات، ورود برای فروش، ارسال برای خرید"
+
+#. module: account_intrastat
+#: model:ir.model.fields,field_description:account_intrastat.field_res_country__intrastat
+msgid "Intrastat member"
+msgstr "عضو اینتراستات"
+
+#. module: account_intrastat
+#: model:ir.model.fields,field_description:account_intrastat.field_res_company__intrastat_region_id
+msgid "Intrastat region"
+msgstr "منطقه اینتراستات"
+
+#. module: account_intrastat
+#: model_terms:ir.ui.view,arch_db:account_intrastat.account_move_line_tree_view_account_intrastat_transaction_codes
+msgid "Intrastat transaction code"
+msgstr "کد تراکنش اینتراستات"
+
+#. module: account_intrastat
+#. odoo-python
+#: code:addons/account_intrastat/models/account_intrastat_report.py:0
+#, python-format
+msgid "Invalid commodity intrastat code products."
+msgstr "محصولات دارای کد کالای اینتراستات نامعتبر."
+
+#. module: account_intrastat
+#. odoo-python
+#: code:addons/account_intrastat/models/account_intrastat_report.py:0
+#, python-format
+msgid "Invalid transaction intrastat code entries."
+msgstr "سندهای دارای کد تراکنش اینتراستات نامعتبر."
+
+#. module: account_intrastat
+#: model:ir.model,name:account_intrastat.model_account_move
+msgid "Journal Entry"
+msgstr "سند حسابداری"
+
+#. module: account_intrastat
+#: model:ir.model,name:account_intrastat.model_account_move_line
+msgid "Journal Item"
+msgstr "ردیف سند حسابداری"
+
+#. module: account_intrastat
+#: model:res.country,name:account_intrastat.xi
+msgid "Northern Ireland"
+msgstr "ایرلند شمالی"
+
+#. module: account_intrastat
+#. odoo-javascript
+#: code:addons/account_intrastat/static/src/components/intrastat_report/filters/filter_intrastat_partner.xml:0
+#, python-format
+msgid "Only with VAT numbers"
+msgstr "فقط دارای شماره مالیات بر ارزش افزوده"
+
+#. module: account_intrastat
+#. odoo-javascript
+#: code:addons/account_intrastat/static/src/components/intrastat_report/filters/filter_intrastat_options.xml:0
+#, python-format
+msgid "Options:"
+msgstr "گزینه‌ها:"
+
+#. module: account_intrastat
+#: model_terms:ir.ui.view,arch_db:account_intrastat.report_invoice_document_intrastat_2019
+msgid "Origin"
+msgstr "منبع"
+
+#. module: account_intrastat
+#: model:account.report.column,name:account_intrastat.intrastat_report_column_product_origin_country
+msgid "Origin Country"
+msgstr "کشور مبدأ"
+
+#. module: account_intrastat
+#: model:account.report.column,name:account_intrastat.intrastat_report_column_partner_vat
+msgid "Partner VAT"
+msgstr "شماره مالیات بر ارزش افزوده طرف حساب"
+
+#. module: account_intrastat
+#. odoo-javascript
+#: code:addons/account_intrastat/static/src/components/intrastat_report/filters/filter_intrastat_partner.xml:0
+#, python-format
+msgid "Partners:"
+msgstr "طرف‌های حساب:"
+
+#. module: account_intrastat
+#: model:ir.model,name:account_intrastat.model_product_template
+#: model_terms:ir.ui.view,arch_db:account_intrastat.product_product_tree_view_account_intrastat
+#: model_terms:ir.ui.view,arch_db:account_intrastat.product_product_tree_view_account_intrastat_weight
+msgid "Product"
+msgstr "محصول"
+
+#. module: account_intrastat
+#: model:ir.model.fields,field_description:account_intrastat.field_account_move_line__intrastat_product_origin_country_id
+msgid "Product Country"
+msgstr "کشور محصول"
+
+#. module: account_intrastat
+#: model:ir.model,name:account_intrastat.model_product_product
+msgid "Product Variant"
+msgstr "نوع محصول"
+
+#. module: account_intrastat
+#: model:account.report.column,name:account_intrastat.intrastat_report_column_region_code
+#: model:ir.model.fields.selection,name:account_intrastat.selection__account_intrastat_code__type__region
+#: model_terms:ir.ui.view,arch_db:account_intrastat.view_intrastat_code_search
+msgid "Region"
+msgstr "منطقه"
+
+#. module: account_intrastat
+#. odoo-javascript
+#: code:addons/account_intrastat/static/src/components/intrastat_report/warnings.xml:0
+#, python-format
+msgid "Some lines have expired intrastat"
+msgstr "برخی ردیف‌ها دارای اینتراستات منقضی شده هستند"
+
+#. module: account_intrastat
+#. odoo-javascript
+#: code:addons/account_intrastat/static/src/components/intrastat_report/warnings.xml:0
+#, python-format
+msgid "Some lines have premature intrastat"
+msgstr "برخی ردیف‌ها دارای اینتراستات زودهنگام هستند"
+
+#. module: account_intrastat
+#. odoo-javascript
+#: code:addons/account_intrastat/static/src/components/intrastat_report/warnings.xml:0
+#, python-format
+msgid "Some lines have undefined"
+msgstr "برخی ردیف‌ها تعریف نشده دارند"
+
+#. module: account_intrastat
+#. odoo-javascript
+#: code:addons/account_intrastat/static/src/components/intrastat_report/warnings.xml:0
+#: code:addons/account_intrastat/static/src/components/intrastat_report/warnings.xml:0
+#: code:addons/account_intrastat/static/src/components/intrastat_report/warnings.xml:0
+#, python-format
+msgid "Some products have undefined"
+msgstr "برخی محصولات تعریف نشده دارند"
+
+#. module: account_intrastat
+#: model:ir.model.fields,field_description:account_intrastat.field_product_product__intrastat_supplementary_unit
+#: model_terms:ir.ui.view,arch_db:account_intrastat.view_intrastat_code_search
+msgid "Supplementary Unit"
+msgstr "واحد تکمیلی"
+
+#. module: account_intrastat
+#: model:account.report.column,name:account_intrastat.intrastat_report_column_supplementary_units
+#: model:ir.model.fields,field_description:account_intrastat.field_product_product__intrastat_supplementary_unit_amount
+msgid "Supplementary Units"
+msgstr "واحدهای تکمیلی"
+
+#. module: account_intrastat
+#: model_terms:ir.ui.view,arch_db:account_intrastat.product_product_tree_view_account_intrastat_supplementary_unit
+msgid "Supplementary Units per Product"
+msgstr "واحدهای تکمیلی به ازای هر محصول"
+
+#. module: account_intrastat
+#: model:account.report.column,name:account_intrastat.intrastat_report_column_system
+msgid "System"
+msgstr "سیستم"
+
+#. module: account_intrastat
+#: model:ir.model.fields.selection,name:account_intrastat.selection__product_template__intrastat_supplementary_unit__tj
+msgid "TJ"
+msgstr "تراژول"
+
+#. module: account_intrastat
+#: model:ir.model.fields,help:account_intrastat.field_res_config_settings__company_country_id
+msgid "The country to use the tax reports from for this company"
+msgstr "کشوری که گزارشات مالیاتی برای این شرکت باید از آن استفاده شود"
+
+#. module: account_intrastat
+#. odoo-python
+#: code:addons/account_intrastat/models/account_intrastat_report.py:0
+#, python-format
+msgid "The date range must be a full month"
+msgstr "بازه تاریخ باید یک ماه کامل باشد"
+
+#. module: account_intrastat
+#. odoo-python
+#: code:addons/account_intrastat/models/account_intrastat_report.py:0
+#, python-format
+msgid "The date range must be a full month or a full quarter."
+msgstr "بازه تاریخ باید یک ماه کامل یا یک فصل کامل باشد."
+
+#. module: account_intrastat
+#: model:ir.model.fields,help:account_intrastat.field_product_product__intrastat_supplementary_unit_amount
+#: model:ir.model.fields,help:account_intrastat.field_product_template__intrastat_supplementary_unit_amount
+msgid "The number of supplementary units per product quantity."
+msgstr "تعداد واحدهای تکمیلی به ازای مقدار محصول."
+
+#. module: account_intrastat
+#. odoo-python
+#: code:addons/account_intrastat/models/account_intrastat_report.py:0
+#, python-format
+msgid "Total"
+msgstr "کل"
+
+#. module: account_intrastat
+#: model:account.report.column,name:account_intrastat.intrastat_report_column_transaction_code
+#: model:ir.model.fields.selection,name:account_intrastat.selection__account_intrastat_code__type__transaction
+#: model_terms:ir.ui.view,arch_db:account_intrastat.view_intrastat_code_search
+msgid "Transaction"
+msgstr "تراکنش"
+
+#. module: account_intrastat
+#: model:account.report.column,name:account_intrastat.intrastat_report_column_transport_code
+#: model_terms:ir.ui.view,arch_db:account_intrastat.view_intrastat_code_search
+msgid "Transport"
+msgstr "حمل و نقل"
+
+#. module: account_intrastat
+#: model:ir.model.constraint,message:account_intrastat.constraint_account_intrastat_code_intrastat_region_code_unique
+msgid "Triplet code/type/country_id must be unique."
+msgstr "سه‌تایی کد/نوع/کشور باید یکتا باشد."
+
+#. module: account_intrastat
+#. odoo-javascript
+#: code:addons/account_intrastat/static/src/components/intrastat_report/filters/filter_intrastat_type.xml:0
+#, python-format
+msgid "Types:"
+msgstr "انواع:"
+
+#. module: account_intrastat
+#. odoo-python
+#: code:addons/account_intrastat/models/account_intrastat_report.py:0
+#, python-format
+msgid "Undefined supplementary unit products."
+msgstr "محصولات دارای واحد تکمیلی تعریف نشده."
+
+#. module: account_intrastat
+#. odoo-python
+#: code:addons/account_intrastat/models/account_intrastat_report.py:0
+#, python-format
+msgid "Undefined weight products."
+msgstr "محصولات دارای وزن تعریف نشده."
+
+#. module: account_intrastat
+#: model:account.report.column,name:account_intrastat.intrastat_report_column_value
+msgid "Value"
+msgstr "مقدار"
+
+#. module: account_intrastat
+#: model:account.report.column,name:account_intrastat.intrastat_report_column_weight
+msgid "Weight"
+msgstr "وزن"
+
+#. module: account_intrastat
+#: model:ir.model.fields.selection,name:account_intrastat.selection__account_intrastat_code__supplementary_unit__c/k
+#: model:ir.model.fields.selection,name:account_intrastat.selection__product_template__intrastat_supplementary_unit__c/k
+msgid "c/k"
+msgstr "صد/کیلو"
+
+#. module: account_intrastat
+#: model:ir.model.fields.selection,name:account_intrastat.selection__account_intrastat_code__supplementary_unit__ce/el
+#: model:ir.model.fields.selection,name:account_intrastat.selection__product_template__intrastat_supplementary_unit__ce/el
+msgid "ce/el"
+msgstr "ce/el"
+
+#. module: account_intrastat
+#. odoo-javascript
+#: code:addons/account_intrastat/static/src/components/intrastat_report/warnings.xml:0
+#, python-format
+msgid "commodity codes"
+msgstr "کدهای کالا"
+
+#. module: account_intrastat
+#: model:ir.model.fields.selection,name:account_intrastat.selection__account_intrastat_code__supplementary_unit__ct/l
+#: model:ir.model.fields.selection,name:account_intrastat.selection__product_template__intrastat_supplementary_unit__ct/l
+msgid "ct/l"
+msgstr "ct/l"
+
+#. module: account_intrastat
+#: model:ir.model.fields.selection,name:account_intrastat.selection__account_intrastat_code__supplementary_unit__gi_f_/_s
+#: model:ir.model.fields.selection,name:account_intrastat.selection__product_template__intrastat_supplementary_unit__gi_f_/_s
+msgid "gi F / S"
+msgstr "گیگاژول F / S"
+
+#. module: account_intrastat
+#: model:ir.model.fields.selection,name:account_intrastat.selection__account_intrastat_code__supplementary_unit__kg_90_%_sdt
+#: model:ir.model.fields.selection,name:account_intrastat.selection__product_template__intrastat_supplementary_unit__kg_90_%_sdt
+msgid "kg 90 % sdt"
+msgstr "کیلوگرم ۹۰ درصد ماده خشک"
+
+#. module: account_intrastat
+#: model:ir.model.fields.selection,name:account_intrastat.selection__account_intrastat_code__supplementary_unit__kg_h2o2
+#: model:ir.model.fields.selection,name:account_intrastat.selection__product_template__intrastat_supplementary_unit__kg_h2o2
+msgid "kg H2O2"
+msgstr "کیلوگرم H2O2"
+
+#. module: account_intrastat
+#: model:ir.model.fields.selection,name:account_intrastat.selection__account_intrastat_code__supplementary_unit__kg_k2o
+#: model:ir.model.fields.selection,name:account_intrastat.selection__product_template__intrastat_supplementary_unit__kg_k2o
+msgid "kg K2O"
+msgstr "کیلوگرم K2O"
+
+#. module: account_intrastat
+#: model:ir.model.fields.selection,name:account_intrastat.selection__account_intrastat_code__supplementary_unit__kg_koh
+#: model:ir.model.fields.selection,name:account_intrastat.selection__product_template__intrastat_supplementary_unit__kg_koh
+msgid "kg KOH"
+msgstr "کیلوگرم KOH"
+
+#. module: account_intrastat
+#: model:ir.model.fields.selection,name:account_intrastat.selection__account_intrastat_code__supplementary_unit__kg_n
+#: model:ir.model.fields.selection,name:account_intrastat.selection__product_template__intrastat_supplementary_unit__kg_n
+msgid "kg N"
+msgstr "کیلوگرم نیتروژن"
+
+#. module: account_intrastat
+#: model:ir.model.fields.selection,name:account_intrastat.selection__account_intrastat_code__supplementary_unit__kg_naoh
+#: model:ir.model.fields.selection,name:account_intrastat.selection__product_template__intrastat_supplementary_unit__kg_naoh
+msgid "kg NaOH"
+msgstr "کیلوگرم NaOH"
+
+#. module: account_intrastat
+#: model:ir.model.fields.selection,name:account_intrastat.selection__account_intrastat_code__supplementary_unit__kg_p2o5
+#: model:ir.model.fields.selection,name:account_intrastat.selection__product_template__intrastat_supplementary_unit__kg_p2o5
+msgid "kg P2O5"
+msgstr "کیلوگرم P2O5"
+
+#. module: account_intrastat
+#: model:ir.model.fields.selection,name:account_intrastat.selection__account_intrastat_code__supplementary_unit__kg_u
+#: model:ir.model.fields.selection,name:account_intrastat.selection__product_template__intrastat_supplementary_unit__kg_u
+msgid "kg U"
+msgstr "کیلوگرم اورانیوم"
+
+#. module: account_intrastat
+#: model:ir.model.fields.selection,name:account_intrastat.selection__account_intrastat_code__supplementary_unit__kg_met_am_
+#: model:ir.model.fields.selection,name:account_intrastat.selection__product_template__intrastat_supplementary_unit__kg_met_am_
+msgid "kg met.am."
+msgstr "کیلوگرم مت.آم."
+
+#. module: account_intrastat
+#: model:ir.model.fields.selection,name:account_intrastat.selection__account_intrastat_code__supplementary_unit__kg/net_eda
+#: model:ir.model.fields.selection,name:account_intrastat.selection__product_template__intrastat_supplementary_unit__kg/net_eda
+msgid "kg/net eda"
+msgstr "کیلوگرم/خالص eda"
+
+#. module: account_intrastat
+#: model:ir.model.fields.selection,name:account_intrastat.selection__account_intrastat_code__supplementary_unit__l_alc__100_%
+#: model:ir.model.fields.selection,name:account_intrastat.selection__product_template__intrastat_supplementary_unit__l_alc__100_%
+msgid "l alc. 100 %"
+msgstr "لیتر الکل ۱۰۰ درصد"
+
+#. module: account_intrastat
+#: model:ir.model.fields.selection,name:account_intrastat.selection__account_intrastat_code__supplementary_unit__m2
+#: model:ir.model.fields.selection,name:account_intrastat.selection__product_template__intrastat_supplementary_unit__m2
+msgid "m2"
+msgstr "مترمربع"
+
+#. module: account_intrastat
+#: model:ir.model.fields.selection,name:account_intrastat.selection__account_intrastat_code__supplementary_unit__m3
+#: model:ir.model.fields.selection,name:account_intrastat.selection__product_template__intrastat_supplementary_unit__m3
+msgid "m3"
+msgstr "مترمکعب"
+
+#. module: account_intrastat
+#: model:ir.model.fields.selection,name:account_intrastat.selection__account_intrastat_code__supplementary_unit__p/st
+#: model:ir.model.fields.selection,name:account_intrastat.selection__product_template__intrastat_supplementary_unit__p/st
+msgid "p/st"
+msgstr "عدد"
+
+#. module: account_intrastat
+#: model:ir.model.fields.selection,name:account_intrastat.selection__account_intrastat_code__supplementary_unit__pa
+#: model:ir.model.fields.selection,name:account_intrastat.selection__product_template__intrastat_supplementary_unit__pa
+msgid "pa"
+msgstr "جفت"
+
+#. module: account_intrastat
+#: model_terms:ir.ui.view,arch_db:account_intrastat.product_product_tree_view_account_intrastat_supplementary_unit
+msgid "product"
+msgstr "محصول"
+
+#. module: account_intrastat
+#. odoo-javascript
+#: code:addons/account_intrastat/static/src/components/intrastat_report/warnings.xml:0
+#, python-format
+msgid "product commodity codes"
+msgstr "کدهای کالای محصول"
+
+#. module: account_intrastat
+#. odoo-javascript
+#: code:addons/account_intrastat/static/src/components/intrastat_report/warnings.xml:0
+#, python-format
+msgid "product's commodity codes"
+msgstr "کدهای کالای محصول"
+
+#. module: account_intrastat
+#. odoo-javascript
+#: code:addons/account_intrastat/static/src/components/intrastat_report/warnings.xml:0
+#, python-format
+msgid "supplementary units"
+msgstr "واحدهای تکمیلی"
+
+#. module: account_intrastat
+#: model:ir.model.fields.selection,name:account_intrastat.selection__account_intrastat_code__supplementary_unit__t__co2
+#: model:ir.model.fields.selection,name:account_intrastat.selection__product_template__intrastat_supplementary_unit__t__co2
+msgid "t. CO2"
+msgstr "تن CO2"
+
+#. module: account_intrastat
+#. odoo-javascript
+#: code:addons/account_intrastat/static/src/components/intrastat_report/warnings.xml:0
+#: code:addons/account_intrastat/static/src/components/intrastat_report/warnings.xml:0
+#: code:addons/account_intrastat/static/src/components/intrastat_report/warnings.xml:0
+#, python-format
+msgid "transaction codes"
+msgstr "کدهای تراکنش"
+
+#. module: account_intrastat
+#. odoo-javascript
+#: code:addons/account_intrastat/static/src/components/intrastat_report/warnings.xml:0
+#, python-format
+msgid "weights"
+msgstr "وزن‌ها"
+
+#. module: account_intrastat
+#. odoo-javascript
+#: code:addons/account_intrastat/static/src/components/intrastat_report/warnings.xml:0
+#: code:addons/account_intrastat/static/src/components/intrastat_report/warnings.xml:0
+#, python-format
+msgid "when they are required."
+msgstr "زمانی که الزامی هستند."

@@ -1,0 +1,176 @@
+#. module: account_accountant_batch_payment
+#: model_terms:ir.ui.view,arch_db:account_accountant_batch_payment.view_account_batch_payment_rejection_form
+msgid ""
+"<br/>\n"
+"                        <span>Do you want to cancel payments to retry them "
+"later or keep the batch open with unprocess payments, if you expect them "
+"later.</span>"
+msgstr ""
+"<br/>\n"
+"<span>آیا می‌خواهید پرداخت‌ها را لغو کنید تا بعداً دوباره تلاش کنید، یا اگر "
+"انتظار دریافت پرداخت‌های بعدی را دارید، دسته‌ پرداخت را با پرداخت‌های "
+"پردازش‌نشده باز نگه دارید؟</span>"
+
+#. module: account_accountant_batch_payment
+#: model:ir.model,name:account_accountant_batch_payment.model_bank_rec_widget
+msgid "Bank reconciliation widget for a single statement line"
+msgstr "ابزارک تطبیق بانکی برای یک ردیف صورت‌حساب"
+
+#. module: account_accountant_batch_payment
+#. odoo-python
+#: code:addons/account_accountant_batch_payment/models/account_batch_payment.py:0
+#: code:addons/account_accountant_batch_payment/models/bank_rec_widget.py:0
+#: model:ir.model,name:account_accountant_batch_payment.model_account_batch_payment
+#: model_terms:ir.ui.view,arch_db:account_accountant_batch_payment.view_account_batch_payment_rejection_form
+#: model_terms:ir.ui.view,arch_db:account_accountant_batch_payment.view_account_batch_payment_search_bank_rec_widget
+#, python-format
+msgid "Batch Payment"
+msgstr "پرداخت دسته‌ای"
+
+#. module: account_accountant_batch_payment
+#. odoo-javascript
+#: code:addons/account_accountant_batch_payment/static/src/components/bank_reconciliation/bank_rec_form.xml:0
+#, python-format
+msgid "Batch Payments"
+msgstr "پرداخت‌های دسته‌ای"
+
+#. module: account_accountant_batch_payment
+#: model_terms:ir.ui.view,arch_db:account_accountant_batch_payment.view_account_batch_payment_rejection_form
+msgid "Cancel"
+msgstr "لغو"
+
+#. module: account_accountant_batch_payment
+#: model_terms:ir.ui.view,arch_db:account_accountant_batch_payment.view_account_batch_payment_rejection_form
+msgid "Cancel Payments"
+msgstr "لغو پرداخت‌ها"
+
+#. module: account_accountant_batch_payment
+#: model:ir.model.fields,field_description:account_accountant_batch_payment.field_account_batch_payment_rejection__create_uid
+msgid "Created by"
+msgstr "ایجادشده توسط"
+
+#. module: account_accountant_batch_payment
+#: model:ir.model.fields,field_description:account_accountant_batch_payment.field_account_batch_payment_rejection__create_date
+msgid "Created on"
+msgstr "ایجادشده در"
+
+#. module: account_accountant_batch_payment
+#: model_terms:ir.ui.view,arch_db:account_accountant_batch_payment.view_account_batch_payment_search_bank_rec_widget
+msgid "Date"
+msgstr "تاریخ"
+
+#. module: account_accountant_batch_payment
+#: model:ir.model.fields,field_description:account_accountant_batch_payment.field_account_batch_payment_rejection__display_name
+msgid "Display Name"
+msgstr "نام نمایشی"
+
+#. module: account_accountant_batch_payment
+#: model_terms:ir.ui.view,arch_db:account_accountant_batch_payment.view_account_batch_payment_rejection_form
+msgid "Expect Payments Later"
+msgstr "انتظار پرداخت‌های آتی"
+
+#. module: account_accountant_batch_payment
+#: model:ir.model.fields,field_description:account_accountant_batch_payment.field_account_batch_payment_rejection__id
+msgid "ID"
+msgstr "شناسه"
+
+#. module: account_accountant_batch_payment
+#: model:ir.model.fields,field_description:account_accountant_batch_payment.field_account_batch_payment_rejection__in_reconcile_payment_ids
+msgid "In Reconcile Payment"
+msgstr "پرداخت در حال تطبیق"
+
+#. module: account_accountant_batch_payment
+#: model:ir.model.fields,field_description:account_accountant_batch_payment.field_account_batch_payment_rejection__write_uid
+msgid "Last Updated by"
+msgstr "آخرین به‌روزرسانی توسط"
+
+#. module: account_accountant_batch_payment
+#: model:ir.model.fields,field_description:account_accountant_batch_payment.field_account_batch_payment_rejection__write_date
+msgid "Last Updated on"
+msgstr "آخرین به‌روزرسانی در"
+
+#. module: account_accountant_batch_payment
+#: model:ir.model,name:account_accountant_batch_payment.model_bank_rec_widget_line
+msgid "Line of the bank reconciliation widget"
+msgstr "ردیف ابزارک تطبیق بانکی"
+
+#. module: account_accountant_batch_payment
+#: model:ir.model,name:account_accountant_batch_payment.model_account_batch_payment_rejection
+msgid "Manage the payment rejection from batch payments"
+msgstr "مدیریت رد پرداخت در پرداخت‌های دسته‌ای"
+
+#. module: account_accountant_batch_payment
+#: model:ir.model.fields,field_description:account_accountant_batch_payment.field_account_batch_payment_rejection__nb_batch_payment_ids
+msgid "Nb Batch Payment"
+msgstr "تعداد پرداخت‌های دسته‌ای"
+
+#. module: account_accountant_batch_payment
+#: model:ir.model.fields,field_description:account_accountant_batch_payment.field_account_batch_payment_rejection__nb_rejected_payment_ids
+msgid "Nb Rejected Payment"
+msgstr "تعداد پرداخت‌های ردشده"
+
+#. module: account_accountant_batch_payment
+#: model_terms:ir.ui.view,arch_db:account_accountant_batch_payment.view_account_batch_payment_list_bank_rec_widget
+msgid "Open Amount"
+msgstr "مبلغ باز"
+
+#. module: account_accountant_batch_payment
+#: model_terms:ir.ui.view,arch_db:account_accountant_batch_payment.view_account_batch_payment_list_bank_rec_widget
+msgid "Open Amount (in Currency)"
+msgstr "مبلغ باز (ارزی)"
+
+#. module: account_accountant_batch_payment
+#: model_terms:ir.ui.view,arch_db:account_accountant_batch_payment.view_account_batch_payment_search_bank_rec_widget
+msgid "Paid"
+msgstr "پرداخت‌شده"
+
+#. module: account_accountant_batch_payment
+#: model:ir.model,name:account_accountant_batch_payment.model_account_reconcile_model
+msgid ""
+"Preset to create journal entries during a invoices and payments matching"
+msgstr "تنظیمات پیش‌فرض برای ایجاد اسناد حسابداری حین تطبیق فاکتورها و پرداخت‌ها"
+
+#. module: account_accountant_batch_payment
+#: model_terms:ir.ui.view,arch_db:account_accountant_batch_payment.view_account_batch_payment_search_bank_rec_widget
+msgid "Received"
+msgstr "دریافت‌شده"
+
+#. module: account_accountant_batch_payment
+#: model:ir.model.fields,field_description:account_accountant_batch_payment.field_account_batch_payment_rejection__rejected_payment_ids
+msgid "Rejected Payment"
+msgstr "پرداخت ردشده"
+
+#. module: account_accountant_batch_payment
+#: model:ir.model.fields,field_description:account_accountant_batch_payment.field_bank_rec_widget__selected_batch_payment_ids
+msgid "Selected Batch Payment"
+msgstr "پرداخت دسته‌ای انتخاب‌شده"
+
+#. module: account_accountant_batch_payment
+#: model:ir.model.fields,field_description:account_accountant_batch_payment.field_bank_rec_widget_line__source_batch_payment_id
+msgid "Source Batch Payment"
+msgstr "پرداخت دسته‌ای مبدأ"
+
+#. module: account_accountant_batch_payment
+#: model_terms:ir.ui.view,arch_db:account_accountant_batch_payment.view_account_batch_payment_list_bank_rec_widget
+msgid "Suggestions"
+msgstr "پیشنهادها"
+
+#. module: account_accountant_batch_payment
+#: model_terms:ir.ui.view,arch_db:account_accountant_batch_payment.view_account_batch_payment_list_bank_rec_widget
+msgid "View"
+msgstr "نمایش"
+
+#. module: account_accountant_batch_payment
+#: model_terms:ir.ui.view,arch_db:account_accountant_batch_payment.view_account_batch_payment_rejection_form
+msgid "batches have been removed."
+msgstr "دسته‌ها حذف شده‌اند."
+
+#. module: account_accountant_batch_payment
+#: model_terms:ir.ui.view,arch_db:account_accountant_batch_payment.view_account_batch_payment_rejection_form
+msgid "payments from"
+msgstr "پرداخت‌ها از"
+
+#. module: account_accountant_batch_payment
+#: model_terms:ir.ui.view,arch_db:account_accountant_batch_payment.view_account_batch_payment_rejection_form
+msgid "payments from the batch have been removed."
+msgstr "پرداخت‌ها از این دسته حذف شده‌اند."

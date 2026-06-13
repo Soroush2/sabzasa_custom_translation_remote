@@ -1,0 +1,978 @@
+#. module: account_edi_ubl_cii
+#. odoo-python
+#: code:addons/account_edi_ubl_cii/models/account_edi_xml_ubl_bis3.py:0
+msgid ""
+"%s should have a KVK or OIN number set in Company ID field or as Peppol e-"
+"address (EAS code 0106 or 0190)."
+msgstr "%s باید یک شماره KvK یا OIN در فیلد شناسه شرکت یا به عنوان نشانی الکترونیک Peppol (کد EAS 0106 یا 0190) داشته باشد."
+
+#. module: account_edi_ubl_cii
+#: model_terms:ir.ui.view,arch_db:account_edi_ubl_cii.account_invoice_pdfa_3_facturx_metadata
+msgid "1.0"
+msgstr "1.0"
+
+#. module: account_edi_ubl_cii
+#. odoo-python
+#: code:addons/account_edi_ubl_cii/models/account_edi_common.py:0
+msgid "A payment of %s was detected."
+msgstr "یک پرداخت %s تشخیص داده شد."
+
+#. module: account_edi_ubl_cii
+#. odoo-python
+#: code:addons/account_edi_ubl_cii/models/account_edi_common.py:0
+msgid "A rounding amount of %s was detected."
+msgstr "مبلغ گردش %s تشخیص داده شد."
+
+#. module: account_edi_ubl_cii
+#: model:ir.model,name:account_edi_ubl_cii.model_account_edi_xml_ubl_a_nz
+msgid "A-NZ BIS Billing 3.0"
+msgstr "A-NZ BIS Billing 3.0"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__account_tax__ubl_cii_tax_category_code__ae
+msgid "AE - Vat Reverse Charge"
+msgstr "AE - مالیات بر ارزش افزوده معکوس"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__peppol_eas__as
+msgid "AS2 exchange"
+msgstr "تبادل AS2"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model,name:account_edi_ubl_cii.model_account_move_send
+msgid "Account Move Send"
+msgstr "ارسال سند حسابداری"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__peppol_eas__9923
+msgid "Albania VAT"
+msgstr "مالیات بر ارزش افزوده آلبانی"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__peppol_eas__9922
+msgid "Andorra VAT"
+msgstr "مالیات بر ارزش افزوده آندورا"
+
+#. module: account_edi_ubl_cii
+#. odoo-python
+#: code:addons/account_edi_ubl_cii/models/account_edi_common.py:0
+msgid "Articles 226 items 11 to 15 Directive 2006/112/EN"
+msgstr "ماده 226 بند 11 تا 15 دستور 2006/112/EN"
+
+#. module: account_edi_ubl_cii
+#. odoo-python
+#: code:addons/account_edi_ubl_cii/models/account_edi_common.py:0
+msgid ""
+"At least one of the following fields %(field_list)s is required on %"
+"(record)s."
+msgstr "حداقل یکی از فیلدهای زیر %(field_list)s در %(record)s موردنیاز است."
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields,field_description:account_edi_ubl_cii.field_account_bank_statement_line__ubl_cii_xml_id
+#: model:ir.model.fields,field_description:account_edi_ubl_cii.field_account_move__ubl_cii_xml_id
+msgid "Attachment"
+msgstr "پیوست"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__invoice_edi_format__ubl_a_nz
+msgid "Australia (BIS Billing 3.0 A-NZ)"
+msgstr "استرالیا (BIS Billing 3.0 A-NZ)"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__peppol_eas__0151
+msgid "Australia ABN"
+msgstr "شماره کسبوکار استرالیا (ABN)"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__peppol_eas__9914
+msgid "Austria UID"
+msgstr "شناسه مالیاتی اتریش (UID)"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__peppol_eas__9915
+msgid "Austria VOKZ"
+msgstr "کد دپارتمان مالیات اتریش (VOKZ)"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields,field_description:account_edi_ubl_cii.field_res_partner__available_peppol_eas
+#: model:ir.model.fields,field_description:account_edi_ubl_cii.field_res_users__available_peppol_eas
+msgid "Available Peppol Eas"
+msgstr "کدهای EAS Peppol در دسترس"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__account_tax__ubl_cii_tax_category_code__b
+msgid "B - Transferred (VAT), In Italy"
+msgstr "B - مالیات انتقالی (مالیات بر ارزش افزوده)، در ایتالیا"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model,name:account_edi_ubl_cii.model_account_edi_xml_ubl_de
+msgid "BIS3 DE (XRechnung)"
+msgstr "BIS3 DE (XRechnung)"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__peppol_eas__0208
+msgid "Belgian Company Registry"
+msgstr "ثبت شرکت بلژیک"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__peppol_eas__9925
+msgid "Belgian VAT"
+msgstr "مالیات بر ارزش افزوده بلژیک"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__peppol_eas__9924
+msgid "Bosnia and Herzegovina VAT"
+msgstr "مالیات بر ارزش افزوده بوسنی و هرزگوین"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__peppol_eas__9926
+msgid "Bulgaria VAT"
+msgstr "مالیات بر ارزش افزوده بلغارستان"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__peppol_eas__9913
+msgid "Business Registers Network"
+msgstr "شبکه ثبت کسبوکارها"
+
+#. module: account_edi_ubl_cii
+#. odoo-python
+#: code:addons/account_edi_ubl_cii/models/account_move_send.py:0
+msgid "Check Partner(s)"
+msgstr "بررسی شرکا"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields,help:account_edi_ubl_cii.field_res_partner__peppol_eas
+#: model:ir.model.fields,help:account_edi_ubl_cii.field_res_users__peppol_eas
+msgid ""
+"Code used to identify the Endpoint for BIS Billing 3.0 and its derivatives.\n"
+"             List available at https://docs.peppol.eu/poacc/billing/3.0/"
+"codelist/eas/"
+msgstr ""
+"کد مورد استفاده برای شناسایی مقصد BIS Billing 3.0 و مشتقات آن.\n"
+"فهرست کدها در https://docs.peppol.eu/poacc/billing/3.0/codelist/eas/ قابل "
+"دسترسی است."
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__peppol_eas__0210
+msgid "Codice Fiscale"
+msgstr "کد مالیاتی ایتالیا (Codice Fiscale)"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__peppol_eas__0201
+msgid "Codice Univoco Unità Organizzativa iPA"
+msgstr "کد یکتای واحد سازمانی iPA ایتالیا"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model,name:account_edi_ubl_cii.model_account_edi_common
+msgid ""
+"Common functions for EDI documents: generate the data, the constraints, etc"
+msgstr "کارکردهای مشترک اسناد EDI: تولید داده، محدودیت‌ها و غیره"
+
+#. module: account_edi_ubl_cii
+#. odoo-python
+#: code:addons/account_edi_ubl_cii/models/account_edi_xml_ubl_20.py:0
+msgid "Conditional cash/payment discount"
+msgstr "تخفیف نقدی/پرداخت مشروط"
+
+#. module: account_edi_ubl_cii
+#. odoo-python
+#: code:addons/account_edi_ubl_cii/models/account_move_send.py:0
+msgid "Configure"
+msgstr "پیکربندی"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model,name:account_edi_ubl_cii.model_res_partner
+msgid "Contact"
+msgstr "مخاطب"
+
+#. module: account_edi_ubl_cii
+#. odoo-python
+#: code:addons/account_edi_ubl_cii/models/account_edi_common.py:0
+msgid ""
+"Could not retrieve a partner corresponding to '%s'. A new partner was "
+"created."
+msgstr "شریک تجاری متناظر با «%s» یافت نشد. یک شریک تجاری جدید ایجاد شد."
+
+#. module: account_edi_ubl_cii
+#. odoo-python
+#: code:addons/account_edi_ubl_cii/models/account_edi_common.py:0
+msgid ""
+"Could not retrieve currency: %s. Did you enable the multicurrency option and "
+"activate the currency?"
+msgstr ""
+"امکان بازیابی ارز وجود ندارد: %s. آیا گزینه چندارزی را فعال کرده و ارز مورد نظر را فعال کرده‌اید؟"
+
+#. module: account_edi_ubl_cii
+#. odoo-python
+#: code:addons/account_edi_ubl_cii/models/account_edi_common.py:0
+msgid ""
+"Could not retrieve partner with details: Name: %(name)s, Vat: %(vat)s, "
+"Phone: %(phone)s, Email: %(email)s"
+msgstr ""
+"شریک تجاری با مشخصات زیر یافت نشد: نام: %(name)s، کد مالیاتی: %(vat)s، تلفن: %(phone)s، ایمیل: %(email)s"
+
+#. module: account_edi_ubl_cii
+#. odoo-python
+#: code:addons/account_edi_ubl_cii/models/account_edi_common.py:0
+msgid "Could not retrieve the tax: %(amount)s %% for line '%(line)s'."
+msgstr "مالیات %(amount)s%% برای سطر «%(line)s» قابل بازیابی نیست."
+
+#. module: account_edi_ubl_cii
+#. odoo-python
+#: code:addons/account_edi_ubl_cii/models/account_edi_common.py:0
+msgid "Could not retrieve the tax: %(tax_percentage)s %% for line '%(line)s'."
+msgstr "مالیات %(tax_percentage)s%% برای سطر «%(line)s» قابل بازیابی نیست."
+
+#. module: account_edi_ubl_cii
+#. odoo-python
+#: code:addons/account_edi_ubl_cii/models/account_edi_common.py:0
+msgid "Could not retrieve the tax: %s for the document level allowance/charge."
+msgstr "مالیات %s برای تخفیف/هزینه در سطح سند قابل بازیابی نیست."
+
+#. module: account_edi_ubl_cii
+#: model:ir.model,website_form_label:account_edi_ubl_cii.model_res_partner
+msgid "Create a Customer"
+msgstr "ایجاد مشتری"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__peppol_eas__9934
+msgid "Croatia VAT"
+msgstr "مالیات بر ارزش افزوده کرواسی"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__peppol_eas__9928
+msgid "Cyprus VAT"
+msgstr "مالیات بر ارزش افزوده قبرس"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__peppol_eas__9929
+msgid "Czech Republic VAT"
+msgstr "مالیات بر ارزش افزوده جمهوری چک"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__peppol_eas__0060
+msgid "DUNS Number"
+msgstr "شماره DUNS"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__peppol_eas__0184
+msgid "Denmark CVR"
+msgstr "شماره ثبت شرکت دانمارک (CVR)"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__peppol_eas__0096
+msgid "Denmark P"
+msgstr "شماره P دانمارک"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__peppol_eas__0198
+msgid "Denmark SE"
+msgstr "شماره SE دانمارک"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__peppol_eas__0130
+msgid "Directorates of the European Commission"
+msgstr "اداره‌های کل کمیسیون اروپا"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields,field_description:account_edi_ubl_cii.field_account_edi_common__display_name
+#: model:ir.model.fields,field_description:account_edi_ubl_cii.field_account_edi_xml_cii__display_name
+#: model:ir.model.fields,field_description:account_edi_ubl_cii.field_account_edi_xml_ubl_20__display_name
+#: model:ir.model.fields,field_description:account_edi_ubl_cii.field_account_edi_xml_ubl_21__display_name
+#: model:ir.model.fields,field_description:account_edi_ubl_cii.field_account_edi_xml_ubl_a_nz__display_name
+#: model:ir.model.fields,field_description:account_edi_ubl_cii.field_account_edi_xml_ubl_bis3__display_name
+#: model:ir.model.fields,field_description:account_edi_ubl_cii.field_account_edi_xml_ubl_de__display_name
+#: model:ir.model.fields,field_description:account_edi_ubl_cii.field_account_edi_xml_ubl_efff__display_name
+#: model:ir.model.fields,field_description:account_edi_ubl_cii.field_account_edi_xml_ubl_nl__display_name
+#: model:ir.model.fields,field_description:account_edi_ubl_cii.field_account_edi_xml_ubl_sg__display_name
+#: model:ir.model.fields,field_description:account_edi_ubl_cii.field_account_move__display_name
+#: model:ir.model.fields,field_description:account_edi_ubl_cii.field_account_move_send__display_name
+#: model:ir.model.fields,field_description:account_edi_ubl_cii.field_account_tax__display_name
+#: model:ir.model.fields,field_description:account_edi_ubl_cii.field_ir_actions_report__display_name
+#: model:ir.model.fields,field_description:account_edi_ubl_cii.field_res_partner__display_name
+msgid "Display Name"
+msgstr "نام نمایشی"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__account_tax__ubl_cii_tax_category_code__e
+msgid "E - Exempt from Tax"
+msgstr "E - معاف از مالیات"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model,name:account_edi_ubl_cii.model_account_edi_xml_ubl_efff
+msgid "E-FFF (BE)"
+msgstr "E-FFF (BE)"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__peppol_eas__0088
+msgid "EAN Location Code"
+msgstr "کد موقعیت EAN"
+
+#. module: account_edi_ubl_cii
+#: model_terms:ir.ui.view,arch_db:account_edi_ubl_cii.account_invoice_pdfa_3_facturx_metadata
+msgid "EN 16931"
+msgstr "EN 16931"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__invoice_edi_format__ubl_bis3
+msgid "EU Standard (Peppol Bis 3.0)"
+msgstr "استاندارد اتحادیه اروپا (Peppol BIS 3.0)"
+
+#. module: account_edi_ubl_cii
+#. odoo-python
+#: code:addons/account_edi_ubl_cii/models/account_edi_xml_ubl_bis3.py:0
+msgid "Each invoice line shall have one and only one tax."
+msgstr "هر سطر فاکتور باید یک و فقط یک مالیات داشته باشد."
+
+#. module: account_edi_ubl_cii
+#. odoo-python
+#: code:addons/account_edi_ubl_cii/models/account_edi_xml_ubl_bis3.py:0
+msgid "Each invoice line should have a product or a label."
+msgstr "هر سطر فاکتور باید یک محصول یا برچسب داشته باشد."
+
+#. module: account_edi_ubl_cii
+#. odoo-python
+#: code:addons/account_edi_ubl_cii/models/account_edi_common.py:0
+msgid "Each invoice line should have at least one tax."
+msgstr "هر سطر فاکتور باید حداقل یک مالیات داشته باشد."
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__peppol_eas__em
+msgid "Electronic mail"
+msgstr "پست الکترونیک"
+
+#. module: account_edi_ubl_cii
+#. odoo-python
+#: code:addons/account_edi_ubl_cii/models/account_move_send.py:0
+msgid "Errors occurred while creating the EDI document (format: %s):"
+msgstr "خطاهای رخ داده هنگام ایجاد سند EDI (قالب: %s):"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__peppol_eas__0191
+msgid "Estonia Company code"
+msgstr "کد شرکت استونی"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__peppol_eas__9931
+msgid "Estonia VAT"
+msgstr "مالیات بر ارزش افزوده استونی"
+
+#. module: account_edi_ubl_cii
+#. odoo-python
+#: code:addons/account_edi_ubl_cii/models/account_edi_common.py:0
+msgid "Exempt from tax"
+msgstr "معاف از مالیات"
+
+#. module: account_edi_ubl_cii
+#. odoo-python
+#: code:addons/account_edi_ubl_cii/models/account_move.py:0
+msgid "Export XML"
+msgstr "خروجی XML"
+
+#. module: account_edi_ubl_cii
+#. odoo-python
+#: code:addons/account_edi_ubl_cii/models/account_edi_common.py:0
+msgid "Export outside the EU"
+msgstr "صادرات به خارج از اتحادیه اروپا"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model,name:account_edi_ubl_cii.model_account_edi_xml_cii
+msgid "Factur-x/XRechnung CII 2.2.0"
+msgstr "Factur-x/XRechnung CII 2.2.0"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__peppol_eas__au
+msgid "File Transfer Protocol"
+msgstr "پروتکل انتقال فایل (FTP)"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__peppol_eas__0037
+msgid "Finland LY-tunnus"
+msgstr "کد LY فنلاند"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__peppol_eas__0216
+msgid "Finland OVT code"
+msgstr "کد OVT فنلاند"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__peppol_eas__0213
+msgid "Finland VAT"
+msgstr "مالیات بر ارزش افزوده فنلاند"
+
+#. module: account_edi_ubl_cii
+#. odoo-python
+#: code:addons/account_edi_ubl_cii/models/account_edi_xml_ubl_bis3.py:0
+msgid ""
+"For intracommunity supply, the actual delivery date or the invoicing period "
+"should be included."
+msgstr ""
+"برای عرضه درون‌جامعه‌ای (اتحادیه اروپا)، تاریخ واقعی تحویل یا دوره صدور فاکتور "
+"باید درج شود."
+
+#. module: account_edi_ubl_cii
+#. odoo-python
+#: code:addons/account_edi_ubl_cii/models/account_edi_xml_ubl_bis3.py:0
+msgid "For intracommunity supply, the delivery address should be included."
+msgstr "برای عرضه درون‌جامعه‌ای (اتحادیه اروپا)، آدرس تحویل باید درج شود."
+
+#. module: account_edi_ubl_cii
+#. odoo-python
+#: code:addons/account_edi_ubl_cii/models/account_edi_xml_ubl_bis3.py:0
+msgid "Format used to import the document: %s"
+msgstr "قالب مورد استفاده برای وارد کردن سند: %s"
+
+#. module: account_edi_ubl_cii
+#. odoo-python
+#: code:addons/account_edi_ubl_cii/models/account_edi_common.py:0
+msgid "Format: %s"
+msgstr "قالب: %s"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__invoice_edi_format__facturx
+msgid "France (FacturX)"
+msgstr "فرانسه (FacturX)"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__peppol_eas__0225
+msgid "France FRCTC Electronic Address"
+msgstr "آدرس الکترونیک FRCTC فرانسه"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__peppol_eas__0240
+msgid "France Register of legal persons"
+msgstr "ثبت اشخاص حقوقی فرانسه"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__peppol_eas__0002
+msgid "France SIRENE"
+msgstr "ثبت ملی شرکت‌های فرانسه (SIRENE)"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__peppol_eas__0009
+msgid "France SIRET"
+msgstr "کد SIRET فرانسه"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__peppol_eas__9957
+msgid "France VAT"
+msgstr "مالیات بر ارزش افزوده فرانسه"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__account_tax__ubl_cii_tax_category_code__g
+msgid "G - Free export item, VAT not charged"
+msgstr "G - اقلام صادراتی رایگان، مالیات بر ارزش افزوده دریافت نمی‌شود"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__peppol_eas__0209
+msgid "GS1 identification keys"
+msgstr "کلیدهای شناسایی GS1"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__invoice_edi_format__xrechnung
+msgid "Germany (XRechnung)"
+msgstr "آلمان (XRechnung)"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__peppol_eas__0204
+msgid "Germany Leitweg-ID"
+msgstr "شناسه Leitweg آلمان"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__peppol_eas__9930
+msgid "Germany VAT"
+msgstr "مالیات بر ارزش افزوده آلمان"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__peppol_eas__9933
+msgid "Greece VAT"
+msgstr "مالیات بر ارزش افزوده یونان"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__peppol_eas__9910
+msgid "Hungary VAT"
+msgstr "مالیات بر ارزش افزوده مجارستان"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields,field_description:account_edi_ubl_cii.field_account_edi_common__id
+#: model:ir.model.fields,field_description:account_edi_ubl_cii.field_account_edi_xml_cii__id
+#: model:ir.model.fields,field_description:account_edi_ubl_cii.field_account_edi_xml_ubl_20__id
+#: model:ir.model.fields,field_description:account_edi_ubl_cii.field_account_edi_xml_ubl_21__id
+#: model:ir.model.fields,field_description:account_edi_ubl_cii.field_account_edi_xml_ubl_a_nz__id
+#: model:ir.model.fields,field_description:account_edi_ubl_cii.field_account_edi_xml_ubl_bis3__id
+#: model:ir.model.fields,field_description:account_edi_ubl_cii.field_account_edi_xml_ubl_de__id
+#: model:ir.model.fields,field_description:account_edi_ubl_cii.field_account_edi_xml_ubl_efff__id
+#: model:ir.model.fields,field_description:account_edi_ubl_cii.field_account_edi_xml_ubl_nl__id
+#: model:ir.model.fields,field_description:account_edi_ubl_cii.field_account_edi_xml_ubl_sg__id
+#: model:ir.model.fields,field_description:account_edi_ubl_cii.field_account_move__id
+#: model:ir.model.fields,field_description:account_edi_ubl_cii.field_account_move_send__id
+#: model:ir.model.fields,field_description:account_edi_ubl_cii.field_account_tax__id
+#: model:ir.model.fields,field_description:account_edi_ubl_cii.field_ir_actions_report__id
+#: model:ir.model.fields,field_description:account_edi_ubl_cii.field_res_partner__id
+msgid "ID"
+msgstr "شناسه"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__peppol_eas__0196
+msgid "Iceland Kennitala"
+msgstr "کد ملی ایسلند (Kennitala)"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__peppol_eas__0202
+msgid "Indirizzo di Posta Elettronica Certificata"
+msgstr "آدرس پست الکترونیک تأیید شده ایتالیا (PEC)"
+
+#. module: account_edi_ubl_cii
+#. odoo-python
+#: code:addons/account_edi_ubl_cii/models/account_move_send.py:0
+msgid "Install Chorus Pro"
+msgstr "نصب Chorus Pro"
+
+#. module: account_edi_ubl_cii
+#. odoo-python
+#: code:addons/account_edi_ubl_cii/models/account_edi_common.py:0
+msgid "Intra-Community supply"
+msgstr "عرضه درون‌جامعه‌ای اتحادیه اروپا"
+
+#. module: account_edi_ubl_cii
+#: model_terms:ir.ui.view,arch_db:account_edi_ubl_cii.account_invoice_pdfa_3_facturx_metadata
+msgid "Invoice generated by Odoo"
+msgstr "فاکتور صادر شده توسط اودو"
+
+#. module: account_edi_ubl_cii
+#. odoo-python
+#: code:addons/account_edi_ubl_cii/models/account_edi_common.py:0
+msgid "Invoice imported"
+msgstr "فاکتور وارد شده"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__peppol_eas__9935
+msgid "Ireland VAT"
+msgstr "مالیات بر ارزش افزوده ایرلند"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields,field_description:account_edi_ubl_cii.field_res_partner__is_peppol_edi_format
+#: model:ir.model.fields,field_description:account_edi_ubl_cii.field_res_users__is_peppol_edi_format
+msgid "Is Peppol Edi Format"
+msgstr "قالب EDI Peppol است"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields,field_description:account_edi_ubl_cii.field_res_partner__is_ubl_format
+#: model:ir.model.fields,field_description:account_edi_ubl_cii.field_res_users__is_ubl_format
+msgid "Is Ubl Format"
+msgstr "قالب UBL است"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__peppol_eas__0097
+msgid "Italia FTI"
+msgstr "کد FTI ایتالیا"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__peppol_eas__0211
+msgid "Italia Partita IVA"
+msgstr "کد مالیاتی ایتالیا (Partita IVA)"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__peppol_eas__0221
+msgid "Japan IIN"
+msgstr "شناسه IIN ژاپن"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__peppol_eas__0188
+msgid "Japan SST"
+msgstr "شناسه SST ژاپن"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model,name:account_edi_ubl_cii.model_account_move
+msgid "Journal Entry"
+msgstr "سند دفتر روزنامه"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__account_tax__ubl_cii_tax_category_code__k
+msgid "K - VAT exempt for EEA intra-community supply of goods and services"
+msgstr "K - معافیت مالیات بر ارزش افزوده برای عرضه درون‌جامعه‌ای کالا و خدمات در منطقه اقتصادی اروپا"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__peppol_eas__9919
+msgid "Kennziffer des Unternehmensregisters"
+msgstr "کد ثبت شرکت اتریش (Kennziffer des Unternehmensregisters)"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__account_tax__ubl_cii_tax_category_code__l
+msgid "L - Canary Islands general indirect tax"
+msgstr "L - مالیات غیرمستقیم عمومی جزایر قناری"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__peppol_eas__0218
+msgid "Latvia Unified registration number"
+msgstr "شماره ثبت یکپارچه لتونی"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__peppol_eas__9939
+msgid "Latvia VAT"
+msgstr "مالیات بر ارزش افزوده لتونی"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__peppol_eas__0199
+msgid "Legal Entity Identifier (LEI)"
+msgstr "شناسه نهاد حقوقی (LEI)"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__peppol_eas__9936
+msgid "Liechtenstein VAT"
+msgstr "مالیات بر ارزش افزوده لیختن‌اشتاین"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__peppol_eas__0200
+msgid "Lithuania JAK"
+msgstr "کد JAK لیتوانی"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__peppol_eas__9937
+msgid "Lithuania VAT"
+msgstr "مالیات بر ارزش افزوده لیتوانی"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__peppol_eas__9938
+msgid "Luxembourg VAT"
+msgstr "مالیات بر ارزش افزوده لوکزامبورگ"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__account_tax__ubl_cii_tax_category_code__m
+msgid "M - Tax for production, services and importation in Ceuta and Melilla"
+msgstr "M - مالیات تولید، خدمات و واردات در سئوتا و ملیلا"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__peppol_eas__9942
+msgid "Macedonia VAT"
+msgstr "مالیات بر ارزش افزوده مقدونیه شمالی"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__peppol_eas__0230
+msgid "Malaysia"
+msgstr "مالزی"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__peppol_eas__9943
+msgid "Malta VAT"
+msgstr "مالیات بر ارزش افزوده مالت"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__peppol_eas__9940
+msgid "Monaco VAT"
+msgstr "مالیات بر ارزش افزوده موناکو"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__peppol_eas__9941
+msgid "Montenegro VAT"
+msgstr "مالیات بر ارزش افزوده مونته‌نگرو"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__invoice_edi_format__nlcius
+msgid "Netherlands (NLCIUS)"
+msgstr "هلند (NLCIUS)"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__peppol_eas__0106
+msgid "Netherlands KvK"
+msgstr "شماره ثبت اتاق بازرگانی هلند (KvK)"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__peppol_eas__0190
+msgid "Netherlands OIN"
+msgstr "شماره OIN هلند"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__peppol_eas__9944
+msgid "Netherlands VAT"
+msgstr "مالیات بر ارزش افزوده هلند"
+
+#. module: account_edi_ubl_cii
+#. odoo-python
+#: code:addons/account_edi_ubl_cii/models/account_edi_common.py:0
+msgid ""
+"No gross price, net price nor line subtotal amount found for line in xml"
+msgstr "قیمت ناخالص، قیمت خالص یا جمع جزء سطر در XML یافت نشد"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__peppol_eas__0192
+msgid "Norway Org.nr."
+msgstr "شماره سازمانی نروژ (Org.nr.)"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__account_tax__ubl_cii_tax_category_code__o
+msgid "O - Services outside scope of tax"
+msgstr "O - خدمات خارج از شمول مالیات"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__peppol_eas__an
+msgid "O.F.T.P. (ODETTE File Transfer Protocol)"
+msgstr "پروتکل انتقال فایل ODETTE (OFTP)"
+
+#. module: account_edi_ubl_cii
+#: model_terms:ir.ui.view,arch_db:account_edi_ubl_cii.account_invoice_pdfa_3_facturx_metadata
+msgid "Odoo"
+msgstr "اودو"
+
+#. module: account_edi_ubl_cii
+#: model_terms:ir.ui.view,arch_db:account_edi_ubl_cii.view_partner_property_form
+msgid "Peppol Address"
+msgstr "نشانی Peppol"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields,field_description:account_edi_ubl_cii.field_res_partner__peppol_endpoint
+#: model:ir.model.fields,field_description:account_edi_ubl_cii.field_res_users__peppol_endpoint
+msgid "Peppol Endpoint"
+msgstr "مقصد Peppol"
+
+#. module: account_edi_ubl_cii
+#: model_terms:ir.ui.view,arch_db:account_edi_ubl_cii.view_partner_property_form
+msgid "Peppol ID"
+msgstr "شناسه Peppol"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields,field_description:account_edi_ubl_cii.field_res_partner__peppol_eas
+#: model:ir.model.fields,field_description:account_edi_ubl_cii.field_res_users__peppol_eas
+msgid "Peppol e-address (EAS)"
+msgstr "نشانی الکترونیک Peppol (EAS)"
+
+#. module: account_edi_ubl_cii
+#. odoo-python
+#: code:addons/account_edi_ubl_cii/models/account_move_send.py:0
+msgid "Please fill in partner's VAT or Peppol Address."
+msgstr "لطفاً کد مالیاتی یا نشانی Peppol شریک تجاری را وارد کنید."
+
+#. module: account_edi_ubl_cii
+#. odoo-python
+#: code:addons/account_edi_ubl_cii/models/account_move_send.py:0
+msgid ""
+"Please fill in your company's VAT or Peppol Address to generate a complete "
+"XML file."
+msgstr "لطفاً کد مالیاتی یا نشانی Peppol شرکت خود را برای تولید فایل XML کامل وارد کنید."
+
+#. module: account_edi_ubl_cii
+#. odoo-python
+#: code:addons/account_edi_ubl_cii/models/account_move_send.py:0
+msgid ""
+"Please install the french Chorus pro module to have all the specific rules."
+msgstr "لطفاً ماژول Chorus Pro فرانسه را برای اعمال تمام قوانین خاص نصب کنید."
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__peppol_eas__9945
+msgid "Poland VAT"
+msgstr "مالیات بر ارزش افزوده لهستان"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__peppol_eas__9946
+msgid "Portugal VAT"
+msgstr "مالیات بر ارزش افزوده پرتغال"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model,name:account_edi_ubl_cii.model_ir_actions_report
+msgid "Report Action"
+msgstr "عملیات گزارش"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__peppol_eas__9947
+msgid "Romania VAT"
+msgstr "مالیات بر ارزش افزوده رومانی"
+
+#. module: account_edi_ubl_cii
+#. odoo-python
+#: code:addons/account_edi_ubl_cii/models/account_edi_common.py:0
+msgid "Rounding"
+msgstr "گرد کردن"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__account_tax__ubl_cii_tax_category_code__s
+msgid "S - Standard rate"
+msgstr "S - نرخ استاندارد"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__peppol_eas__9918
+msgid "S.W.I.F.T"
+msgstr "سوئیفت (SWIFT)"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__peppol_eas__0142
+msgid "SECETI Object Identifiers"
+msgstr "شناسه‌های شیء SECETI"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model,name:account_edi_ubl_cii.model_account_edi_xml_ubl_sg
+msgid "SG BIS Billing 3.0"
+msgstr "SG BIS Billing 3.0"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model,name:account_edi_ubl_cii.model_account_edi_xml_ubl_nl
+msgid "SI-UBL 2.0 (NLCIUS)"
+msgstr "SI-UBL 2.0 (NLCIUS)"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__peppol_eas__0135
+msgid "SIA Object Identifiers"
+msgstr "شناسه‌های شیء SIA"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__peppol_eas__9951
+msgid "San Marino VAT"
+msgstr "مالیات بر ارزش افزوده سن مارینو"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__peppol_eas__9948
+msgid "Serbia VAT"
+msgstr "مالیات بر ارزش افزوده صربستان"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__invoice_edi_format__ubl_sg
+msgid "Singapore (BIS Billing 3.0 SG)"
+msgstr "سنگاپور (BIS Billing 3.0 SG)"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__peppol_eas__0195
+msgid "Singapore UEN"
+msgstr "شماره ثبت واحد تجاری سنگاپور (UEN)"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__peppol_eas__9950
+msgid "Slovakia VAT"
+msgstr "مالیات بر ارزش افزوده اسلواکی"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__peppol_eas__9949
+msgid "Slovenia VAT"
+msgstr "مالیات بر ارزش افزوده اسلوونی"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__peppol_eas__9920
+msgid "Spain VAT"
+msgstr "مالیات بر ارزش افزوده اسپانیا"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__peppol_eas__0007
+msgid "Sweden Org.nr."
+msgstr "شماره سازمانی سوئد (Org.nr.)"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__peppol_eas__9955
+msgid "Sweden VAT"
+msgstr "مالیات بر ارزش افزوده سوئد"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__peppol_eas__0183
+msgid "Swiss UIDB"
+msgstr "شماره UIDB سوئیس"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__peppol_eas__9927
+msgid "Swiss VAT"
+msgstr "مالیات بر ارزش افزوده سوئیس"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model,name:account_edi_ubl_cii.model_account_tax
+msgid "Tax"
+msgstr "مالیات"
+
+#. module: account_edi_ubl_cii
+#. odoo-python
+#: code:addons/account_edi_ubl_cii/models/account_edi_common.py:0
+msgid "Tax '%(tax_name)s' is invalid: %(error_message)s"
+msgstr "مالیات «%(tax_name)s» نامعتبر است: %(error_message)s"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields,field_description:account_edi_ubl_cii.field_account_tax__ubl_cii_tax_category_code
+msgid "Tax Category Code"
+msgstr "کد دسته‌بندی مالیات"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__peppol_eas__9999
+msgid "Turkey VAT"
+msgstr "مالیات بر ارزش افزوده ترکیه"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields,field_description:account_edi_ubl_cii.field_account_edi_common__ubl_cii_xml_id
+#: model:ir.model.fields,field_description:account_edi_ubl_cii.field_account_edi_xml_cii__ubl_cii_xml_id
+#: model:ir.model.fields,field_description:account_edi_ubl_cii.field_account_edi_xml_ubl_20__ubl_cii_xml_id
+#: model:ir.model.fields,field_description:account_edi_ubl_cii.field_account_edi_xml_ubl_21__ubl_cii_xml_id
+#: model:ir.model.fields,field_description:account_edi_ubl_cii.field_account_edi_xml_ubl_a_nz__ubl_cii_xml_id
+#: model:ir.model.fields,field_description:account_edi_ubl_cii.field_account_edi_xml_ubl_bis3__ubl_cii_xml_id
+#: model:ir.model.fields,field_description:account_edi_ubl_cii.field_account_edi_xml_ubl_de__ubl_cii_xml_id
+#: model:ir.model.fields,field_description:account_edi_ubl_cii.field_account_edi_xml_ubl_efff__ubl_cii_xml_id
+#: model:ir.model.fields,field_description:account_edi_ubl_cii.field_account_edi_xml_ubl_nl__ubl_cii_xml_id
+#: model:ir.model.fields,field_description:account_edi_ubl_cii.field_account_edi_xml_ubl_sg__ubl_cii_xml_id
+#: model:ir.model.fields,field_description:account_edi_ubl_cii.field_account_move__ubl_cii_xml_id
+msgid "UBL/CII XML ID"
+msgstr "شناسه XML UBL/CII"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__peppol_eas__9953
+msgid "UK VAT"
+msgstr "مالیات بر ارزش افزوده بریتانیا"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__invoice_edi_format__ubl_20
+msgid "UBL 2.0"
+msgstr "UBL 2.0"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__invoice_edi_format__ubl_21
+msgid "UBL 2.1"
+msgstr "UBL 2.1"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__invoice_edi_format__ubl_efff
+msgid "UBL E-FFF (BE)"
+msgstr "UBL E-FFF (BE)"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model,name:account_edi_ubl_cii.model_account_edi_xml_ubl_20
+msgid "UBL EN 16931"
+msgstr "UBL EN 16931"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model,name:account_edi_ubl_cii.model_account_edi_xml_ubl_21
+msgid "UBL EN 16931 (withdrawal)"
+msgstr "UBL EN 16931 (منسوخ شده)"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__peppol_eas__9954
+msgid "USA VAT"
+msgstr "مالیات بر ارزش افزوده آمریکا"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__res_partner__peppol_eas__9956
+msgid "Ukraine VAT"
+msgstr "مالیات بر ارزش افزوده اوکراین"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__account_tax__ubl_cii_tax_category_code__aa
+msgid "Uz - Sales Tax"
+msgstr "Uz - مالیات بر فروش"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__account_tax__ubl_cii_tax_category_code__v
+msgid "V - Mixed tax rate"
+msgstr "V - نرخ مالیات ترکیبی"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields.selection,name:account_edi_ubl_cii.selection__account_tax__ubl_cii_tax_category_code__z
+msgid "Z - Goods for EU supply subject to margin scheme"
+msgstr "Z - کالاهای عرضه اتحادیه اروپا مشمول طرح حاشیه سود"
+
+#. module: account_edi_ubl_cii
+#: model:ir.model.fields,help:account_edi_ubl_cii.field_res_partner__peppol_endpoint
+#: model:ir.model.fields,help:account_edi_ubl_cii.field_res_users__peppol_endpoint
+msgid ""
+"e-address of the partner's Peppol access point. It can be the partner's VAT "
+"or an EAS code number (OSN, SIRET, etc.)"
+msgstr ""
+"نشانی الکترونیک نقطه دسترسی Peppol شریک تجاری. این می‌تواند کد مالیاتی شریک یا یک شماره کد EAS (OSN، SIRET و غیره) باشد."
+
+#. module: account_edi_ubl_cii
+#. odoo-python
+#: code:addons/account_edi_ubl_cii/models/account_edi_xml_ubl_bis3.py:0
+msgid ""
+"nl: The BSN number differs from the KvK number. It might be due to a recent "
+"change in the records of the Chamber of Commerce."
+msgstr ""
+"هلند: شماره BSN با شماره KvK متفاوت است. این ممکن است به دلیل تغییر اخیر در سوابق اتاق بازرگانی باشد."

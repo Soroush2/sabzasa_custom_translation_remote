@@ -1,0 +1,56 @@
+#. module: documents_spreadsheet_crm
+#. odoo-javascript
+#: code:addons/documents_spreadsheet_crm/data/files/pipeline_dashboard.json:0
+#, python-format
+msgid "Actuals vs Target"
+msgstr "عملکرد واقعی در مقابل هدف"
+
+#. module: documents_spreadsheet_crm
+#. odoo-javascript
+#: code:addons/documents_spreadsheet_crm/data/files/pipeline_dashboard.json:0
+#, python-format
+msgid "Expected Revenue by Stage"
+msgstr "درآمد مورد انتظار به‌تفکیک مرحله"
+
+#. module: documents_spreadsheet_crm
+#. odoo-javascript
+#: code:addons/documents_spreadsheet_crm/data/files/pipeline_dashboard.json:0
+#, python-format
+msgid "Loss Reasons"
+msgstr "دلایل شکست"
+
+#. module: documents_spreadsheet_crm
+#. odoo-javascript
+#: code:addons/documents_spreadsheet_crm/data/files/pipeline_dashboard.json:0
+#, python-format
+msgid "Lost Opportunities by Stage"
+msgstr "فرصت‌های از دست‌رفته به‌تفکیک مرحله"
+
+#. module: documents_spreadsheet_crm
+#: model:spreadsheet.template,name:documents_spreadsheet_crm.spreadsheet_template_mrr_nrr_pipeline_revenue
+msgid "MRR/NRR Pipeline Revenue Report (Monthly)"
+msgstr "گزارش درآمد قیف فروش MRR/NRR (ماهانه)"
+
+#. module: documents_spreadsheet_crm
+#. odoo-javascript
+#: code:addons/documents_spreadsheet_crm/data/files/pipeline_dashboard.json:0
+#, python-format
+msgid "Opportunities by Stage"
+msgstr "فرصت‌ها به‌تفکیک مرحله"
+
+#. module: documents_spreadsheet_crm
+#: model:spreadsheet.template,name:documents_spreadsheet_crm.spreadsheet_template_pipeline_revenue
+msgid "Pipeline Revenue Report (Monthly)"
+msgstr "گزارش درآمد قیف فروش (ماهانه)"
+
+#. module: documents_spreadsheet_crm
+#: model:spreadsheet.template,name:documents_spreadsheet_crm.spreadsheet_template_pipeline_dashboard
+msgid "Pipeline dashboard"
+msgstr "داشبورد قیف فروش"
+
+#. module: documents_spreadsheet_crm
+#. odoo-javascript
+#: code:addons/documents_spreadsheet_crm/data/files/pipeline_dashboard.json:0
+#, python-format
+msgid "Year"
+msgstr "سال"

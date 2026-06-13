@@ -1,0 +1,68 @@
+#. module: documents_sign
+#: model:ir.model,name:documents_sign.model_documents_workflow_rule
+msgid ""
+"A set of condition and actions which will be available to all attachments "
+"matching the conditions"
+msgstr ""
+"مجموعه‌ای از شرایط و اقدامات که برای تمامی پیوست‌های منطبق با این شرایط در دسترس خواهد بود"
+
+#. module: documents_sign
+#: model:ir.model.fields,field_description:documents_sign.field_documents_workflow_rule__create_model
+msgid "Create"
+msgstr "ایجاد"
+
+#. module: documents_sign
+#: model_terms:ir.ui.view,arch_db:documents_sign.res_config_settings_view_form_inherit_documents_sign
+msgid ""
+"Each document template can be configured to centralize signed documents into"
+" a specific workspace."
+msgstr ""
+"هر الگوی سند می‌تواند به‌گونه‌ای پیکربندی شود که اسناد امضاشده را در یک فضای کاری مشخص متمرکز کند."
+
+#. module: documents_sign
+#: model_terms:ir.ui.view,arch_db:documents_sign.res_config_settings_view_form_inherit_documents_sign
+msgid "Go to Sign Document Templates"
+msgstr "رفتن به الگوهای امضای اسناد"
+
+#. module: documents_sign
+#. odoo-python
+#: code:addons/documents_sign/models/documents_workflow_rule.py:0
+#, python-format
+msgid "New templates"
+msgstr "الگوهای جدید"
+
+#. module: documents_sign
+#: model:ir.model.fields.selection,name:documents_sign.selection__documents_workflow_rule__create_model__sign_template_direct
+msgid "PDF to Sign"
+msgstr "پی‌دی‌اف جهت امضا"
+
+#. module: documents_sign
+#: model:documents.workflow.rule,name:documents_sign.documents_sign_rule_sign_directly
+#: model_terms:ir.ui.view,arch_db:documents_sign.res_config_settings_view_form_inherit_documents_sign
+msgid "Sign"
+msgstr "امضا"
+
+#. module: documents_sign
+#: model:ir.model.fields.selection,name:documents_sign.selection__documents_workflow_rule__create_model__sign_template_new
+msgid "Signature PDF Template"
+msgstr "الگوی پی‌دی‌اف امضا"
+
+#. module: documents_sign
+#: model:ir.model,name:documents_sign.model_sign_request
+msgid "Signature Request"
+msgstr "درخواست امضا"
+
+#. module: documents_sign
+#: model:ir.model,name:documents_sign.model_sign_template
+msgid "Signature Template"
+msgstr "الگوی امضا"
+
+#. module: documents_sign
+#: model:ir.model.fields,field_description:documents_sign.field_sign_template__documents_tag_ids
+msgid "Signed Document Tags"
+msgstr "برچسب‌های سند امضاشده"
+
+#. module: documents_sign
+#: model:ir.model.fields,field_description:documents_sign.field_sign_template__folder_id
+msgid "Signed Document Workspace"
+msgstr "فضای کاری اسناد امضاشده"

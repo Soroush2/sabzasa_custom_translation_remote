@@ -1,0 +1,10 @@
+#. module: account_bank_statement_import_ofx
+#: model:ir.model,name:account_bank_statement_import_ofx.model_account_journal
+msgid "Journal"
+msgstr "دفتر روزنامه"
+
+#. module: account_bank_statement_import_ofx
+#: code:addons/account_bank_statement_import_ofx/models/account_journal.py:0
+#, python-format
+msgid "The library 'ofxparse' is missing, OFX import cannot proceed."
+msgstr "کتابخانه 'ofxparse' موجود نیست، امکان ادامه فرآیند واردسازی OFX وجود ندارد."

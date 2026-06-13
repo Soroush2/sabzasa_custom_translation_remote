@@ -1,0 +1,22 @@
+
+#. module: pos_mrp
+#: model:ir.model.fields,field_description:pos_mrp.field_pos_order__display_name
+#: model:ir.model.fields,field_description:pos_mrp.field_pos_order_line__display_name
+msgid "Display Name"
+msgstr "نام نمایشی"
+
+#. module: pos_mrp
+#: model:ir.model.fields,field_description:pos_mrp.field_pos_order__id
+#: model:ir.model.fields,field_description:pos_mrp.field_pos_order_line__id
+msgid "ID"
+msgstr "شناسه"
+
+#. module: pos_mrp
+#: model:ir.model,name:pos_mrp.model_pos_order_line
+msgid "Point of Sale Order Lines"
+msgstr "سطرهای سفارش پایانه فروش"
+
+#. module: pos_mrp
+#: model:ir.model,name:pos_mrp.model_pos_order
+msgid "Point of Sale Orders"
+msgstr "سفارشات پایانه فروش"

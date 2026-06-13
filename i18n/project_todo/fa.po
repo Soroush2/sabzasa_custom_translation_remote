@@ -1,0 +1,820 @@
+
+#. module: project_todo
+#: model_terms:ir.ui.view,arch_db:project_todo.todo_user_onboarding
+msgid ""
+"&amp;#128075; <br/>\n"
+"    Welcome to the To-do app!"
+msgstr ""
+"&amp;#128075; <br/>\n"
+"    به برنامه «لیست انجام کار» خوش آمدید!"
+
+#. module: project_todo
+#: model_terms:ir.ui.view,arch_db:project_todo.todo_user_onboarding
+msgid ""
+"<br/>\n"
+"    <span style=\"font-size: 14px;\">\n"
+"        Ensure you follow the correct format and order. For example: Send "
+"invitations #event @Mitchell !\n"
+"    </span>"
+msgstr ""
+"<br/>\n"
+"    <span style=\"font-size: 14px;\">\n"
+"        مطمئن شوید که قالب و ترتیب صحیح را رعایت می‌کنید. به عنوان مثال: ارسال دعوت‌نامه‌ها #event @Mitchell !\n"
+"    </span>"
+
+#. module: project_todo
+#: model_terms:ir.ui.view,arch_db:project_todo.todo_user_onboarding
+msgid ""
+"<span style=\"font-size: 14px;\">\n"
+"                    Add a checklist\n"
+"                    (/<span style=\"font-style: italic;\">checklist</span>)\n"
+"                </span>"
+msgstr ""
+"<span style=\"font-size: 14px;\">\n"
+"                    افزودن یک چک‌لیست\n"
+"                    (/<span style=\"font-style: italic;\">checklist</span>)\n"
+"                </span>"
+
+#. module: project_todo
+#: model_terms:ir.ui.view,arch_db:project_todo.todo_user_onboarding
+msgid ""
+"<span style=\"font-size: 14px;\">\n"
+"                    Add a separator\n"
+"                    (/<span style=\"font-style: italic;\">separator</span>)\n"
+"                </span>"
+msgstr ""
+"<span style=\"font-size: 14px;\">\n"
+"                    افزودن یک جداکننده\n"
+"                    (/<span style=\"font-style: italic;\">separator</span>)\n"
+"                </span>"
+
+#. module: project_todo
+#: model_terms:ir.ui.view,arch_db:project_todo.todo_user_onboarding
+msgid ""
+"<span style=\"font-size: 14px;\">\n"
+"                    Use\n"
+"                    /<span style=\"font-style: italic;\">heading</span>\n"
+"                    to convert a text into a title\n"
+"                </span>"
+msgstr ""
+"<span style=\"font-size: 14px;\">\n"
+"                    استفاده از\n"
+"                    /<span style=\"font-style: italic;\">heading</span>\n"
+"                    برای تبدیل متن به تیتر\n"
+"                </span>"
+
+#. module: project_todo
+#: model_terms:ir.ui.view,arch_db:project_todo.todo_user_onboarding
+msgid ""
+"<span style=\"font-size: 14px;\">\n"
+"            Below this list, try\n"
+"            <span style=\"font-weight: bolder;\">commands</span>\n"
+"            by\n"
+"            <span style=\"font-weight: bolder;\">\n"
+"                <font style=\"color: #017E84\">typing</font>\n"
+"            </span>\n"
+"            \"<span style=\"font-weight: bolder;\">/</span>\"\n"
+"        </span>"
+msgstr ""
+"<span style=\"font-size: 14px;\">\n"
+"            پایین این لیست، \n"
+"            <span style=\"font-weight: bolder;\">فرمان‌ها</span>\n"
+"            را با \n"
+"            <span style=\"font-weight: bolder;\">\n"
+"                <font style=\"color: #017E84\">تایپ کردن</font>\n"
+"            </span>\n"
+"            \"<span style=\"font-weight: bolder;\">/</span>\"\n"
+"            امتحان کنید\n"
+"        </span>"
+
+#. module: project_todo
+#: model_terms:ir.ui.view,arch_db:project_todo.todo_user_onboarding
+msgid ""
+"<span style=\"font-size: 14px;\">\n"
+"            Select text to\n"
+"            <font style=\"background-color: #017E84; color: "
+"white\">Highlight</font>,\n"
+"            <span style=\"text-decoration-line: line-through;"
+"\">strikethrough</span>\n"
+"            or\n"
+"            <span style=\"font-weight: bolder;\">style</span>\n"
+"            <span style=\"font-style: italic; text-decoration-line: "
+"underline;\">it</span>\n"
+"        </span>"
+msgstr ""
+"<span style=\"font-size: 14px;\">\n"
+"            متن را برای \n"
+"            <font style=\"background-color: #017E84; color: white\">برجسته کردن (Highlight)</font>،\n"
+"            <span style=\"text-decoration-line: line-through;\">خط زدن</span>\n"
+"            یا\n"
+"            <span style=\"font-weight: bolder;\">استایل‌دهی</span>\n"
+"            به <span style=\"font-style: italic; text-decoration-line: underline;\">آن</span> انتخاب کنید\n"
+"        </span>"
+
+#. module: project_todo
+#: model_terms:ir.ui.view,arch_db:project_todo.todo_user_onboarding
+msgid ""
+"<span style=\"font-size: 14px;\">\n"
+"        Access your personal pipeline with your to-dos and assigned tasks by "
+"going to the Project app and clicking\n"
+"        <span>\n"
+"            <font style=\"font-weight: bolder;\" class=\"text-o-color-2\">My "
+"Tasks</font>.\n"
+"        </span>\n"
+"    </span>\n"
+"    <br/>\n"
+"    <br/>\n"
+"    <span style=\"font-size: 14px;\">\n"
+"        There, your to-dos are listed as\n"
+"        <span style=\"font-weight: bolder;\">\n"
+"            <font class=\"text-o-color-2\">private tasks.</font>\n"
+"        </span>\n"
+"        Any task you create privately will also be included in your to-dos. "
+"Essentially, they are interchangeable.\n"
+"    </span>"
+msgstr ""
+"<span style=\"font-size: 14px;\">\n"
+"        با رفتن به برنامه پروژه و کلیک بر روی \n"
+"        <span>\n"
+"            <font style=\"font-weight: bolder;\" class=\"text-o-color-2\">وظایف من</font>\n"
+"        </span>\n"
+"        به پی‌لاین شخصی خود شامل کارها و وظایف محول شده دسترسی پیدا کنید.\n"
+"    </span>\n"
+"    <br/>\n"
+"    <br/>\n"
+"    <span style=\"font-size: 14px;\">\n"
+"        در آنجا، کارهای شما به عنوان \n"
+"        <span style=\"font-weight: bolder;\">\n"
+"            <font class=\"text-o-color-2\">وظایف خصوصی</font>\n"
+"        </span>\n"
+"        لیست شده‌اند. هر وظیفه‌ای که به صورت خصوصی ایجاد کنید نیز در لیست کارهای شما گنجانده می‌شود. در واقع، این دو ماهیت یکسانی دارند.\n"
+"    </span>"
+
+#. module: project_todo
+#: model_terms:ir.ui.view,arch_db:project_todo.todo_user_onboarding
+msgid ""
+"<span style=\"font-size: 14px;\">\n"
+"        By default, to-dos are only visible to you. You can share them with "
+"other users by adding them as\n"
+"        <span>\n"
+"            <font style=\"font-weight: bolder;\" class=\"text-o-"
+"color-2\">assignees</font>.\n"
+"        </span>\n"
+"    </span>\n"
+"    <br/>"
+msgstr ""
+"<span style=\"font-size: 14px;\">\n"
+"        به طور پیش‌فرض، کارها فقط برای شما قابل مشاهده هستند. می‌توانید با افزودن سایر کاربران به عنوان \n"
+"        <span>\n"
+"            <font style=\"font-weight: bolder;\" class=\"text-o-color-2\">مسئول</font>\n"
+"        </span>،\n"
+"        آن‌ها را با دیگران به اشتراک بگذارید.\n"
+"    </span>\n"
+"    <br/>"
+
+#. module: project_todo
+#: model_terms:ir.ui.view,arch_db:project_todo.todo_user_onboarding
+msgid ""
+"<span style=\"font-size: 14px;\">\n"
+"        Customize the stages from the\n"
+"        <span style=\"font-weight: bolder;\">\n"
+"            <font class=\"text-o-color-2\">Kanban view</font>\n"
+"        </span>\n"
+"        to reflect your preferred workflow.\n"
+"    </span>"
+msgstr ""
+"<span style=\"font-size: 14px;\">\n"
+"        مراحل را در \n"
+"        <span style=\"font-weight: bolder;\">\n"
+"            <font class=\"text-o-color-2\">نمای کانبان</font>\n"
+"        </span>\n"
+"        سفارشی کنید تا نشان‌دهنده گردش کار مورد نظر شما باشد.\n"
+"    </span>"
+
+#. module: project_todo
+#: model_terms:ir.ui.view,arch_db:project_todo.todo_user_onboarding
+msgid ""
+"<span style=\"font-size: 14px;\">\n"
+"        If you want to assign your to-do to a specific project, open the ⚙️ "
+"menu and click\n"
+"        <span>\n"
+"            <font style=\"font-weight: bolder;\" class=\"text-o-"
+"color-2\">Convert to Task</font>.\n"
+"        </span>\n"
+"        This action will make it visible to other users.\n"
+"    </span>\n"
+"    <br/>"
+msgstr ""
+"<span style=\"font-size: 14px;\">\n"
+"        اگر می‌خواهید کار خود را به یک پروژه خاص اختصاص دهید، منوی ⚙️ را باز کرده و بر روی \n"
+"        <span>\n"
+"            <font style=\"font-weight: bolder;\" class=\"text-o-color-2\">تبدیل به وظیفه</font>\n"
+"        </span>\n"
+"        کلیک کنید. این اقدام باعث می‌شود کار برای سایر کاربران نیز قابل مشاهده باشد.\n"
+"    </span>\n"
+"    <br/>"
+
+#. module: project_todo
+#: model_terms:ir.ui.view,arch_db:project_todo.todo_user_onboarding
+msgid ""
+"<span style=\"font-size: 14px;\">\n"
+"        Use it to manage your work, take notes on the go, and create tasks "
+"based on them.\n"
+"    </span>"
+msgstr ""
+"<span style=\"font-size: 14px;\">\n"
+"        از آن برای مدیریت کارهایتان، یادداشت‌برداری در حین حرکت و ایجاد وظایف بر اساس آن‌ها استفاده کنید.\n"
+"    </span>"
+
+#. module: project_todo
+#: model_terms:ir.ui.view,arch_db:project_todo.todo_user_onboarding
+msgid ""
+"<span style=\"font-size: 14px;\">\n"
+"        Use these keywords in the title to streamline your to-dos:\n"
+"    </span>\n"
+"    <br/>"
+msgstr ""
+"<span style=\"font-size: 14px;\">\n"
+"        از این کلمات کلیدی در عنوان استفاده کنید تا کارهای خود را سازماندهی کنید:\n"
+"    </span>\n"
+"    <br/>"
+
+#. module: project_todo
+#: model_terms:ir.ui.view,arch_db:project_todo.todo_user_onboarding
+msgid ""
+"<span style=\"font-size: 14px;\">\n"
+"        Wherever you are, use the magic keyboard shortcut to add yourself a "
+"reminder &amp;#128161;\n"
+"    </span>\n"
+"    <br/>"
+msgstr ""
+"<span style=\"font-size: 14px;\">\n"
+"        هر کجا که هستید، از میانبر جادویی کیبورد برای افزودن یادآور به خودتان استفاده کنید &amp;#128161;\n"
+"    </span>\n"
+"    <br/>"
+
+#. module: project_todo
+#: model_terms:ir.ui.view,arch_db:project_todo.todo_user_onboarding
+msgid ""
+"<span style=\"font-size: 14px;\">Check this box to indicate it's done</span>"
+msgstr ""
+"<span style=\"font-size: 14px;\">این باکس را تیک بزنید تا به عنوان «انجام شده» علامت‌گذاری شود</span>"
+
+#. module: project_todo
+#: model_terms:ir.ui.view,arch_db:project_todo.todo_user_onboarding
+msgid ""
+"<span style=\"font-size: 14px;\">Click anywhere, and just start typing</span>"
+msgstr ""
+"<span style=\"font-size: 14px;\">هر جایی کلیک کنید و شروع به تایپ کنید</span>"
+
+#. module: project_todo
+#: model_terms:ir.ui.view,arch_db:project_todo.todo_user_onboarding
+msgid ""
+"<span style=\"font-size: 14px;\">Press Ctrl+Z/⌘+Z to undo any change</span>"
+msgstr ""
+"<span style=\"font-size: 14px;\">برای لغو تغییرات (Undo)، کلیدهای Ctrl+Z یا ⌘+Z را فشار دهید</span>"
+#. module: project_todo
+#: model_terms:ir.ui.view,arch_db:project_todo.todo_user_onboarding
+msgid ""
+"<span style=\"font-size: 14px;\">This private to-do is for you to play "
+"around with.</span>\n"
+"    <br/>\n"
+"    <span style=\"font-size: 14px;\">Ready to give it a spin?</span>"
+msgstr ""
+"<span style=\"font-size: 14px;\">این لیست کارهای خصوصی برای تمرین و یادگیری شماست.</span>\n"
+"    <br/>\n"
+"    <span style=\"font-size: 14px;\">آماده‌اید آن را امتحان کنید؟</span>"
+
+#. module: project_todo
+#: model_terms:ir.ui.view,arch_db:project_todo.todo_user_onboarding
+msgid "<span style=\"font-size: 14px;\">Try the following</span>"
+msgstr "<span style=\"font-size: 14px;\">موارد زیر را امتحان کنید</span>"
+
+#. module: project_todo
+#: model_terms:ir.ui.view,arch_db:project_todo.todo_user_onboarding
+msgid ""
+"<span style=\"font-weight: bolder;\">\n"
+"                <font class=\"text-o-color-2\">!!!:</font>\n"
+"            </span>\n"
+"            Mark the to-do as urgent"
+msgstr ""
+"<span style=\"font-weight: bolder;\">\n"
+"                <font class=\"text-o-color-2\">!!!:</font>\n"
+"            </span>\n"
+"            علامت‌گذاری کار به عنوان فوری"
+
+#. module: project_todo
+#: model_terms:ir.ui.view,arch_db:project_todo.todo_user_onboarding
+msgid ""
+"<span style=\"font-weight: bolder;\">\n"
+"                <font class=\"text-o-color-2\">!!:</font>\n"
+"            </span>\n"
+"            Mark the to-do as high priority"
+msgstr ""
+"<span style=\"font-weight: bolder;\">\n"
+"                <font class=\"text-o-color-2\">!!:</font>\n"
+"            </span>\n"
+"            علامت‌گذاری کار با اولویت بالا"
+
+#. module: project_todo
+#: model_terms:ir.ui.view,arch_db:project_todo.todo_user_onboarding
+msgid ""
+"<span style=\"font-weight: bolder;\">\n"
+"                <font class=\"text-o-color-2\">!:</font>\n"
+"            </span>\n"
+"            Mark the to-do as medium priority"
+msgstr ""
+"<span style=\"font-weight: bolder;\">\n"
+"                <font class=\"text-o-color-2\">!:</font>\n"
+"            </span>\n"
+"            علامت‌گذاری کار با اولویت متوسط"
+
+#. module: project_todo
+#: model_terms:ir.ui.view,arch_db:project_todo.todo_user_onboarding
+msgid ""
+"<span style=\"font-weight: bolder;\">\n"
+"                <font class=\"text-o-color-2\">#tags:</font>\n"
+"            </span>\n"
+"            Add tags to categorize the to-do"
+msgstr ""
+"<span style=\"font-weight: bolder;\">\n"
+"                <font class=\"text-o-color-2\">#tags:</font>\n"
+"            </span>\n"
+"            افزودن برچسب برای دسته‌بندی کارها"
+
+#. module: project_todo
+#: model_terms:ir.ui.view,arch_db:project_todo.todo_user_onboarding
+msgid ""
+"<span style=\"font-weight: bolder;\">\n"
+"                <font class=\"text-o-color-2\">@user:</font>\n"
+"            </span>\n"
+"            Assign the to-do to a specific user"
+msgstr ""
+"<span style=\"font-weight: bolder;\">\n"
+"                <font class=\"text-o-color-2\">@user:</font>\n"
+"            </span>\n"
+"            تخصیص کار به یک کاربر خاص"
+
+#. module: project_todo
+#: model_terms:ir.ui.view,arch_db:project_todo.todo_user_onboarding
+msgid ""
+"<span style=\"font-weight: bolder;\">\n"
+"                <font class=\"text-o-color-2\">Alt + Shift + T</font>\n"
+"            </span>\n"
+"            (Windows/Linux)"
+msgstr ""
+"<span style=\"font-weight: bolder;\">\n"
+"                <font class=\"text-o-color-2\">Alt + Shift + T</font>\n"
+"            </span>\n"
+"            (ویندوز/لینوکس)"
+
+#. module: project_todo
+#: model_terms:ir.ui.view,arch_db:project_todo.todo_user_onboarding
+msgid ""
+"<span style=\"font-weight: bolder;\">\n"
+"                <font class=\"text-o-color-2\">Ctrl + Shift + T</font>\n"
+"            </span>\n"
+"            (MacOs)"
+msgstr ""
+"<span style=\"font-weight: bolder;\">\n"
+"                <font class=\"text-o-color-2\">Ctrl + Shift + T</font>\n"
+"            </span>\n"
+"            (مک‌او‌اس)"
+
+#. module: project_todo
+#: model_terms:ir.ui.view,arch_db:project_todo.mail_activity_todo_create_popup
+msgid "Add To-Do"
+msgstr "افزودن کار"
+
+#. module: project_todo
+#. odoo-javascript
+#: code:addons/project_todo/static/src/web/activity/activity_menu_patch.js:0
+msgid "Add a To-Do"
+msgstr "افزودن یک کار"
+
+#. module: project_todo
+#: model_terms:ir.ui.view,arch_db:project_todo.mail_activity_todo_create_popup
+msgid "Add details about your to-do..."
+msgstr "افزودن جزئیات درباره کار..."
+
+#. module: project_todo
+#: model_terms:ir.ui.view,arch_db:project_todo.project_task_view_todo_form
+#: model_terms:ir.ui.view,arch_db:project_todo.project_task_view_todo_search
+msgid "Archived"
+msgstr "بایگانی شده"
+
+#. module: project_todo
+#. odoo-javascript
+#: code:addons/project_todo/static/src/views/todo_form/todo_form_controller.js:0
+msgid "Are you sure you want to restore this version?"
+msgstr "آیا مطمئن هستید که می‌خواهید این نسخه را بازیابی کنید؟"
+
+#. module: project_todo
+#: model:ir.model.fields,field_description:project_todo.field_mail_activity_todo_create__user_id
+msgid "Assigned to"
+msgstr "واگذار شده به"
+
+#. module: project_todo
+#: model_terms:ir.ui.view,arch_db:project_todo.project_task_view_todo_form
+#: model_terms:ir.ui.view,arch_db:project_todo.project_task_view_todo_search
+msgid "Assignees"
+msgstr "مسئولین"
+
+#. module: project_todo
+#: model_terms:ir.ui.view,arch_db:project_todo.project_task_view_todo_search
+msgid "By assigned tags"
+msgstr "بر اساس برچسب‌های اختصاص یافته"
+
+#. module: project_todo
+#: model_terms:ir.ui.view,arch_db:project_todo.project_task_view_todo_search
+msgid "By personal stages"
+msgstr "بر اساس مراحل شخصی"
+
+#. module: project_todo
+#: model_terms:ir.ui.view,arch_db:project_todo.project_task_view_todo_conversion_form
+msgid "Choose tags from the selected project"
+msgstr "برچسب‌ها را از پروژه انتخاب شده برگزینید"
+
+#. module: project_todo
+#: model_terms:ir.ui.view,arch_db:project_todo.project_task_view_todo_search
+msgid "Closed"
+msgstr "بسته شده"
+
+#. module: project_todo
+#: model_terms:ir.ui.view,arch_db:project_todo.project_task_view_todo_search
+msgid "Closed On"
+msgstr "بسته شده در"
+
+#. module: project_todo
+#. odoo-javascript
+#: code:addons/project_todo/static/src/views/todo_form/todo_form_controller.js:0
+#: model:ir.actions.act_window,name:project_todo.project_task_action_convert_todo_to_task
+#: model_terms:ir.ui.view,arch_db:project_todo.project_task_view_todo_conversion_form
+msgid "Convert to Task"
+msgstr "تبدیل به وظیفه"
+
+#. module: project_todo
+#: model_terms:ir.ui.view,arch_db:project_todo.todo_user_onboarding
+msgid "Convert to-dos into tasks"
+msgstr "تبدیل کارها به وظایف"
+
+#. module: project_todo
+#: model:ir.model.website_form_label:project_todo.model_project_task
+msgid "Create a Task"
+msgstr "ایجاد یک وظیفه"
+
+#. module: project_todo
+#: model:ir.model,name:project_todo.model_mail_activity_todo_create
+msgid "Create activity and todo at the same time"
+msgstr "ایجاد فعالیت و کار به صورت همزمان"
+
+#. module: project_todo
+#: model_terms:ir.ui.view,arch_db:project_todo.todo_user_onboarding
+msgid "Create to-dos from anywhere"
+msgstr "ایجاد کار از هر کجا"
+
+#. module: project_todo
+#: model:ir.model.fields,field_description:project_todo.field_mail_activity_todo_create__create_uid
+msgid "Created by"
+msgstr "ایجاد شده توسط"
+
+#. module: project_todo
+#: model:ir.model.fields,field_description:project_todo.field_mail_activity_todo_create__create_date
+msgid "Created on"
+msgstr "ایجاد شده در"
+
+#. module: project_todo
+#: model_terms:ir.ui.view,arch_db:project_todo.project_task_view_todo_search
+msgid "Deadline"
+msgstr "مهلت"
+
+#. module: project_todo
+#: model_terms:ir.ui.view,arch_db:project_todo.project_task_view_todo_kanban
+msgid "Delete"
+msgstr "حذف"
+
+#. module: project_todo
+#: model_terms:ir.ui.view,arch_db:project_todo.mail_activity_todo_create_popup
+#: model_terms:ir.ui.view,arch_db:project_todo.project_task_view_todo_conversion_form
+msgid "Discard"
+msgstr "صرف‌نظر"
+
+#. module: project_todo
+#: model:ir.model.fields,field_description:project_todo.field_mail_activity_todo_create__display_name
+#: model:ir.model.fields,field_description:project_todo.field_project_task__display_name
+#: model:ir.model.fields,field_description:project_todo.field_res_users__display_name
+msgid "Display Name"
+msgstr "نام نمایشی"
+#. module: project_todo
+#: model:ir.model.fields,field_description:project_todo.field_mail_activity_todo_create__date_deadline
+msgid "Due Date"
+msgstr "تاریخ سررسید"
+
+#. module: project_todo
+#: model_terms:ir.ui.view,arch_db:project_todo.todo_user_onboarding
+msgid "Enhance Your To-Dos with Shortcuts &amp;#9889;"
+msgstr "کارهای خود را با میانبرها ارتقا دهید &amp;#9889;"
+
+#. module: project_todo
+#: model_terms:ir.ui.view,arch_db:project_todo.project_task_view_todo_search
+msgid "Future Activities"
+msgstr "فعالیت‌های آینده"
+
+#. module: project_todo
+#: model_terms:ir.ui.view,arch_db:project_todo.todo_user_onboarding
+msgid "Hey"
+msgstr "سلام"
+
+#. module: project_todo
+#: model:ir.model.fields,field_description:project_todo.field_mail_activity_todo_create__id
+#: model:ir.model.fields,field_description:project_todo.field_project_task__id
+#: model:ir.model.fields,field_description:project_todo.field_res_users__id
+msgid "ID"
+msgstr "شناسه"
+
+#. module: project_todo
+#: model_terms:ir.actions.act_window,help:project_todo.project_task_action_todo
+msgid ""
+"Keep your work organized by using memos and to-do lists.\n"
+"                Your to-do items are private by default, but you can choose "
+"to share them with others by adding them as assignees."
+msgstr ""
+"با استفاده از یادداشت‌ها و لیست‌های انجام کار، فعالیت‌های خود را سازمان‌دهی کنید.\n"
+"                موارد لیست کارهای شما به صورت پیش‌فرض خصوصی هستند، اما می‌توانید با افزودن دیگران به عنوان مسئول، آن‌ها را به اشتراک بگذارید."
+
+#. module: project_todo
+#: model:ir.model.fields,field_description:project_todo.field_mail_activity_todo_create__write_uid
+msgid "Last Updated by"
+msgstr "آخرین به‌روزرسانی توسط"
+
+#. module: project_todo
+#: model:ir.model.fields,field_description:project_todo.field_mail_activity_todo_create__write_date
+msgid "Last Updated on"
+msgstr "آخرین به‌روزرسانی در"
+
+#. module: project_todo
+#: model_terms:ir.ui.view,arch_db:project_todo.project_task_view_todo_search
+msgid "Late Activities"
+msgstr "فعالیت‌های معوق"
+
+#. module: project_todo
+#: model_terms:ir.ui.view,arch_db:project_todo.todo_user_onboarding
+msgid "Manage your to-dos and assigned tasks from a single place"
+msgstr "کارهای خود و وظایف محول شده را از یک محل واحد مدیریت کنید"
+
+#. module: project_todo
+#: model_terms:ir.ui.view,arch_db:project_todo.project_task_view_todo_search
+msgid "My Activities"
+msgstr "فعالیت‌های من"
+
+#. module: project_todo
+#: model_terms:ir.actions.act_window,help:project_todo.project_task_action_todo
+msgid "No to-do found. Let's create one!"
+msgstr "هیچ موردی در لیست کارها یافت نشد. بیایید یکی ایجاد کنیم!"
+
+#. module: project_todo
+#: model:ir.model.fields,field_description:project_todo.field_mail_activity_todo_create__note
+msgid "Note"
+msgstr "یادداشت"
+
+#. module: project_todo
+#: model_terms:ir.ui.view,arch_db:project_todo.project_task_view_todo_search
+msgid "Open"
+msgstr "باز"
+
+#. module: project_todo
+#: model_terms:ir.ui.view,arch_db:project_todo.todo_user_onboarding
+msgid "Organize your to-dos however you want"
+msgstr "لیست کارهای خود را هر طور که می‌خواهید سازمان‌دهی کنید"
+
+#. module: project_todo
+#: model_terms:ir.ui.view,arch_db:project_todo.project_task_view_todo_calendar
+msgid "Personal Stage"
+msgstr "مرحله شخصی"
+
+#. module: project_todo
+#: model_terms:ir.ui.view,arch_db:project_todo.project_task_view_todo_search
+msgid "Priority"
+msgstr "اولویت"
+
+#. module: project_todo
+#: model_terms:ir.ui.view,arch_db:project_todo.mail_activity_todo_create_popup
+msgid "Reminder to..."
+msgstr "یادآوری برای..."
+
+#. module: project_todo
+#. odoo-javascript
+#: code:addons/project_todo/static/src/views/todo_form/todo_form_controller.js:0
+msgid "Restore"
+msgstr "بازیابی"
+
+#. module: project_todo
+#. odoo-javascript
+#: code:addons/project_todo/static/src/views/todo_form/todo_form_controller.js:0
+msgid ""
+"Restoring will replace the current content with the selected version. Any "
+"unsaved changes will be lost."
+msgstr ""
+"بازیابی، محتوای فعلی را با نسخه انتخاب شده جایگزین می‌کند. تمام تغییرات ذخیره نشده از بین خواهند رفت."
+
+#. module: project_todo
+#: model_terms:ir.ui.view,arch_db:project_todo.project_task_view_todo_kanban
+msgid "Set Cover Image"
+msgstr "تنظیم تصویر کاور"
+
+#. module: project_todo
+#: model_terms:ir.ui.view,arch_db:project_todo.project_task_view_todo_search
+msgid "Show all records whose next activity date is past"
+msgstr "نمایش تمام رکوردهایی که تاریخ فعالیت بعدی آن‌ها گذشته است"
+
+#. module: project_todo
+#: model_terms:ir.ui.view,arch_db:project_todo.project_task_view_todo_search
+#: model_terms:ir.ui.view,arch_db:project_todo.project_task_view_todo_tree
+msgid "Stage"
+msgstr "مرحله"
+
+#. module: project_todo
+#: model:ir.model.fields,field_description:project_todo.field_mail_activity_todo_create__summary
+msgid "Summary"
+msgstr "خلاصه"
+
+#. module: project_todo
+#: model_terms:ir.ui.view,arch_db:project_todo.project_task_view_todo_search
+msgid "Tags"
+msgstr "برچسب‌ها"
+
+#. module: project_todo
+#. odoo-python
+#: code:addons/project_todo/models/res_users.py:0
+#: model:ir.model,name:project_todo.model_project_task
+msgid "Task"
+msgstr "وظیفه"
+
+#. module: project_todo
+#: model_terms:ir.ui.view,arch_db:project_todo.project_task_view_todo_form
+msgid "Task Title..."
+msgstr "عنوان وظیفه..."
+
+#. module: project_todo
+#. odoo-javascript
+#: code:addons/project_todo/static/src/views/todo_form/todo_form_controller.js:0
+msgid ""
+"The To-do description lacks any past content that could be restored at the "
+"moment."
+msgstr ""
+"توضیحات لیست کار فاقد هرگونه محتوای پیشین برای بازیابی در حال حاضر است."
+
+#. module: project_todo
+#. odoo-python
+#: code:addons/project_todo/models/res_users.py:0
+msgid "To-Do"
+msgstr "لیست کار"
+
+#. module: project_todo
+#: model:ir.ui.menu,name:project_todo.menu_todo_todos
+#: model_terms:ir.ui.view,arch_db:project_todo.project_task_view_todo_form
+msgid "To-do"
+msgstr "لیست کار"
+
+#. module: project_todo
+#. odoo-javascript
+#: code:addons/project_todo/static/src/views/todo_form/todo_form_controller.js:0
+msgid "To-do History"
+msgstr "تاریخچه لیست کار"
+
+#. module: project_todo
+#: model_terms:ir.ui.view,arch_db:project_todo.project_task_view_todo_quick_create_form
+msgid "To-do Title"
+msgstr "عنوان لیست کار"
+
+#. module: project_todo
+#: model:ir.actions.act_window,name:project_todo.project_task_action_todo
+#: model_terms:ir.ui.view,arch_db:project_todo.project_task_view_todo_activity
+#: model_terms:ir.ui.view,arch_db:project_todo.project_task_view_todo_calendar
+#: model_terms:ir.ui.view,arch_db:project_todo.project_task_view_todo_tree
+msgid "To-dos"
+msgstr "لیست‌های کار"
+
+#. module: project_todo
+#: model_terms:ir.ui.view,arch_db:project_todo.project_task_view_todo_search
+msgid "Today Activities"
+msgstr "فعالیت‌های امروز"
+
+#. module: project_todo
+#: model_terms:ir.ui.view,arch_db:project_todo.project_task_view_todo_search
+msgid "Todos"
+msgstr "لیست‌های کار"
+#. module: project_todo
+#. odoo-javascript
+#: code:addons/project_todo/static/src/views/todo_form/todo_form_control_panel.xml:0
+msgid "Toggle chatter"
+msgstr "تغییر وضعیت چت‌باکس"
+
+#. module: project_todo
+#: model_terms:ir.ui.view,arch_db:project_todo.project_task_view_todo_form
+msgid "Type Here..."
+msgstr "اینجا تایپ کنید..."
+
+#. module: project_todo
+#. odoo-python
+#: code:addons/project_todo/models/project_task.py:0
+msgid "Untitled to-do"
+msgstr "لیست کار بدون عنوان"
+
+#. module: project_todo
+#: model:ir.model.fields,help:project_todo.field_project_task__display_name
+msgid ""
+"Use these keywords in the title to set new tasks:\n"
+"\n"
+"        30h Allocate 30 hours to the task\n"
+"        #tags Set tags on the task\n"
+"        @user Assign the task to a user\n"
+"        ! Set the task a medium priority\n"
+"        !! Set the task a high priority\n"
+"        !!! Set the task a urgent priority\n"
+"\n"
+"        Make sure to use the right format and order e.g. Improve the "
+"configuration screen 5h #feature #v16 @Mitchell !"
+msgstr ""
+"از این کلمات کلیدی در عنوان برای تنظیم وظایف جدید استفاده کنید:\n"
+"\n"
+"        30h اختصاص ۳۰ ساعت به وظیفه\n"
+"        #tags تنظیم برچسب‌ها روی وظیفه\n"
+"        @user واگذاری وظیفه به یک کاربر\n"
+"        ! تنظیم اولویت متوسط برای وظیفه\n"
+"        !! تنظیم اولویت بالا برای وظیفه\n"
+"        !!! تنظیم اولویت فوری برای وظیفه\n"
+"\n"
+"        مطمئن شوید که از فرمت و ترتیب صحیح استفاده می‌کنید؛ به عنوان مثال: بهبود صفحه پیکربندی 5h #feature #v16 @Mitchell !"
+
+#. module: project_todo
+#: model_terms:ir.ui.view,arch_db:project_todo.project_task_view_todo_quick_create_form
+msgid ""
+"Use these keywords in the title to streamline your to-dos:\n"
+"\n"
+"                             #tags: Add tags to categorize the to-do\n"
+"                             @user: Assign the to-do to a specific user\n"
+"                             !: Mark the to-do as medium priority\n"
+"                             !!: Mark the to-do as high priority\n"
+"                             !!!: Mark the to-do as urgent\n"
+"\n"
+"                             Ensure you follow the correct format and order. "
+"For example: \"Send invitations #event @Mitchell !\""
+msgstr ""
+"از این کلمات کلیدی در عنوان برای ساده‌سازی لیست کارهای خود استفاده کنید:\n"
+"\n"
+"                             #tags: افزودن برچسب برای دسته‌بندی کار\n"
+"                             @user: واگذاری کار به یک کاربر خاص\n"
+"                             !: علامت‌گذاری کار با اولویت متوسط\n"
+"                             !!: علامت‌گذاری کار با اولویت بالا\n"
+"                             !!!: علامت‌گذاری کار به عنوان فوری\n"
+"\n"
+"                             اطمینان حاصل کنید که فرمت و ترتیب صحیح را رعایت می‌کنید. به عنوان مثال: \"ارسال دعوت‌نامه‌ها #event @Mitchell !\""
+
+#. module: project_todo
+#: model:ir.model,name:project_todo.model_res_users
+msgid "User"
+msgstr "کاربر"
+
+#. module: project_todo
+#: model_terms:ir.ui.view,arch_db:project_todo.todo_user_onboarding
+msgid "Using the editor"
+msgstr "استفاده از ویرایشگر"
+
+#. module: project_todo
+#. odoo-javascript
+#: code:addons/project_todo/static/src/views/todo_form/todo_form_controller.js:0
+msgid "Version History"
+msgstr "تاریخچه نسخه‌ها"
+
+#. module: project_todo
+#. odoo-python
+#: code:addons/project_todo/models/res_users.py:0
+msgid "Welcome %s!"
+msgstr "%s خوش آمدید!"
+
+#. module: project_todo
+#: model_terms:ir.ui.view,arch_db:project_todo.todo_user_onboarding
+msgid "Who has access to what?"
+msgstr "چه کسی به چه چیزی دسترسی دارد؟"
+
+#. module: project_todo
+#. odoo-python
+#: code:addons/project_todo/wizard/mail_activity_todo_create.py:0
+msgid "Your to-do has been successfully added to your pipeline."
+msgstr "لیست کار شما با موفقیت به فرآیند کاری (Pipeline) شما اضافه شد."
+
+#. module: project_todo
+#: model_terms:ir.ui.view,arch_db:project_todo.todo_user_onboarding
+msgid "convert-todo"
+msgstr "تبدیل-کار"
+
+#. module: project_todo
+#: model_terms:ir.ui.view,arch_db:project_todo.project_task_view_todo_quick_create_form
+msgid "e.g. Send Invitations"
+msgstr "مثلاً ارسال دعوت‌نامه‌ها"
+
+#. module: project_todo
+#: model_terms:ir.ui.view,arch_db:project_todo.todo_user_onboarding
+msgid "todo-access"
+msgstr "دسترسی-لیست-کار"

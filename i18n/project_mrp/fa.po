@@ -1,0 +1,77 @@
+
+#. module: project_mrp
+#: model:ir.model,name:project_mrp.model_mrp_bom
+msgid "Bill of Material"
+msgstr "صورت مواد اولیه"
+
+#. module: project_mrp
+#. odoo-python
+#: code:addons/project_mrp/models/project_project.py:0
+#: model:ir.embedded.actions,name:project_mrp.project_embedded_action_bills_of_materials
+#: model:ir.embedded.actions,name:project_mrp.project_embedded_action_bills_of_materials_dashboard
+msgid "Bills of Materials"
+msgstr "صورت مواد اولیه"
+
+#. module: project_mrp
+#. odoo-python
+#: code:addons/project_mrp/models/project_project.py:0
+msgid ""
+"Bills of materials allow you to define the list of required raw materials "
+"used to make a finished product; through a manufacturing order or a pack of "
+"products."
+msgstr ""
+"صورت‌های مواد اولیه به شما اجازه می‌دهند فهرستی از مواد خام مورد نیاز برای ساخت یک محصول نهایی را تعریف کنید؛ خواه از طریق یک دستور تولید باشد یا یک بسته محصول."
+
+#. module: project_mrp
+#: model:ir.model.fields,field_description:project_mrp.field_mrp_bom__display_name
+#: model:ir.model.fields,field_description:project_mrp.field_mrp_production__display_name
+#: model:ir.model.fields,field_description:project_mrp.field_project_project__display_name
+#: model:ir.model.fields,field_description:project_mrp.field_stock_move__display_name
+#: model:ir.model.fields,field_description:project_mrp.field_stock_rule__display_name
+msgid "Display Name"
+msgstr "نام نمایشی"
+
+#. module: project_mrp
+#: model:ir.model.fields,field_description:project_mrp.field_mrp_bom__id
+#: model:ir.model.fields,field_description:project_mrp.field_mrp_production__id
+#: model:ir.model.fields,field_description:project_mrp.field_project_project__id
+#: model:ir.model.fields,field_description:project_mrp.field_stock_move__id
+#: model:ir.model.fields,field_description:project_mrp.field_stock_rule__id
+msgid "ID"
+msgstr "شناسه"
+
+#. module: project_mrp
+#: model:ir.model,name:project_mrp.model_mrp_production
+msgid "Manufacturing Order"
+msgstr "دستور تولید"
+
+#. module: project_mrp
+#. odoo-python
+#: code:addons/project_mrp/models/project_project.py:0
+#: model:ir.embedded.actions,name:project_mrp.project_embedded_action_manufacturing_orders
+#: model:ir.embedded.actions,name:project_mrp.project_embedded_action_manufacturing_orders_dashboard
+msgid "Manufacturing Orders"
+msgstr "دستورات تولید"
+
+#. module: project_mrp
+#. odoo-python
+#: code:addons/project_mrp/models/project_project.py:0
+msgid "No bill of materials found. Let's create one."
+msgstr "هیچ صورت مواد اولیه‌ای یافت نشد. بیایید یکی بسازیم."
+
+#. module: project_mrp
+#: model:ir.model,name:project_mrp.model_project_project
+#: model:ir.model.fields,field_description:project_mrp.field_mrp_bom__project_id
+#: model:ir.model.fields,field_description:project_mrp.field_mrp_production__project_id
+msgid "Project"
+msgstr "پروژه"
+
+#. module: project_mrp
+#: model:ir.model,name:project_mrp.model_stock_move
+msgid "Stock Move"
+msgstr "انتقال موجودی"
+
+#. module: project_mrp
+#: model:ir.model,name:project_mrp.model_stock_rule
+msgid "Stock Rule"
+msgstr "قانون موجودی"
